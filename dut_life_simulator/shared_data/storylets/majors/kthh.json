@@ -1,0 +1,728 @@
+[
+  {
+    "id": "kthh_arc_s1",
+    "arc": "arc_kthh_process",
+    "arc_id": "arc_kthh_process",
+    "arc_stage": 1,
+    "arc_total": 3,
+    "major_tag": "KTHH",
+    "category": "hoc_tap",
+    "title": "🧪 [Chiến dịch Hóa/TP 1/3] Phòng Lab Khu C — Nín thở canh giọt chuẩn độ đổi màu hồng nhạt!",
+    "weight": 44,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 3,
+      "require_majors": [
+        "KTHH"
+      ],
+      "forbid_flags": [
+        "kthh_arc_s1_done"
+      ]
+    },
+    "description": "Khoác áo blouse trắng trong Phòng Thí nghiệm Hóa phân tích Khu C! Bạn và {npc_teammate} ({npc_teammate_trait}) đang vặn khóa buret chuẩn độ dung dịch — chỉ cần lố đúng 1 giọt chuyển sang hồng đậm là phải rửa bình tam giác làm lại từ đầu!",
+    "choices": [
+      {
+        "label": "Chỉnh khóa buret nhỏ từng nửa giọt, lắc đều tay bắt đúng sắc hồng phớt bền 30 giây! (0đ)",
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          11,
+          17
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          2,
+          7
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          9,
+          15
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "npc_bond": {
+          "teammate": 12,
+          "advisor": 10
+        },
+        "set_flags": [
+          "kthh_arc_s1_done",
+          "kthh_titration_ace"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "kthh_arc_s2"
+          }
+        ],
+        "result": "Màu hồng phớt chuẩn như tranh vẽ! Sai số 3 lần chuẩn độ chỉ 0.05 ml — thầy chấm thẳng 10 điểm thí nghiệm!"
+      },
+      {
+        "label": "Chạy nhanh 1 mẫu nháp ước lượng thể tích trước rồi mới chuẩn độ mẫu chính thức (0đ)",
+        "d_health": [
+          -4,
+          -1
+        ],
+        "d_happiness": [
+          6,
+          11
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -2,
+          3
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          6,
+          10
+        ],
+        "d_exp": [
+          10,
+          16
+        ],
+        "npc_bond": {
+          "teammate": 8
+        },
+        "set_flags": [
+          "kthh_arc_s1_done"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "kthh_arc_s2"
+          }
+        ],
+        "result": "Chiến thuật thông minh chuẩn dân Khoa Hóa giúp nhóm chốt số liệu siêu nhanh không lo làm lại!"
+      }
+    ]
+  },
+  {
+    "id": "kthh_arc_s2",
+    "arc": "arc_kthh_process",
+    "arc_id": "arc_kthh_process",
+    "arc_stage": 2,
+    "arc_total": 3,
+    "major_tag": "KTHH",
+    "category": "hoc_tap",
+    "butterfly": true,
+    "title": "🧪 [Chiến dịch Hóa/TP 2/3] Đồ án Tháp Chưng Cất khổ A1 & Mô phỏng Aspen HYSYS!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "KTHH"
+      ],
+      "require_flags": [
+        "kthh_arc_s1_done"
+      ]
+    },
+    "description": "Học phần Quá trình & Thiết bị CNHH nổi tiếng khó nhằn nhất Khoa Hóa! Bạn thức trắng tính cân bằng vật chất - năng lượng cho tháp chưng cất liên tục 24 đĩa chóp trên bản vẽ A1 — nhưng mô phỏng trên Aspen HYSYS báo hiện tượng ngập lụt đĩa (Flooding)!",
+    "choices": [
+      {
+        "label": "★ [Bàn Tay Vàng Phòng Lab] Tối ưu tỉ số hồi lưu & đường kính tháp trên HYSYS đạt độ tinh khiết 99.5%! (0đ)",
+        "require_flags": [
+          "kthh_titration_ace"
+        ],
+        "d_health": [
+          -7,
+          -3
+        ],
+        "d_happiness": [
+          15,
+          22
+        ],
+        "d_smarts": [
+          9,
+          14
+        ],
+        "d_stress": [
+          -4,
+          2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          11,
+          17
+        ],
+        "d_exp": [
+          20,
+          30
+        ],
+        "npc_bond": {
+          "advisor": 14,
+          "teammate": 14
+        },
+        "set_flags": [
+          "kthh_arc_s2_done",
+          "kthh_hysys_master"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "kthh_arc_s3"
+          }
+        ],
+        "result": "Tháp chạy hội tụ xanh mướt trên Aspen HYSYS, tiết kiệm 18% nhiệt lượng nồi đun — {npc_advisor} tiến cử ngay suất thực tập Dung Quất!"
+      },
+      {
+        "label": "In bộ bản vẽ cấu tạo tháp khổ A1 chi tiết & bổ sung bảng tính thủy lực hoàn chỉnh",
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          8,
+          13
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          2,
+          6
+        ],
+        "d_money": [
+          -160000,
+          -85000
+        ],
+        "d_teachers": [
+          7,
+          11
+        ],
+        "d_exp": [
+          14,
+          20
+        ],
+        "npc_bond": {
+          "advisor": 8
+        },
+        "set_flags": [
+          "kthh_arc_s2_done",
+          "kthh_hysys_master"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "kthh_arc_s3"
+          }
+        ],
+        "result": "Bản vẽ tháp chưng cất rõ từng con bu-lông bích nối, vượt qua buổi chấm thông bài mượt mà!"
+      },
+      {
+        "label": "Điều chỉnh nhẹ chiều cao khoảng cách đĩa theo sổ tay Quá trình Thiết bị cho an toàn (0đ)",
+        "d_health": [
+          -3,
+          0
+        ],
+        "d_happiness": [
+          4,
+          9
+        ],
+        "d_smarts": [
+          5,
+          8
+        ],
+        "d_stress": [
+          1,
+          5
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          10,
+          15
+        ],
+        "set_flags": [
+          "kthh_arc_s2_done"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "kthh_arc_s3"
+          }
+        ],
+        "result": "Thông số vận hành ổn định nằm gọn trong vùng an toàn chuẩn sách giáo khoa."
+      }
+    ]
+  },
+  {
+    "id": "kthh_arc_s3",
+    "arc": "arc_kthh_process",
+    "arc_id": "arc_kthh_process",
+    "arc_stage": 3,
+    "arc_total": 3,
+    "major_tag": "KTHH",
+    "category": "hoc_tap",
+    "butterfly": true,
+    "title": "🧪 [Chiến dịch Hóa/TP 3/3 — Chung kết] Thực tập Nhà máy Lọc dầu Dung Quất & Kiểm nghiệm chuẩn HACCP!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "KTHH"
+      ],
+      "require_flags": [
+        "kthh_arc_s2_done"
+      ]
+    },
+    "description": "Khoác đồ bảo hộ chống cháy tiến vào phòng điều khiển trung tâm Nhà máy Lọc dầu Dung Quất / Tổ hợp Thực phẩm KCN Hòa Khánh! Kỹ sư trưởng giao nhóm bạn đề xuất phương án thu hồi nhiệt thải và tối ưu quy trình kiểm soát chất lượng ISO/HACCP.",
+    "choices": [
+      {
+        "label": "★ [Chuyên Gia Quy Trình Xanh] Trình bày sơ đồ tích hợp nhiệt (Pinch Analysis) & quy trình không chất thải! (0đ)",
+        "require_flags": [
+          "kthh_hysys_master"
+        ],
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          19,
+          27
+        ],
+        "d_smarts": [
+          9,
+          14
+        ],
+        "d_stress": [
+          -16,
+          -8
+        ],
+        "d_money": [
+          1800000,
+          3000000
+        ],
+        "d_gpa": [
+          0.14,
+          0.24
+        ],
+        "d_teachers": [
+          13,
+          19
+        ],
+        "d_exp": [
+          28,
+          42
+        ],
+        "d_credits": [
+          3,
+          3
+        ],
+        "npc_bond": {
+          "advisor": 16,
+          "teammate": 15
+        },
+        "set_flags": [
+          "kthh_process_master",
+          "kthh_arc_s3_done"
+        ],
+        "result": "Ban kỹ thuật nhà máy ấn tượng mạnh trước giải pháp tiết kiệm năng lượng — trao thưởng thực tập xuất sắc & +3 TC!"
+      },
+      {
+        "label": "Hoàn thành chuẩn chỉnh báo cáo giám sát thông số vận hành & kế hoạch an toàn hóa chất (0đ)",
+        "d_health": [
+          -1,
+          3
+        ],
+        "d_happiness": [
+          12,
+          18
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          -10,
+          -4
+        ],
+        "d_money": [
+          750000,
+          1250000
+        ],
+        "d_gpa": [
+          0.08,
+          0.14
+        ],
+        "d_teachers": [
+          8,
+          13
+        ],
+        "d_exp": [
+          18,
+          26
+        ],
+        "d_credits": [
+          2,
+          2
+        ],
+        "npc_bond": {
+          "advisor": 10
+        },
+        "set_flags": [
+          "kthh_process_master",
+          "kthh_arc_s3_done"
+        ],
+        "result": "Tác phong chuẩn mực trong nhà máy công nghiệp lớn giúp bạn ghi điểm Giỏi cùng +2 TC!"
+      }
+    ]
+  },
+  {
+    "id": "kthh_green_food_rnd",
+    "arc": "major_kthh",
+    "major_tag": "KTHH",
+    "category": "hoc_tap",
+    "title": "🍵 Nghiên cứu Phát triển Sản phẩm mới: Trà thảo mộc & Snack dinh dưỡng Miền Trung!",
+    "weight": 36,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 4,
+      "require_majors": [
+        "KTHH"
+      ],
+      "forbid_flags": [
+        "kthh_rnd_formula"
+      ]
+    },
+    "description": "Đồ án Phát triển Sản phẩm Thực phẩm yêu cầu bạn tự phối trộn công thức, đánh giá cảm quan 30 người thử nếm và kiểm tra thời hạn bảo quản tự nhiên không dùng chất bảo quản tổng hợp!",
+    "choices": [
+      {
+        "label": "Tối ưu nhiệt độ sấy thăng hoa giữ trọn hương vị thảo mộc & gửi đi đánh giá cảm quan (0đ)",
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          11,
+          17
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          2,
+          6
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          8,
+          13
+        ],
+        "d_teachers": [
+          8,
+          13
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "npc_bond": {
+          "advisor": 10
+        },
+        "set_flags": [
+          "kthh_rnd_formula"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 4,
+            "storylet_id": "kthh_bf_food_startup"
+          }
+        ],
+        "result": "Điểm cảm quan đạt 4.8/5! Cả lớp xin uống thử hết sạch mẻ mẫu nghiên cứu!"
+      },
+      {
+        "label": "Đầu tư nguyên liệu hữu cơ sạch tại chợ địa phương để nâng chất lượng sản phẩm",
+        "d_health": [
+          1,
+          4
+        ],
+        "d_happiness": [
+          10,
+          16
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -4,
+          1
+        ],
+        "d_money": [
+          -150000,
+          -85000
+        ],
+        "d_teachers": [
+          7,
+          12
+        ],
+        "d_exp": [
+          12,
+          18
+        ],
+        "set_flags": [
+          "kthh_rnd_formula"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 4,
+            "storylet_id": "kthh_bf_food_startup"
+          }
+        ],
+        "result": "Hương vị tự nhiên thơm dịu khiến thầy cô chấm bài phải xin ngay công thức!"
+      }
+    ]
+  },
+  {
+    "id": "kthh_bf_food_startup",
+    "arc": "major_kthh",
+    "major_tag": "KTHH",
+    "category": "lam_them",
+    "butterfly": true,
+    "title": "🦋 Sản phẩm Thực phẩm Xanh của bạn lọt Top Khởi Nghiệp Sinh Viên Đà Nẵng!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "KTHH"
+      ],
+      "require_flags": [
+        "kthh_rnd_formula"
+      ]
+    },
+    "description": "Hiệu ứng cánh bướm! Công thức đồ uống/thực phẩm xanh bạn nghiên cứu ở phòng thí nghiệm được doanh nghiệp đặc sản Đà Nẵng chú ý và tài trợ vốn thử nghiệm thương mại hóa!",
+    "choices": [
+      {
+        "label": "Ký chuyển giao công thức thử nghiệm & nhận giải thưởng Khởi nghiệp Xanh! (0đ)",
+        "d_health": [
+          2,
+          6
+        ],
+        "d_happiness": [
+          16,
+          24
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -10,
+          -4
+        ],
+        "d_money": [
+          2000000,
+          3200000
+        ],
+        "d_exp": [
+          22,
+          34
+        ],
+        "d_teachers": [
+          8,
+          12
+        ],
+        "set_flags": [
+          "kthh_green_startup"
+        ],
+        "result": "Lần đầu thấy sản phẩm mình nghiên cứu trên ghế Khoa Hóa DUT bước ra thị trường thật!"
+      }
+    ]
+  },
+  {
+    "id": "kthh_blouse_lab_scale",
+    "arc": "major_kthh",
+    "major_tag": "KTHH",
+    "category": "hoc_tap",
+    "title": "⚖️ Áo blouse trắng Khu C & Thử thách cân phân tích 4 chữ số thập phân!",
+    "weight": 34,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 4,
+      "require_majors": [
+        "KTHH"
+      ]
+    },
+    "description": "Trong phòng Hóa hữu cơ - Hóa lý Khu C, chỉ cần một cơn gió quạt thổi nhẹ là chiếc cân phân tích 0.0001g nhảy số loạn xạ! Bạn cần pha chuẩn dung dịch mẫu kiểm định động học phản ứng.",
+    "choices": [
+      {
+        "label": "Đóng kín lồng kính cân, tuân thủ chuẩn an toàn tủ hút khí độc & chốt số liệu siêu chuẩn (0đ)",
+        "d_health": [
+          0,
+          3
+        ],
+        "d_happiness": [
+          9,
+          14
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          -4,
+          2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_gpa": [
+          0.05,
+          0.11
+        ],
+        "d_teachers": [
+          7,
+          12
+        ],
+        "d_exp": [
+          13,
+          20
+        ],
+        "result": "Đường chuẩn quang phổ đạt hệ số tương quan R² = 0.9998 — đẹp mê ly!"
+      }
+    ]
+  },
+  {
+    "id": "kthh_khuc_microbio_lab",
+    "arc": "major_kthh",
+    "major_tag": "KTHH",
+    "zone_id": "khu_c",
+    "hotspot_kind": "opportunity",
+    "category": "hoc_tap",
+    "title": "🧪 [Hóa/TP • Lab Khu C] Soi kính hiển vi Vi sinh & Đo pH kiểm định mẫu nước!",
+    "weight": 32,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5,
+      "require_majors": [
+        "KTHH"
+      ]
+    },
+    "description": "Phòng thí nghiệm Vi sinh & Hóa phân tích Khu C chiều nay tổ chức buổi đo kiểm nhanh chỉ tiêu pH, COD và vi sinh vật nguồn nước sạch cho sinh viên tình nguyện.",
+    "choices": [
+      {
+        "label": "Tham gia cấy đĩa thạch vô trùng & đo chỉ số chất lượng nước cùng anh chị trong Lab (0đ)",
+        "d_health": [
+          -3,
+          1
+        ],
+        "d_happiness": [
+          11,
+          17
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          -6,
+          -1
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          9,
+          14
+        ],
+        "d_exp": [
+          15,
+          23
+        ],
+        "npc_bond": {
+          "advisor": 10
+        },
+        "result": "Kỹ thuật thao tác vô trùng dưới đèn cồn của bạn cực kỳ chuẩn chỉnh — thầy khen nức nở!"
+      }
+    ]
+  },
+  {
+    "id": "kthh_khul_haccp_cert",
+    "arc": "major_kthh",
+    "major_tag": "KTHH",
+    "zone_id": "khu_l",
+    "hotspot_kind": "secret",
+    "category": "hoc_tap",
+    "title": "🟣 [Hóa/TP • Khu L] Tự học chứng chỉ HACCP / ISO 22000 & Thư viện quy trình Xanh!",
+    "weight": 30,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 5,
+      "require_majors": [
+        "KTHH"
+      ]
+    },
+    "description": "Tầng 3 Trung tâm Học liệu Khu L có hẳn bộ giáo trình tiêu chuẩn quốc tế HACCP, GMP và Kinh tế tuần hoàn trong công nghiệp hóa chất — tài liệu vàng cho CV kiểm nghiệm QA/QC!",
+    "choices": [
+      {
+        "label": "Hệ thống hóa 7 nguyên tắc HACCP & hoàn thành bài kiểm tra thử đạt chuẩn QA/QC (0đ)",
+        "d_health": [
+          -3,
+          1
+        ],
+        "d_happiness": [
+          11,
+          17
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          -6,
+          -1
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          18,
+          28
+        ],
+        "d_gpa": [
+          0.04,
+          0.09
+        ],
+        "set_flags": [
+          "kthh_haccp_cert"
+        ],
+        "result": "Nắm gọn quy trình kiểm soát điểm tới hạn CCP — doanh nghiệp thực phẩm nhìn CV là chấm ngay!"
+      }
+    ]
+  }
+]

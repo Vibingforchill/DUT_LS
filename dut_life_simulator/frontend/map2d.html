@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Bản đồ 2D ĐH Bách Khoa Đà Nẵng (DUT)</title>
+  <link rel="icon" type="image/png" href="assets/logo_dut.png?v=2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/map2d.css?v=26.5" />
+  <style>html,body{margin:0;padding:0;height:100%;overflow:hidden;background:#0b1626;}</style>
+</head>
+<body>
+
+  <!-- 2D INTERACTIVE DUT MAP OVERLAY -->
+  <div id="map-2d-overlay" class="map2d-overlay" role="dialog" aria-label="Bản đồ 2D Trường ĐH Bách Khoa Đà Nẵng">
+    <canvas id="map2d-canvas"></canvas>
+    <div id="m2d-toast" class="m2d-toast hidden"></div>
+
+    <!-- Top HUD -->
+    <div class="m2d-topbar">
+      <div class="m2d-brand-hud">
+        <div class="m2d-title-row">
+          <span class="m2d-badge">BẢN ĐỒ 2D</span>
+          <span class="m2d-zone-label" id="m2d-zone-label">📍 ĐH Bách Khoa</span>
+        </div>
+        <div class="m2d-stats-strip" id="m2d-stats-strip">
+          <span class="m2d-stat-pill">Sơ đồ 2D • ĐH Bách Khoa - ĐH Đà Nẵng</span>
+        </div>
+      </div>
+
+      <div class="m2d-controls-bar">
+        <button type="button" class="m2d-btn" id="m2d-zoom-in" title="Phóng to">＋</button>
+        <button type="button" class="m2d-btn" id="m2d-zoom-out" title="Thu nhỏ">－</button>
+        <button type="button" class="m2d-btn" id="m2d-zoom-fit" title="Vừa khung màn hình">⊡ Toàn bản đồ</button>
+        <button type="button" class="m2d-btn" id="m2d-btn-follow" title="Camera bám theo nhân vật">📍 Theo dõi</button>
+        <button type="button" class="m2d-btn active" id="m2d-btn-pins" title="Hiện/Ẩn điểm tương tác">📌 Điểm khu</button>
+        <button type="button" class="m2d-btn active" id="m2d-btn-weather" title="Bật/Tắt hiệu ứng Thời tiết & Ngày/Đêm">🌦️ Thời tiết</button>
+        <button type="button" class="m2d-btn m2d-mobile-only" id="m2d-btn-toggle-hs" title="Hiện/Ẩn danh sách Sự kiện 2D">🎯 Sự kiện</button>
+        <button type="button" class="m2d-btn m2d-mobile-only" id="m2d-btn-toggle-zones" title="Hiện/Ẩn danh sách Khu vực">🗺️ Khu</button>
+        <button type="button" class="m2d-btn m2d-btn-danger" id="btn-close-map2d">← Về DUT Life Simulator</button>
+      </div>
+    </div>
+
+    <!-- Left Hotspots Panel (v20) -->
+    <div class="m2d-hotspots-panel" id="m2d-hotspots-panel">
+      <div class="m2d-panel-head">
+        <span>🎯 SỰ KIỆN ĐANG MỞ</span>
+        <span class="m2d-head-right"><span id="m2d-hs-quota">3/3</span><button type="button" class="m2d-drawer-close m2d-mobile-only" id="m2d-close-hs" aria-label="Đóng">×</button></span>
+      </div>
+      <div class="m2d-hs-list" id="m2d-hotspots-list">
+        <div class="m2d-hs-empty">Mở từ DUT Life Simulator để săn sự kiện 2D trực tiếp!</div>
+      </div>
+    </div>
+
+    <!-- Bottom Left Controls -->
+    <div class="m2d-help-box">
+      <div><b>Bấm vào bản đồ</b> hoặc dùng <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> để di chuyển</div>
+      <div><b>Kéo chuột</b> di chuyển bản đồ • <b>Cuộn chuột</b> phóng to/thu nhỏ</div>
+      <div><kbd>F</kbd> Tương tác khu vực • Tiến gần từng khu để xem giới thiệu</div>
+    </div>
+
+    <!-- Bottom Center Zone Interaction Card -->
+    <div id="m2d-interact-card" class="m2d-interact-card hidden">
+      <div class="m2d-interact-head">
+        <div class="m2d-interact-title" id="m2d-interact-title">Khu vực</div>
+        <span class="m2d-interact-key">NHẤN F</span>
+      </div>
+      <div class="m2d-interact-desc hidden" id="m2d-interact-desc"></div>
+      <div class="m2d-interact-actions" id="m2d-interact-actions"></div>
+    </div>
+
+    <!-- Bottom Right Quick Zone List -->
+    <div class="m2d-zone-panel" id="m2d-zone-panel">
+      <div class="m2d-panel-head">
+        <span>🗺️ CHỌN KHU VỰC</span>
+        <span class="m2d-head-right"><span>2D</span><button type="button" class="m2d-drawer-close m2d-mobile-only" id="m2d-close-zones" aria-label="Đóng">×</button></span>
+      </div>
+      <div class="m2d-tp-grid">
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="cong_chinh">Cổng chính</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_l">Khu L (Học liệu)</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="can_tin">Căn tin</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_a">Khu A</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_b">Khu B</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_c">Khu C</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_d">Khu D</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_e">Khu E1 / E2</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_f">Khu F</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_h">Khu H</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_n">Khu N</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_m">Khu M</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_k">Khu K</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="nha_s">Nhà S</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="ktx" style="border-color:rgba(99,102,241,0.65);">Ký túc xá</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khoa_gdtc" style="border-color:rgba(34,197,94,0.65);">Khoa GDTC</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="cong_ued" style="grid-column:1/-1;border-color:rgba(244,114,182,0.55);">UED</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/map2d.js?v=26.5"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var closeBtn = document.getElementById("btn-close-map2d");
+      if (closeBtn) {
+        closeBtn.addEventListener("click", function () {
+          window.location.href = "index.html";
+        });
+      }
+      if (window.DUTMap2D) window.DUTMap2D.open();
+    });
+  </script>
+</body>
+</html>

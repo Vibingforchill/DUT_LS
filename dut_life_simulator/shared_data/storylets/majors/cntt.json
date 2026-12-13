@@ -1,0 +1,786 @@
+[
+  {
+    "id": "cntt_arc_s1",
+    "arc": "arc_cntt_sprint",
+    "arc_id": "arc_cntt_sprint",
+    "arc_stage": 1,
+    "arc_total": 3,
+    "major_tag": "CNTT",
+    "category": "hoc_tap",
+    "title": "💻 [Chiến dịch CNTT 1/3] Kick-off Sprint PBL3 — Chọn Tech Stack & Kiến trúc!",
+    "weight": 44,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 4,
+      "require_majors": [
+        "CNTT"
+      ],
+      "forbid_flags": [
+        "cntt_arc_s1_done"
+      ]
+    },
+    "description": "Cả nhóm 4 người ngồi kín bàn tầng 2 Trung tâm Học liệu DUT khởi động đồ án phần mềm trọng điểm. {npc_teammate} ({npc_teammate_trait}) muốn dựng kiến trúc Microservices + Docker thật 'ngầu' để làm đẹp CV, trong khi hạn chấm Sprint 1 chỉ còn 2 tuần!",
+    "choices": [
+      {
+        "label": "Chốt kiến trúc chuẩn Production (Docker + CI/CD + REST/WebSocket) cùng {npc_teammate} (0đ)",
+        "d_health": [
+          -6,
+          -2
+        ],
+        "d_happiness": [
+          6,
+          12
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          6,
+          12
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          5,
+          10
+        ],
+        "d_exp": [
+          12,
+          20
+        ],
+        "npc_bond": {
+          "teammate": 12
+        },
+        "set_flags": [
+          "cntt_arc_s1_done",
+          "cntt_pro_arch"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "cntt_arc_s2"
+          }
+        ],
+        "result": "Kiến trúc cực bài bản! {npc_advisor} ghé xem sơ đồ hệ thống gật gù khen chuẩn quy trình doanh nghiệp."
+      },
+      {
+        "label": "Chọn Monolith gọn nhẹ (Node/Python + SQLite) ưu tiên ship tính năng nhanh (0đ)",
+        "d_health": [
+          1,
+          4
+        ],
+        "d_happiness": [
+          4,
+          8
+        ],
+        "d_smarts": [
+          4,
+          7
+        ],
+        "d_stress": [
+          -4,
+          1
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          7,
+          12
+        ],
+        "npc_bond": {
+          "teammate": 6
+        },
+        "set_flags": [
+          "cntt_arc_s1_done",
+          "cntt_lean_arch"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "cntt_arc_s2"
+          }
+        ],
+        "result": "Deploy bản MVP chạy êm ru ngay từ tuần đầu, cả nhóm còn dư sức ôn các môn khác!"
+      }
+    ]
+  },
+  {
+    "id": "cntt_arc_s2",
+    "arc": "arc_cntt_sprint",
+    "arc_id": "arc_cntt_sprint",
+    "arc_stage": 2,
+    "arc_total": 3,
+    "major_tag": "CNTT",
+    "category": "hoc_tap",
+    "butterfly": true,
+    "title": "💻 [Chiến dịch CNTT 2/3] BÁO ĐỘNG ĐỎ: Server Demo sập đúng 15 phút trước giờ chấm!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "CNTT"
+      ],
+      "require_flags": [
+        "cntt_arc_s1_done"
+      ]
+    },
+    "description": "Cả lớp đang xếp hàng trước phòng chấm Khu F thì hệ thống Production bỗng báo lỗi `502 Bad Gateway`! Trời Hòa Khánh mưa rào làm Wi-Fi trường lag tung nóc, còn {npc_teammate} toát mồ hôi hột nhìn màn hình log đỏ rực!",
+    "choices": [
+      {
+        "label": "★ [Chuẩn Kiến trúc] Rollback bản Docker ổn định + bật Backup Localhost trong 3 phút! (0đ)",
+        "require_flags": [
+          "cntt_pro_arch"
+        ],
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          14,
+          20
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          -6,
+          0
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          9,
+          15
+        ],
+        "d_exp": [
+          18,
+          28
+        ],
+        "npc_bond": {
+          "teammate": 14
+        },
+        "set_flags": [
+          "cntt_arc_s2_done",
+          "cntt_zero_downtime"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "cntt_arc_s3"
+          }
+        ],
+        "result": "Pha cứu bồ đi vào lịch sử khoa CNTT! Hệ thống lên lại xanh mượt ngay giây thầy gọi tên nhóm!"
+      },
+      {
+        "label": "Bật 4G điện thoại làm hotspot & hotfix thẳng bug truy vấn SQL ngay hành lang Khu F (0đ)",
+        "d_health": [
+          -9,
+          -4
+        ],
+        "d_happiness": [
+          6,
+          12
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          6,
+          12
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "npc_bond": {
+          "teammate": 10
+        },
+        "set_flags": [
+          "cntt_arc_s2_done",
+          "cntt_hotfix_hero"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "cntt_arc_s3"
+          }
+        ],
+        "result": "Tim đập chân run nhưng dòng patch nóng cứu sống bản demo ngay phút 89!"
+      },
+      {
+        "label": "Nâng cấp gấp gói cloud VPS trả phí để server không bị tràn RAM lúc demo",
+        "d_health": [
+          -3,
+          1
+        ],
+        "d_happiness": [
+          4,
+          9
+        ],
+        "d_smarts": [
+          3,
+          6
+        ],
+        "d_stress": [
+          2,
+          6
+        ],
+        "d_money": [
+          -240000,
+          -140000
+        ],
+        "d_exp": [
+          10,
+          16
+        ],
+        "npc_bond": {
+          "teammate": 8
+        },
+        "set_flags": [
+          "cntt_arc_s2_done",
+          "cntt_zero_downtime"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "cntt_arc_s3"
+          }
+        ],
+        "result": "Tốn ít tiền thuê VPS nhưng server chạy vù vù chịu tải cả phòng thi truy cập cùng lúc!"
+      }
+    ]
+  },
+  {
+    "id": "cntt_arc_s3",
+    "arc": "arc_cntt_sprint",
+    "arc_id": "arc_cntt_sprint",
+    "arc_stage": 3,
+    "arc_total": 3,
+    "major_tag": "CNTT",
+    "category": "hoc_tap",
+    "butterfly": true,
+    "title": "💻 [Chiến dịch CNTT 3/3 — Chung kết] Hội đồng Khoa CNTT & Technical Lead FPT dự thính!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "CNTT"
+      ],
+      "require_flags": [
+        "cntt_arc_s2_done"
+      ]
+    },
+    "description": "Buổi bảo vệ tổng kết có cả khách mời doanh nghiệp từ FPT Complex Ngũ Hành Sơn cùng {npc_advisor} ngồi chấm. Họ đặt câu hỏi xoáy về khả năng mở rộng (Scalability) và bảo mật API của sản phẩm bạn làm!",
+    "choices": [
+      {
+        "label": "★ [Bản Lĩnh System Design] Vẽ sơ đồ Load Balancing & trả lời mượt mọi câu hỏi kiến trúc! (0đ)",
+        "require_flags": [
+          "cntt_zero_downtime"
+        ],
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          18,
+          26
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          -16,
+          -8
+        ],
+        "d_money": [
+          1200000,
+          2000000
+        ],
+        "d_gpa": [
+          0.14,
+          0.24
+        ],
+        "d_teachers": [
+          12,
+          18
+        ],
+        "d_exp": [
+          28,
+          40
+        ],
+        "d_credits": [
+          3,
+          3
+        ],
+        "npc_bond": {
+          "advisor": 16,
+          "teammate": 15
+        },
+        "set_flags": [
+          "cntt_architect_master",
+          "cntt_arc_s3_done"
+        ],
+        "result": "Anh Technical Lead trao thẳng tấm vé Fast-track vào FPT Complex kèm học bổng khuyến khích & điểm A+ (+3 TC)!"
+      },
+      {
+        "label": "Demo trực tiếp tính năng người dùng mượt mà & cam kết hoàn thiện tài liệu (0đ)",
+        "d_health": [
+          0,
+          3
+        ],
+        "d_happiness": [
+          10,
+          16
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -10,
+          -4
+        ],
+        "d_money": [
+          400000,
+          750000
+        ],
+        "d_gpa": [
+          0.08,
+          0.14
+        ],
+        "d_teachers": [
+          8,
+          12
+        ],
+        "d_exp": [
+          16,
+          24
+        ],
+        "d_credits": [
+          2,
+          2
+        ],
+        "npc_bond": {
+          "advisor": 10,
+          "teammate": 10
+        },
+        "set_flags": [
+          "cntt_architect_master",
+          "cntt_arc_s3_done"
+        ],
+        "result": "Sản phẩm thực tế, giao diện sắc nét giúp nhóm bạn đạt điểm Giỏi và +2 TC!"
+      }
+    ]
+  },
+  {
+    "id": "cntt_git_merge_hell",
+    "arc": "major_cntt",
+    "major_tag": "CNTT",
+    "category": "hoc_tap",
+    "title": "💻 Đêm kinh hoàng `git merge conflict` 87 file lúc 3h sáng!",
+    "weight": 36,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 4,
+      "require_majors": [
+        "CNTT"
+      ],
+      "forbid_flags": [
+        "cntt_git_master"
+      ]
+    },
+    "description": "Một thành viên trong nhóm lỡ tay gõ `git push --force` đè mất nhánh `main` ngay trước buổi báo cáo {subject}! Màn hình VS Code đỏ lòm 87 dòng conflict trong phòng trọ đường Ngô Sĩ Liên.",
+    "choices": [
+      {
+        "label": "Bình tĩnh dùng `git reflog` khôi phục lịch sử commit & viết lại quy trình Pull Request (0đ)",
+        "d_health": [
+          -9,
+          -4
+        ],
+        "d_happiness": [
+          9,
+          15
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          3,
+          9
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          8,
+          14
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "npc_bond": {
+          "teammate": 12
+        },
+        "set_flags": [
+          "cntt_git_master"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 4,
+            "storylet_id": "cntt_bf_open_source"
+          }
+        ],
+        "result": "Cứu sạch toàn bộ code cả nhóm trong 40 phút! Bạn quyết định đóng gói bộ tool tiện ích đẩy lên GitHub công khai."
+      },
+      {
+        "label": "Ngồi merge tay từng file một tới sáng cùng ly cà phê sữa đá",
+        "d_health": [
+          -13,
+          -7
+        ],
+        "d_happiness": [
+          2,
+          7
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          8,
+          14
+        ],
+        "d_money": [
+          -40000,
+          -20000
+        ],
+        "d_exp": [
+          10,
+          16
+        ],
+        "set_flags": [
+          "cntt_git_master"
+        ],
+        "result": "Mắt cay xè nhưng cuối cùng code cũng build xanh lè kịp giờ nộp!"
+      }
+    ]
+  },
+  {
+    "id": "cntt_bf_open_source",
+    "arc": "major_cntt",
+    "major_tag": "CNTT",
+    "category": "lam_them",
+    "butterfly": true,
+    "title": "🦋 Repo GitHub của bạn bất ngờ cán mốc 1.000 Stars tại cộng đồng Dev Việt!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "CNTT"
+      ],
+      "require_flags": [
+        "cntt_git_master"
+      ]
+    },
+    "description": "Hiệu ứng cánh bướm! Bộ công cụ nhỏ bạn viết sau đêm cứu `git reflog` bất ngờ được cộng đồng lập trình viên chia sẻ rầm rộ, có cả nhà tài trợ nước ngoài gửi donate qua GitHub Sponsors!",
+    "choices": [
+      {
+        "label": "Đưa repo lên đầu CV & nhận khoản donate từ cộng đồng Open Source! (0đ)",
+        "d_health": [
+          2,
+          5
+        ],
+        "d_happiness": [
+          16,
+          24
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -12,
+          -5
+        ],
+        "d_money": [
+          1600000,
+          2600000
+        ],
+        "d_exp": [
+          22,
+          34
+        ],
+        "d_teachers": [
+          6,
+          11
+        ],
+        "set_flags": [
+          "cntt_oss_star"
+        ],
+        "result": "Tên GitHub của bạn nổi danh khắp Khoa CNTT DUT, nhận ngay khoản thưởng nóng ngọt ngào!"
+      }
+    ]
+  },
+  {
+    "id": "cntt_icpc_central",
+    "arc": "major_cntt",
+    "major_tag": "CNTT",
+    "category": "hoc_tap",
+    "title": "🏆 Kỳ thi Lập trình ICPC Miền Trung — Bảng Rank đóng băng 1 giờ cuối!",
+    "weight": 34,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 4,
+      "require_majors": [
+        "CNTT"
+      ],
+      "forbid_flags": [
+        "cntt_icpc_medal"
+      ]
+    },
+    "description": "Không khí phòng máy DUT căng như dây đàn! Chỉ còn 45 phút trước khi hết giờ ICPC, đội bạn đang kẹt bài Quy hoạch động / Đồ thị quyết định tấm huy chương. Code C++ bị dính lỗi `Time Limit Exceeded (TLE)` ở test 47!",
+    "choices": [
+      {
+        "label": "Tối ưu độ phức tạp từ O(N²) xuống O(N log N) & nộp phát cuối ăn Accepted xanh lè! (0đ)",
+        "d_health": [
+          -8,
+          -4
+        ],
+        "d_happiness": [
+          15,
+          23
+        ],
+        "d_smarts": [
+          9,
+          14
+        ],
+        "d_stress": [
+          -8,
+          0
+        ],
+        "d_money": [
+          900000,
+          1600000
+        ],
+        "d_gpa": [
+          0.06,
+          0.12
+        ],
+        "d_teachers": [
+          8,
+          14
+        ],
+        "d_exp": [
+          20,
+          30
+        ],
+        "npc_bond": {
+          "advisor": 12
+        },
+        "set_flags": [
+          "cntt_icpc_medal"
+        ],
+        "result": "BÓNG BAY XANH BAY LÊN! Đội DUT giành giải ICPC Miền Trung, tên bạn lên hẳn fanpage trường!"
+      },
+      {
+        "label": "Tập trung ăn chắc 2 bài mức trung bình giữ thứ hạng an toàn cho đội (0đ)",
+        "d_health": [
+          -4,
+          -1
+        ],
+        "d_happiness": [
+          7,
+          12
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -4,
+          1
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          6,
+          10
+        ],
+        "d_exp": [
+          12,
+          18
+        ],
+        "result": "Hoàn thành kỳ thi đầy bản lĩnh, tích lũy thêm tư duy thuật toán sắc bén."
+      }
+    ]
+  },
+  {
+    "id": "cntt_fpt_live_coding",
+    "arc": "major_cntt",
+    "major_tag": "CNTT",
+    "category": "lam_them",
+    "title": "🏢 Vòng phỏng vấn Live Coding tại FPT Complex Ngũ Hành Sơn!",
+    "weight": 34,
+    "once_only": true,
+    "conditions": {
+      "min_year": 3,
+      "max_year": 5,
+      "require_majors": [
+        "CNTT"
+      ],
+      "forbid_flags": [
+        "cntt_fpt_passed"
+      ]
+    },
+    "description": "Bạn chạy xe vượt cầu Rồng sang FPT Complex dự vòng phỏng vấn kỹ sư phần mềm thực tập. Anh Senior Engineer yêu cầu bạn vừa code live vừa giải thích cách tối ưu truy vấn cơ sở dữ liệu triệu dòng!",
+    "choices": [
+      {
+        "label": "Bình tĩnh phân tích Index, Caching & hoàn thành trọn vẹn bài Live Coding (0đ)",
+        "d_health": [
+          -6,
+          -2
+        ],
+        "d_happiness": [
+          14,
+          21
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          -6,
+          2
+        ],
+        "d_money": [
+          2200000,
+          3200000
+        ],
+        "d_exp": [
+          22,
+          32
+        ],
+        "npc_bond": {
+          "senior": 12
+        },
+        "set_flags": [
+          "cntt_fpt_passed"
+        ],
+        "result": "Anh phỏng vấn gật gù chốt ngay suất thực tập hưởng lương cao tại FPT Complex!"
+      },
+      {
+        "label": "Thẳng thắn nêu phần mình biết rõ và hỏi ngược lại cách team FPT đang xử lý (0đ)",
+        "d_health": [
+          -2,
+          1
+        ],
+        "d_happiness": [
+          8,
+          13
+        ],
+        "d_smarts": [
+          5,
+          8
+        ],
+        "d_stress": [
+          -6,
+          -1
+        ],
+        "d_money": [
+          1000000,
+          1600000
+        ],
+        "d_exp": [
+          14,
+          20
+        ],
+        "set_flags": [
+          "cntt_fpt_passed"
+        ],
+        "result": "HR đánh giá cao tư duy cầu tiến của sinh viên Bách Khoa, gửi thư mời nhận việc part-time!"
+      }
+    ]
+  },
+  {
+    "id": "cntt_nhas_ai_gpu",
+    "arc": "major_cntt",
+    "major_tag": "CNTT",
+    "zone_id": "nha_s",
+    "hotspot_kind": "opportunity",
+    "category": "hoc_tap",
+    "title": "🤖 [CNTT • Tòa Nhà S] Tranh slot chạy Model AI trên cụm GPU Phòng Lab!",
+    "weight": 32,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 5,
+      "require_majors": [
+        "CNTT"
+      ]
+    },
+    "description": "Phòng Lab AI Tòa Nhà S vừa trống một cụm máy trạm GPU trong 3 tiếng buổi chiều. Laptop cá nhân của bạn train 1 epoch mất 2 tiếng, nhưng lên máy Lab chỉ mất 3 phút!",
+    "choices": [
+      {
+        "label": "Cắm chốt 3 tiếng tại Lab Nhà S train xong luôn model đạt Accuracy 96%! (0đ)",
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          12,
+          18
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          -8,
+          -2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_gpa": [
+          0.05,
+          0.1
+        ],
+        "d_teachers": [
+          7,
+          12
+        ],
+        "d_exp": [
+          15,
+          24
+        ],
+        "npc_bond": {
+          "advisor": 10
+        },
+        "result": "Biểu đồ Loss giảm đẹp như sách giáo khoa — bạn sẵn sàng khoe kết quả tại buổi seminar!"
+      }
+    ]
+  }
+]

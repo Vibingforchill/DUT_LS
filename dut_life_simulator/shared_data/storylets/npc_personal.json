@@ -1,0 +1,833 @@
+[
+  {
+    "id": "npc_rm_midnight_noodle",
+    "arc": "npc_roommate",
+    "npc_role": "roommate",
+    "category": "doi_song",
+    "title": "🍜 Nồi mì 2 trứng lúc 1h sáng cùng {npc_roommate}",
+    "weight": 22,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Đêm khuya bụng đói cồn cào sau khi cày đề cương, {npc_roommate} ({npc_roommate_trait}) hí hoáy nấu nồi mì kim chi xúc xích thơm lừng và chia ngay nửa nồi cho bạn.",
+    "choices": [
+      {
+        "label": "Ngồi ăn chung, tâm sự chuyện gia đình và mục tiêu ra trường (0đ)",
+        "d_health": [
+          3,
+          7
+        ],
+        "d_happiness": [
+          10,
+          16
+        ],
+        "d_stress": [
+          -14,
+          -7
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          7,
+          12
+        ],
+        "npc_bond": {
+          "roommate": 14
+        },
+        "result": "Tình bạn cùng phòng càng thêm keo sơn — đúng kiểu 'một gói mì chia đôi, qua đời sinh viên'!"
+      },
+      {
+        "label": "Góp thêm 25k mua thêm trà đá + trứng cho bữa khuya thịnh soạn",
+        "d_health": [
+          5,
+          9
+        ],
+        "d_happiness": [
+          13,
+          19
+        ],
+        "d_stress": [
+          -16,
+          -9
+        ],
+        "d_money": [
+          -30000,
+          -20000
+        ],
+        "d_friends": [
+          9,
+          14
+        ],
+        "npc_bond": {
+          "roommate": 18
+        },
+        "result": "{npc_roommate} khen bạn hào phóng, bữa ăn khuya trở thành kỷ niệm siêu vui!"
+      }
+    ]
+  },
+  {
+    "id": "npc_rm_alarm_hero",
+    "arc": "npc_roommate",
+    "npc_role": "roommate",
+    "category": "hoc_tap",
+    "title": "⏰ {npc_roommate} đập cửa gọi bạn dậy đúng giờ kiểm tra tiết 1!",
+    "weight": 20,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "6h45 sáng, điện thoại bạn sập nguồn không đổ chuông! May sao {npc_roommate} thấy bạn chưa dậy liền lay dậy, đưa luôn chìa khóa xe chở thẳng ra cổng Khu F kịp giờ kiểm tra {subject}.",
+    "choices": [
+      {
+        "label": "Bao {npc_roommate} ổ bánh mì thịt nướng cổng Ngô Sĩ Liên trả ơn cứu mạng",
+        "d_health": [
+          0,
+          3
+        ],
+        "d_happiness": [
+          9,
+          14
+        ],
+        "d_smarts": [
+          3,
+          6
+        ],
+        "d_stress": [
+          -8,
+          -3
+        ],
+        "d_money": [
+          -40000,
+          -25000
+        ],
+        "d_friends": [
+          8,
+          13
+        ],
+        "npc_bond": {
+          "roommate": 16
+        },
+        "result": "Thoát kiếp mất điểm giữa kỳ trong gang tấc nhờ có người bạn cùng phòng có tâm!"
+      },
+      {
+        "label": "Cảm ơn rối rít & hứa tối nay dọn phòng + giặt đồ hộ (0đ)",
+        "d_health": [
+          -2,
+          2
+        ],
+        "d_happiness": [
+          7,
+          12
+        ],
+        "d_smarts": [
+          3,
+          6
+        ],
+        "d_stress": [
+          -6,
+          -2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          6,
+          10
+        ],
+        "npc_bond": {
+          "roommate": 12
+        },
+        "result": "Anh em hỗ trợ nhau chẳng cần câu nệ tiền bạc!"
+      }
+    ]
+  },
+  {
+    "id": "npc_rm_study_pact",
+    "arc": "npc_roommate",
+    "npc_role": "roommate",
+    "category": "hoc_tap",
+    "title": "📚 Giao kèo 'Không rớt môn' với {npc_roommate} tại Trung tâm Học liệu",
+    "weight": 20,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "{npc_roommate} rủ bạn lập giao kèo học chung 3 buổi ở tầng 3 Trung tâm Học liệu Khu L: ai bấm điện thoại lướt TikTok trước sẽ phải khao trà tắc cả phòng!",
+    "choices": [
+      {
+        "label": "Chốt kèo khóa điện thoại — cày đề cương năng suất 200%! (0đ)",
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          8,
+          13
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          -6,
+          -1
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          8,
+          13
+        ],
+        "d_exp": [
+          7,
+          12
+        ],
+        "npc_bond": {
+          "roommate": 15
+        },
+        "set_flags": [
+          "roommate_study_pact"
+        ],
+        "result": "Cả hai giữ kỷ luật thép và hoàn thành sạch bài tập tuần sớm hơn dự kiến!"
+      }
+    ]
+  },
+  {
+    "id": "npc_adv_office_coffee",
+    "arc": "npc_advisor",
+    "npc_role": "advisor",
+    "category": "hoc_tap",
+    "title": "☕ Buổi trò chuyện định hướng nghề nghiệp cùng {npc_advisor}",
+    "weight": 22,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Lên văn phòng khoa Khu E nộp giấy tờ, bạn thấy {npc_advisor} ({npc_advisor_trait}) đang rảnh giữa hai ca dạy và mời bạn ngồi trao đổi về hướng đi chuyên ngành {major}.",
+    "choices": [
+      {
+        "label": "Hỏi sâu về lộ trình môn tự chọn, kỹ năng doanh nghiệp cần & xin lời khuyên (0đ)",
+        "d_health": [
+          0,
+          2
+        ],
+        "d_happiness": [
+          7,
+          12
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -8,
+          -3
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          10,
+          16
+        ],
+        "d_exp": [
+          12,
+          18
+        ],
+        "npc_bond": {
+          "advisor": 16
+        },
+        "result": "{npc_advisor} chỉ ra đúng những môn mũi nhọn và khen bạn có tầm nhìn sớm!"
+      }
+    ]
+  },
+  {
+    "id": "npc_adv_ta_helper",
+    "arc": "npc_advisor",
+    "npc_role": "advisor",
+    "category": "hoc_tap",
+    "title": "🧪 {npc_advisor} nhờ hỗ trợ chấm bài thực hành cho khóa dưới",
+    "weight": 20,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 5
+    },
+    "description": "{npc_advisor} cần một sinh viên nắm chắc kiến thức đứng phụ kiểm tra bài lab ở Khu C cho sinh viên năm nhất, có phụ cấp nhỏ và ghi nhận hoạt động học thuật.",
+    "choices": [
+      {
+        "label": "Nhận lời làm trợ giảng mini — vừa ôn kiến thức gốc vừa có phụ cấp (0đ)",
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          8,
+          13
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          2,
+          6
+        ],
+        "d_money": [
+          350000,
+          650000
+        ],
+        "d_teachers": [
+          12,
+          18
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "npc_bond": {
+          "advisor": 18
+        },
+        "set_flags": [
+          "mini_ta_dut"
+        ],
+        "result": "Giảng lại bài cho khóa dưới giúp bạn hiểu sâu gấp đôi, còn {npc_advisor} cực kỳ tin tưởng bạn!"
+      }
+    ]
+  },
+  {
+    "id": "npc_adv_book_loan",
+    "arc": "npc_advisor",
+    "npc_role": "advisor",
+    "category": "hoc_tap",
+    "title": "📖 {npc_advisor} cho mượn cuốn sách chuyên khảo bản tiếng Anh quý hiếm",
+    "weight": 20,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Biết bạn đang tìm tài liệu làm {subject}, {npc_advisor} mở tủ sách cá nhân lấy cuốn giáo trình ngoại văn dày cộp đầy ghi chú tay đưa bạn mượn đọc 2 tuần.",
+    "choices": [
+      {
+        "label": "Đọc kỹ, tóm tắt mindmap gọn gàng và trả sách đúng hẹn (0đ)",
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          6,
+          11
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          -2,
+          3
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          10,
+          15
+        ],
+        "d_exp": [
+          10,
+          16
+        ],
+        "npc_bond": {
+          "advisor": 15
+        },
+        "result": "{npc_advisor} bất ngờ với bản tóm tắt cẩn thận của bạn và cộng thêm điểm khuyến khích!"
+      }
+    ]
+  },
+  {
+    "id": "npc_tm_coffee_sprint",
+    "arc": "npc_teammate",
+    "npc_role": "teammate",
+    "category": "hoc_tap",
+    "title": "💻 Chạy Sprint PBL ở quán cà phê đường Ngô Sĩ Liên cùng {npc_teammate}",
+    "weight": 22,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "{npc_teammate} ({npc_teammate_trait}) rủ bạn ra quán cà phê yên tĩnh gần Cổng phụ B chốt kiến trúc hệ thống và chia rõ từng đầu việc trên Trello.",
+    "choices": [
+      {
+        "label": "Gọi 2 ly cà phê sữa đá, cùng ngồi hoàn thiện khung dự án cực nét",
+        "d_health": [
+          -3,
+          1
+        ],
+        "d_happiness": [
+          9,
+          14
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          -8,
+          -2
+        ],
+        "d_money": [
+          -65000,
+          -35000
+        ],
+        "d_friends": [
+          7,
+          12
+        ],
+        "d_exp": [
+          10,
+          16
+        ],
+        "npc_bond": {
+          "teammate": 16
+        },
+        "result": "Lộ trình nhóm rõ như ban ngày — cả hai tự tin ăn chắc điểm A đồ án!"
+      },
+      {
+        "label": "Kéo nhau lên sảnh tự học Khu L điều hòa miễn phí làm bài (0đ)",
+        "d_health": [
+          -2,
+          2
+        ],
+        "d_happiness": [
+          7,
+          12
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -6,
+          -1
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          6,
+          10
+        ],
+        "d_exp": [
+          8,
+          13
+        ],
+        "npc_bond": {
+          "teammate": 13
+        },
+        "result": "Không tốn đồng nào mà vẫn xong sạch 50% khối lượng tuần này!"
+      }
+    ]
+  },
+  {
+    "id": "npc_tm_debug_rescue",
+    "arc": "npc_teammate",
+    "npc_role": "teammate",
+    "category": "hoc_tap",
+    "title": "🛠️ {npc_teammate} giải cứu lỗi 'ma ám' lúc bạn sắp bỏ cuộc",
+    "weight": 20,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Bạn ngồi kẹt 4 tiếng liền với một lỗi khó hiểu trong bài thực hành {subject}. {npc_teammate} ghé qua liếc màn hình 5 phút và chỉ đúng ngay nguyên nhân gốc rễ!",
+    "choices": [
+      {
+        "label": "Học hỏi ngay cách debug bài bản của {npc_teammate} (0đ)",
+        "d_health": [
+          1,
+          4
+        ],
+        "d_happiness": [
+          11,
+          17
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          -14,
+          -7
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          7,
+          12
+        ],
+        "d_exp": [
+          9,
+          15
+        ],
+        "npc_bond": {
+          "teammate": 15
+        },
+        "result": "Cảm giác chương trình/mạch chạy xanh lè sau 4 tiếng bế tắc thật không gì sướng bằng!"
+      }
+    ]
+  },
+  {
+    "id": "npc_tm_slide_rehearsal",
+    "arc": "npc_teammate",
+    "npc_role": "teammate",
+    "category": "hoc_tap",
+    "title": "🎤 Tập thuyết trình phản biện thử cùng {npc_teammate}",
+    "weight": 20,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 5
+    },
+    "description": "Trước buổi báo cáo trước lớp, {npc_teammate} đề nghị hai đứa đứng trước bảng phòng trống Khu B bấm giờ tập nói và đóng vai giảng viên hỏi xoáy.",
+    "choices": [
+      {
+        "label": "Tập dượt nghiêm túc 2 lượt, bịt kín mọi lỗ hổng slide (0đ)",
+        "d_health": [
+          -3,
+          1
+        ],
+        "d_happiness": [
+          8,
+          13
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -10,
+          -4
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          6,
+          11
+        ],
+        "d_exp": [
+          11,
+          17
+        ],
+        "npc_bond": {
+          "teammate": 15
+        },
+        "result": "Khả năng thuyết trình kỹ thuật của bạn mượt mà hơn hẳn — không còn run trước hội đồng!"
+      }
+    ]
+  },
+  {
+    "id": "npc_sr_cv_review",
+    "arc": "npc_senior",
+    "npc_role": "senior",
+    "category": "lam_them",
+    "title": "📄 Đàn anh {npc_senior} sửa CV & Portfolio chuẩn doanh nghiệp Đà Nẵng",
+    "weight": 22,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "{npc_senior} ({npc_senior_trait}) hẹn bạn ra quán nước trước Cổng chính 54 Nguyễn Lương Bằng, mở laptop gạch đỏ và nâng cấp toàn bộ CV + GitHub/Portfolio của bạn.",
+    "choices": [
+      {
+        "label": "Ghi chép cẩn thận từng gạch đầu dòng & mời đàn anh ly nước mía",
+        "d_health": [
+          0,
+          2
+        ],
+        "d_happiness": [
+          10,
+          15
+        ],
+        "d_smarts": [
+          5,
+          8
+        ],
+        "d_stress": [
+          -8,
+          -3
+        ],
+        "d_money": [
+          -45000,
+          -25000
+        ],
+        "d_friends": [
+          6,
+          11
+        ],
+        "d_exp": [
+          15,
+          23
+        ],
+        "npc_bond": {
+          "senior": 16
+        },
+        "set_flags": [
+          "pro_cv_ready"
+        ],
+        "result": "CV từ sơ sài hóa chuyên nghiệp chuẩn kỹ sư — đàn anh bảo nộp đâu cũng qua vòng lọc!"
+      }
+    ]
+  },
+  {
+    "id": "npc_sr_side_task",
+    "arc": "npc_senior",
+    "npc_role": "senior",
+    "category": "lam_them",
+    "title": "💵 Đàn anh {npc_senior} chia sẻ kèo phụ việc kỹ thuật cuối tuần",
+    "weight": 20,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "{npc_senior} đang quá tải vài đầu việc nhỏ (viết script test / vẽ sơ đồ / kiểm thử dữ liệu) và tin tưởng giao lại cho bạn làm trong ngày Chủ nhật với thù lao sòng phẳng.",
+    "choices": [
+      {
+        "label": "Nhận làm chỉn chu giao trước deadline để giữ chữ tín (0đ)",
+        "d_health": [
+          -7,
+          -3
+        ],
+        "d_happiness": [
+          8,
+          13
+        ],
+        "d_smarts": [
+          4,
+          7
+        ],
+        "d_stress": [
+          3,
+          8
+        ],
+        "d_money": [
+          650000,
+          1150000
+        ],
+        "d_exp": [
+          12,
+          18
+        ],
+        "npc_bond": {
+          "senior": 16
+        },
+        "result": "Làm gọn không lỗi, {npc_senior} chuyển khoản ngay lập tức và hứa có kèo lớn sẽ gọi bạn đầu tiên!"
+      }
+    ]
+  },
+  {
+    "id": "npc_sr_old_gear",
+    "arc": "npc_senior",
+    "npc_role": "senior",
+    "category": "doi_song",
+    "title": "🎁 {npc_senior} ra trường tặng lại kho giáo trình & dụng cụ thực hành!",
+    "weight": 20,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Dọn phòng trọ chuyển vào trung tâm đi làm, {npc_senior} gom cả thùng giáo trình Bách Khoa, sổ tay công thức và bộ dụng cụ thực hành quý giá nhắn bạn qua nhận miễn phí.",
+    "choices": [
+      {
+        "label": "Qua phụ đàn anh chuyển đồ rồi ôm trọn kho báu tài liệu về phòng (0đ)",
+        "d_health": [
+          -3,
+          1
+        ],
+        "d_happiness": [
+          12,
+          18
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          -10,
+          -4
+        ],
+        "d_money": [
+          250000,
+          450000
+        ],
+        "d_friends": [
+          7,
+          12
+        ],
+        "d_exp": [
+          8,
+          13
+        ],
+        "npc_bond": {
+          "senior": 15
+        },
+        "result": "Tiết kiệm được khối tiền mua sách vở mà còn nhận được cả những dòng ghi chú vàng của đàn anh!"
+      }
+    ]
+  },
+  {
+    "id": "npc_ll_home_food",
+    "arc": "npc_landlord",
+    "npc_role": "landlord",
+    "category": "doi_song",
+    "title": "🍲 {npc_landlord} nấu nồi chè đậu xanh / bánh canh mời cả xóm trọ!",
+    "weight": 22,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Cuối tuần mát trời, {npc_landlord} ({npc_landlord_trait}) nấu hẳn một nồi đồ ăn quê thơm phức mang sang gõ cửa từng phòng sinh viên Bách Khoa.",
+    "choices": [
+      {
+        "label": "Phụ {npc_landlord} dọn chén, ngồi hỏi thăm chuyện sức khỏe cho cô/chú vui (0đ)",
+        "d_health": [
+          6,
+          11
+        ],
+        "d_happiness": [
+          11,
+          17
+        ],
+        "d_stress": [
+          -14,
+          -7
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          4,
+          8
+        ],
+        "npc_bond": {
+          "landlord": 18
+        },
+        "result": "{npc_landlord} cười tít mắt khen sinh viên Bách Khoa lễ phép, còn múc thêm cho bạn một tô đầy!"
+      }
+    ]
+  },
+  {
+    "id": "npc_ll_wifi_fix",
+    "arc": "npc_landlord",
+    "npc_role": "landlord",
+    "category": "doi_song",
+    "title": "📶 Cả dãy trọ rớt Wi-Fi — {npc_landlord} nhờ 'kỹ sư tương lai' ra tay!",
+    "weight": 20,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Router Wi-Fi của dãy trọ chập chờn suốt từ sáng, {npc_landlord} biết bạn học Bách Khoa Đà Nẵng nên nhờ bạn xem giúp đỡ phải gọi thợ ngoài.",
+    "choices": [
+      {
+        "label": "Bấm lại đầu dây mạng & cấu hình lại router chạy vù vù trong 15 phút (0đ)",
+        "d_health": [
+          -2,
+          1
+        ],
+        "d_happiness": [
+          9,
+          14
+        ],
+        "d_smarts": [
+          2,
+          5
+        ],
+        "d_stress": [
+          -6,
+          -2
+        ],
+        "d_money": [
+          150000,
+          300000
+        ],
+        "d_exp": [
+          7,
+          12
+        ],
+        "npc_bond": {
+          "landlord": 18
+        },
+        "result": "Wi-Fi căng đét 5 vạch! {npc_landlord} nhất quyết trừ thẳng tiền điện tháng này để cảm ơn bạn."
+      }
+    ]
+  },
+  {
+    "id": "npc_ll_parttime_tip",
+    "arc": "npc_landlord",
+    "npc_role": "landlord",
+    "category": "lam_them",
+    "title": "📢 {npc_landlord} giới thiệu mối gia sư / phụ quán ruột gần cổng trường",
+    "weight": 20,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Nghe tin người quen gần đường Nguyễn Lương Bằng cần sinh viên ngoan hiền phụ trông lớp / hỗ trợ cuối tuần trả lương tươi, {npc_landlord} nghĩ ngay tới bạn đầu tiên!",
+    "choices": [
+      {
+        "label": "Nhận lời sang phụ 2 buổi cuối tuần kiếm thêm quỹ học phí (0đ)",
+        "d_health": [
+          -6,
+          -2
+        ],
+        "d_happiness": [
+          7,
+          12
+        ],
+        "d_stress": [
+          2,
+          6
+        ],
+        "d_money": [
+          600000,
+          1050000
+        ],
+        "d_exp": [
+          7,
+          12
+        ],
+        "npc_bond": {
+          "landlord": 15
+        },
+        "result": "Chủ quán quý bạn ngay vì được {npc_landlord} bảo chứng — vừa có tiền vừa được bao cơm trưa!"
+      }
+    ]
+  }
+]

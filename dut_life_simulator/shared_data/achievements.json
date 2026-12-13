@@ -1,0 +1,176 @@
+[
+  {
+    "id": "ach_first_grad",
+    "icon": "🎓",
+    "title": "Tân Kỹ Sư Cổng 54",
+    "desc": "Tốt nghiệp Trường ĐH Bách Khoa Đà Nẵng lần đầu tiên."
+  },
+  {
+    "id": "ach_valedictorian",
+    "icon": "👑",
+    "title": "Thủ Khoa Xuất Sắc",
+    "desc": "Tốt nghiệp đúng hạn với GPA ≥ 3.60."
+  },
+  {
+    "id": "ach_vstep_clear",
+    "icon": "🌐",
+    "title": "Vượt Ải VSTEP ĐHĐN",
+    "desc": "Đạt chuẩn đầu ra Tiếng Anh VSTEP."
+  },
+  {
+    "id": "ach_zero_debt_grad",
+    "icon": "💎",
+    "title": "Sạch Bóng Nợ Môn",
+    "desc": "Tốt nghiệp đúng hạn (0 kỳ ngoài) với bảng điểm xanh mướt."
+  },
+  {
+    "id": "ach_rich_student",
+    "icon": "💰",
+    "title": "Triệu Phú Hòa Khánh",
+    "desc": "Sở hữu số dư tài khoản đạt ≥ 15.000.000đ trong một ván chơi."
+  },
+  {
+    "id": "ach_dut_ued",
+    "icon": "💖",
+    "title": "Bách Khoa × Sư Phạm",
+    "desc": "Kích hoạt buff huyền thoại DUT ❤️ UED (độ gắn kết ≥ 50)."
+  },
+  {
+    "id": "ach_soulmate_1",
+    "icon": "🤝",
+    "title": "Tri Kỷ Đầu Tiên",
+    "desc": "Đạt độ thân ♥ ≥ 75 với ít nhất 1 nhân vật NPC."
+  },
+  {
+    "id": "ach_soulmate_3",
+    "icon": "🌟",
+    "title": "Ngôi Sao Giao Tiếp DUT",
+    "desc": "Đạt độ thân ♥ ≥ 75 với cùng lúc 3 nhân vật NPC trong một ván."
+  },
+  {
+    "id": "ach_arc_pbl",
+    "icon": "⚡",
+    "title": "Chiến Thần PBL",
+    "desc": "Hoàn thành trọn vẹn 3/3 chặng Chiến dịch Đội Đồ Án Tử Thần."
+  },
+  {
+    "id": "ach_arc_lab",
+    "icon": "🔬",
+    "title": "Huyền Thoại Phòng Lab",
+    "desc": "Hoàn thành trọn vẹn 3/3 chặng Chiến dịch Phòng Lab & Đua Giải."
+  },
+  {
+    "id": "ach_arc_storm",
+    "icon": "⛈️",
+    "title": "Vượt Bão Miền Trung",
+    "desc": "Hoàn thành trọn vẹn 3/3 chặng Chiến dịch Bão Lớn Hòa Khánh."
+  },
+  {
+    "id": "ach_arc_career",
+    "icon": "💼",
+    "title": "Pre-Offer Kỹ Sư Sớm",
+    "desc": "Hoàn thành trọn vẹn 3/3 chặng Chiến dịch Thực Tập Sớm."
+  },
+  {
+    "id": "ach_arc_romance",
+    "icon": "🌸",
+    "title": "Lời Hẹn Hoa Phượng Đỏ",
+    "desc": "Hoàn thành trọn vẹn 3/3 chặng Chiến dịch Tình Duyên Cụm ĐHĐN."
+  },
+  {
+    "id": "ach_butterfly",
+    "icon": "🦋",
+    "title": "Hiệu Ứng Cánh Bướm",
+    "desc": "Kích hoạt thành công ít nhất 1 sự kiện Hệ quả Cánh bướm."
+  },
+  {
+    "id": "ach_mg_credit",
+    "icon": "⌨️",
+    "title": "Tay Săn F5 00:00",
+    "desc": "Chiến thắng Mini-game Săn Tín Chỉ sv.dut.udn.vn."
+  },
+  {
+    "id": "ach_mg_pbl",
+    "icon": "🔌",
+    "title": "Bậc Thầy Gỡ Bug",
+    "desc": "Chiến thắng Mini-game Gỡ Bug / Nối Mạch Bảo Vệ PBL."
+  },
+  {
+    "id": "ach_map_explorer",
+    "icon": "🗺️",
+    "title": "Thổ Địa Bản Đồ 2D",
+    "desc": "Săn thành công ít nhất 3 điểm sự kiện trên Bản đồ 2D trong một ván."
+  },
+  {
+    "id": "ach_night_owl",
+    "icon": "🌙",
+    "title": "Cú Đêm Sân Trường",
+    "desc": "Khám phá sự kiện bí mật ban đêm trên Bản đồ 2D (KTX / Nhà S / Cổng B / Khu L)."
+  },
+  {
+    "id": "ach_farm_secret",
+    "icon": "🌾",
+    "title": "Về Quê Trồng Rau Nuôi Cá",
+    "desc": "Mở khóa Ending ẩn: Rút hồ sơ về quê mở Pixel Garden!"
+  },
+  {
+    "id": "ach_codex_20",
+    "icon": "📚",
+    "title": "Nhà Sưu Tầm Cốt Truyện",
+    "desc": "Khám phá ít nhất 20 kịch bản cốt truyện khác nhau trong Codex."
+  },
+  {
+    "id": "ach_cntt_arc",
+    "icon": "💻",
+    "title": "Kiến Trúc Sư Phần Mềm DUT",
+    "desc": "Hoàn thành Chiến dịch độc quyền ngành CNTT (3/3) hoặc mở Kết cục độc quyền CNTT."
+  },
+  {
+    "id": "ach_ktmt_arc",
+    "icon": "🧩",
+    "title": "Kỹ Sư Bán Dẫn Hòa Liên",
+    "desc": "Hoàn thành Chiến dịch độc quyền ngành KTMT (3/3) hoặc mở Kết cục độc quyền KTMT."
+  },
+  {
+    "id": "ach_dtvt_arc",
+    "icon": "📡",
+    "title": "Bậc Thầy Sóng 5G DUT",
+    "desc": "Hoàn thành Chiến dịch độc quyền ngành ĐT-VT (3/3) hoặc mở Kết cục độc quyền ĐT-VT."
+  },
+  {
+    "id": "ach_tdh_arc",
+    "icon": "🤖",
+    "title": "Nhà Vô Địch Robocon DUT",
+    "desc": "Hoàn thành Chiến dịch độc quyền ngành TĐH (3/3) hoặc mở Kết cục độc quyền TĐH."
+  },
+  {
+    "id": "ach_ck_arc",
+    "icon": "⚙️",
+    "title": "Bàn Tay Thép Xưởng Khu H",
+    "desc": "Hoàn thành Chiến dịch độc quyền ngành Cơ khí (3/3) hoặc mở Kết cục độc quyền CK."
+  },
+  {
+    "id": "ach_ot_arc",
+    "icon": "🏎️",
+    "title": "Tay Đua Sinh Thái & EV DUT",
+    "desc": "Hoàn thành Chiến dịch độc quyền ngành Ô tô (3/3) hoặc mở Kết cục độc quyền OT."
+  },
+  {
+    "id": "ach_xddd_arc",
+    "icon": "🏗️",
+    "title": "Chỉ Huy Trưởng Chống Bão DUT",
+    "desc": "Hoàn thành Chiến dịch độc quyền ngành Xây dựng (3/3) hoặc mở Kết cục độc quyền XDDD."
+  },
+  {
+    "id": "ach_kthh_arc",
+    "icon": "🧪",
+    "title": "Bậc Thầy Chuẩn Độ & Quy Trình",
+    "desc": "Hoàn thành Chiến dịch độc quyền ngành Hóa/TP (3/3) hoặc mở Kết cục độc quyền KTHH."
+  },
+  {
+    "id": "ach_interdisciplinary",
+    "icon": "🤝",
+    "title": "Cầu Nối Liên Ngành 8 Khoa",
+    "desc": "Tham gia thành công ít nhất 1 dự án Đồ án Liên ngành DUT phối hợp cùng các khoa bạn."
+  }
+]

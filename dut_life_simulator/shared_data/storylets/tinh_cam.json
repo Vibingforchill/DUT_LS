@@ -1,0 +1,377 @@
+[
+  {
+    "id": "st_ued_rainy_umbrella",
+    "arc": "dut_ued_romance",
+    "category": "tinh_cam",
+    "title": "💖 Định mệnh dưới mưa trước cổng 459 Tôn Đức Thắng (UED)",
+    "weight": 34,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 4,
+      "forbid_flags": [
+        "ued_umbrella_met"
+      ],
+      "forbid_partner": true
+    },
+    "description": "Chiều mưa rào Liên Chiểu, bạn trú mưa trước tiệm photo giữa cổng DUT và cổng UED thì thấy một bạn sinh viên Sư phạm đang ôm tập giáo án ướt lướt thướt chưa có áo mưa.",
+    "choices": [
+      {
+        "label": "Đưa áo mưa dự phòng của mình & mời trú chung uống trà nóng",
+        "d_health": [
+          -2,
+          3
+        ],
+        "d_happiness": [
+          14,
+          22
+        ],
+        "d_stress": [
+          -16,
+          -9
+        ],
+        "d_money": [
+          -60000,
+          -30000
+        ],
+        "d_romance": [
+          16,
+          25
+        ],
+        "d_exp": [
+          3,
+          6
+        ],
+        "set_partner_school": "Đại học Sư phạm - ĐH Đà Nẵng (UED)",
+        "set_flags": [
+          "ued_umbrella_met"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 4,
+            "storylet_id": "st_delayed_ued_thanks"
+          }
+        ],
+        "result": "Ánh mắt cảm động và nụ cười hiền của sinh viên UED khiến cơn mưa chiều bỗng hóa ngọt ngào!"
+      },
+      {
+        "label": "Che ô đưa bạn ấy sang tận trạm xe buýt rồi vẫy tay chào lịch sự (0đ)",
+        "d_health": [
+          0,
+          3
+        ],
+        "d_happiness": [
+          9,
+          15
+        ],
+        "d_stress": [
+          -10,
+          -4
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_romance": [
+          8,
+          14
+        ],
+        "d_friends": [
+          5,
+          9
+        ],
+        "set_flags": [
+          "ued_umbrella_met"
+        ],
+        "result": "Một cử chỉ đẹp chuẩn chất nghĩa hiệp của sinh viên Bách Khoa Đà Nẵng!"
+      }
+    ]
+  },
+  {
+    "id": "st_delayed_ued_thanks",
+    "arc": "dut_ued_romance",
+    "category": "tinh_cam",
+    "butterfly": true,
+    "title": "🦋 Bưu thiếp viết tay & Hộp bánh từ người thương UED!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_flags": [
+        "ued_umbrella_met"
+      ],
+      "require_partner": true
+    },
+    "description": "Hiệu ứng cánh bướm! Người bạn Sư phạm (UED) hôm mưa năm nào bất ngờ tìm tận cổng Khu F để trả lại chiếc áo mưa được giặt thơm phức kèm hộp bánh tự làm và bộ tài liệu luyện Speaking VSTEP!",
+    "choices": [
+      {
+        "label": "Rủ bạn ấy ra biển Nguyễn Tất Thành ngắm hoàng hôn ăn bánh (0đ)",
+        "d_health": [
+          4,
+          8
+        ],
+        "d_happiness": [
+          16,
+          24
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -22,
+          -14
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_romance": [
+          16,
+          24
+        ],
+        "d_exp": [
+          6,
+          11
+        ],
+        "set_flags": [
+          "dut_ued_soulmate"
+        ],
+        "result": "Khoảnh khắc đẹp như phim thanh xuân giữa hai ngôi trường hàng xóm DUT ❤️ UED!"
+      }
+    ]
+  },
+  {
+    "id": "st_partner_exchange_distance",
+    "arc": "romance_trial",
+    "category": "tinh_cam",
+    "title": "Thử thách tình yêu: Người yêu có suất thực tập / trao đổi xa 1 kỳ",
+    "weight": 30,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 4,
+      "require_partner": true,
+      "forbid_flags": [
+        "survived_ldr"
+      ]
+    },
+    "description": "Người yêu hiện tại nhận được cơ hội đi kiến tập / trao đổi sinh viên xa Đà Nẵng suốt 3 tháng. Cả hai đều lo khoảng cách và lịch đồ án dày đặc sẽ làm phai nhạt tình cảm.",
+    "choices": [
+      {
+        "label": "Hết lòng ủng hộ & hẹn video call học bài chung mỗi tối (0đ)",
+        "d_health": [
+          -2,
+          2
+        ],
+        "d_happiness": [
+          8,
+          15
+        ],
+        "d_smarts": [
+          4,
+          8
+        ],
+        "d_stress": [
+          -8,
+          -2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_romance": [
+          14,
+          22
+        ],
+        "d_exp": [
+          6,
+          10
+        ],
+        "set_flags": [
+          "survived_ldr"
+        ],
+        "result": "Sự trưởng thành và tin tưởng giúp hai bạn vượt qua 3 tháng yêu xa còn bền chặt hơn xưa!"
+      },
+      {
+        "label": "Bắt xe khách ghé thăm bất ngờ dịp cuối tuần kèm bó hoa nhỏ",
+        "d_health": [
+          -6,
+          -2
+        ],
+        "d_happiness": [
+          16,
+          24
+        ],
+        "d_stress": [
+          -16,
+          -8
+        ],
+        "d_money": [
+          -420000,
+          -240000
+        ],
+        "d_romance": [
+          20,
+          28
+        ],
+        "set_flags": [
+          "survived_ldr"
+        ],
+        "result": "Khoảnh khắc bất ngờ khiến người yêu vỡ òa hạnh phúc — kỷ niệm không thể nào quên!"
+      }
+    ]
+  },
+  {
+    "id": "st_library_study_spark",
+    "arc": "campus_romance",
+    "category": "tinh_cam",
+    "title": "Tờ giấy note màu vàng trên bàn tầng 2 Trung tâm Học liệu DUT",
+    "weight": 28,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 4
+    },
+    "description": "Ngồi ngủ gục sau 4 tiếng cày bài ở Trung tâm Học liệu Khu L, bạn tỉnh dậy thấy bên cạnh laptop có hộp sữa đậu nành và tờ giấy note: 'Cố lên nhé bạn Bách Khoa, sắp qua mùa thi rồi!'",
+    "choices": [
+      {
+        "label": "Mỉm cười viết lại lời cảm ơn & để lại thông tin làm quen (0đ)",
+        "d_health": [
+          3,
+          6
+        ],
+        "d_happiness": [
+          12,
+          19
+        ],
+        "d_smarts": [
+          4,
+          8
+        ],
+        "d_stress": [
+          -14,
+          -7
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_romance": [
+          8,
+          15
+        ],
+        "d_friends": [
+          5,
+          10
+        ],
+        "result": "Một tia nắng nhỏ giữa mùa thi căng thẳng khiến bạn có thêm động lực cày điểm A!"
+      },
+      {
+        "label": "Uống sữa nạp năng lượng rồi tập trung giải nốt đề thi thử (0đ)",
+        "d_health": [
+          3,
+          6
+        ],
+        "d_happiness": [
+          7,
+          12
+        ],
+        "d_smarts": [
+          7,
+          11
+        ],
+        "d_stress": [
+          -8,
+          -3
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          5,
+          9
+        ],
+        "result": "Đầu óc tỉnh táo lạ thường, bạn hoàn thiện đề cương trước khi thư viện đóng cửa."
+      }
+    ]
+  },
+  {
+    "id": "st_love_bridge_confession",
+    "arc": "romance_milestone",
+    "category": "tinh_cam",
+    "title": "Buổi tối lãng mạn tại Cầu Tình Yêu Sông Hàn",
+    "weight": 26,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 5,
+      "require_partner": true
+    },
+    "description": "Đèn lồng đỏ hình trái tim sáng rực dọc Cầu Tình Yêu bên bờ Đông Sông Hàn. Người yêu nắm tay bạn hỏi về dự định sau khi tốt nghiệp Đại học Bách Khoa Đà Nẵng.",
+    "choices": [
+      {
+        "label": "Hứa cùng nhau cố gắng ra trường đúng hạn & lập nghiệp tại Đà Nẵng (0đ)",
+        "d_health": [
+          3,
+          6
+        ],
+        "d_happiness": [
+          16,
+          24
+        ],
+        "d_smarts": [
+          3,
+          6
+        ],
+        "d_stress": [
+          -20,
+          -12
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_romance": [
+          16,
+          24
+        ],
+        "d_exp": [
+          5,
+          10
+        ],
+        "set_flags": [
+          "danang_promise"
+        ],
+        "result": "Cả hai cùng có mục tiêu rõ ràng cho tương lai — tình yêu trở thành điểm tựa vững chắc nhất!"
+      },
+      {
+        "label": "Mua ổ khóa khắc tên hai đứa treo lên lan can Cầu Tình Yêu",
+        "d_health": [
+          2,
+          5
+        ],
+        "d_happiness": [
+          18,
+          25
+        ],
+        "d_stress": [
+          -22,
+          -14
+        ],
+        "d_money": [
+          -150000,
+          -80000
+        ],
+        "d_romance": [
+          18,
+          26
+        ],
+        "set_flags": [
+          "danang_promise"
+        ],
+        "result": "Chiếc khóa nhỏ lưu giữ lời hẹn ước thanh xuân bên dòng sông Hàn lộng gió!"
+      }
+    ]
+  }
+]

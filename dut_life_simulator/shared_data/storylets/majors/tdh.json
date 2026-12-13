@@ -1,0 +1,725 @@
+[
+  {
+    "id": "tdh_arc_s1",
+    "arc": "arc_tdh_robocon",
+    "arc_id": "arc_tdh_robocon",
+    "arc_stage": 1,
+    "arc_total": 3,
+    "major_tag": "TDH",
+    "category": "hoc_tap",
+    "title": "🤖 [Chiến dịch TĐH 1/3] Đấu nối Tủ Điện Khởi Động Từ tại Xưởng Khu H — Khoảnh khắc gạt cầu dao!",
+    "weight": 44,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 3,
+      "require_majors": [
+        "TDH"
+      ],
+      "forbid_flags": [
+        "tdh_arc_s1_done"
+      ]
+    },
+    "description": "Áo bảo hộ xanh Khoa Điện ướt đẫm mồ hôi giữa Xưởng Khu H! Bạn và {npc_teammate} ({npc_teammate_trait}) vừa đi dây xong tủ điều khiển đảo chiều động cơ 3 pha. Thầy cầm tay đặt lên aptomat tổng chuẩn bị đóng điện kiểm tra ngắn mạch!",
+    "choices": [
+      {
+        "label": "Xin thầy 3 phút dùng đồng hồ VOM đo thông mạch khóa chéo lần cuối trước khi đóng điện (0đ)",
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          11,
+          17
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          2,
+          7
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          9,
+          15
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "npc_bond": {
+          "teammate": 12,
+          "advisor": 10
+        },
+        "set_flags": [
+          "tdh_arc_s1_done",
+          "tdh_safe_wiring"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "tdh_arc_s2"
+          }
+        ],
+        "result": "Phát hiện kịp 1 dây đấu nhầm tiếp điểm thường đóng! Đóng aptomat động cơ quay đảo chiều êm ru không một tia lửa!"
+      },
+      {
+        "label": "Tự tin vào sơ đồ đã vẽ — nín thở chờ thầy gạt cầu dao ngay! (0đ)",
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          6,
+          12
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          6,
+          12
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          5,
+          9
+        ],
+        "d_exp": [
+          10,
+          16
+        ],
+        "npc_bond": {
+          "teammate": 8
+        },
+        "set_flags": [
+          "tdh_arc_s1_done"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "tdh_arc_s2"
+          }
+        ],
+        "result": "Tiếng 'cạch' của contactor vang lên dứt khoát — đèn báo xanh sáng rực, cả xưởng vỗ tay!"
+      }
+    ]
+  },
+  {
+    "id": "tdh_arc_s2",
+    "arc": "arc_tdh_robocon",
+    "arc_id": "arc_tdh_robocon",
+    "arc_stage": 2,
+    "arc_total": 3,
+    "major_tag": "TDH",
+    "category": "hoc_tap",
+    "butterfly": true,
+    "title": "🤖 [Chiến dịch TĐH 2/3] Lập trình PLC Siemens S7-1200 & Dây chuyền phân loại SCADA!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "TDH"
+      ],
+      "require_flags": [
+        "tdh_arc_s1_done"
+      ]
+    },
+    "description": "2 giờ sáng tại phòng Lab Khoa Điện! Dây chuyền băng tải phân loại sản phẩm theo màu của nhóm bạn chạy mượt 90%, nhưng khi tăng tốc động cơ biến tần thì cảm biến quang đọc bị trễ nhịp làm tay gạt khí nén đẩy trượt!",
+    "choices": [
+      {
+        "label": "★ [Tay Nghề Tủ Điện] Viết lại khối ngắt tốc độ cao (HSC) & tinh chỉnh PID trên TIA Portal! (0đ)",
+        "require_flags": [
+          "tdh_safe_wiring"
+        ],
+        "d_health": [
+          -7,
+          -3
+        ],
+        "d_happiness": [
+          15,
+          22
+        ],
+        "d_smarts": [
+          9,
+          14
+        ],
+        "d_stress": [
+          -4,
+          2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          10,
+          16
+        ],
+        "d_exp": [
+          20,
+          30
+        ],
+        "npc_bond": {
+          "teammate": 14,
+          "advisor": 12
+        },
+        "set_flags": [
+          "tdh_arc_s2_done",
+          "tdh_plc_master"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "tdh_arc_s3"
+          }
+        ],
+        "result": "Băng tải chạy tốc độ tối đa, tay gạt phân loại chính xác 50/50 sản phẩm — {npc_advisor} gọi thẳng vào đội Robocon DUT!"
+      },
+      {
+        "label": "Mua thêm cảm biến tiệm cận loại xịn gắn bổ sung để tăng độ ổn định tín hiệu",
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          8,
+          13
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          2,
+          6
+        ],
+        "d_money": [
+          -250000,
+          -140000
+        ],
+        "d_teachers": [
+          7,
+          11
+        ],
+        "d_exp": [
+          14,
+          20
+        ],
+        "npc_bond": {
+          "teammate": 10
+        },
+        "set_flags": [
+          "tdh_arc_s2_done",
+          "tdh_plc_master"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "tdh_arc_s3"
+          }
+        ],
+        "result": "Tín hiệu sạch nhiễu 100%, màn hình HMI/SCADA hiển thị số lượng đếm chuẩn không lệch một đơn vị!"
+      },
+      {
+        "label": "Hạ nhẹ tần số biến tần xuống 35Hz cho dây chuyền chạy chậm mà chắc (0đ)",
+        "d_health": [
+          1,
+          4
+        ],
+        "d_happiness": [
+          4,
+          9
+        ],
+        "d_smarts": [
+          4,
+          7
+        ],
+        "d_stress": [
+          -5,
+          0
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          9,
+          14
+        ],
+        "set_flags": [
+          "tdh_arc_s2_done"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "tdh_arc_s3"
+          }
+        ],
+        "result": "Tốc độ hơi khiêm tốn nhưng hệ thống chạy bền bỉ không một lỗi trong buổi chấm."
+      }
+    ]
+  },
+  {
+    "id": "tdh_arc_s3",
+    "arc": "arc_tdh_robocon",
+    "arc_id": "arc_tdh_robocon",
+    "arc_stage": 3,
+    "arc_total": 3,
+    "major_tag": "TDH",
+    "category": "hoc_tap",
+    "butterfly": true,
+    "title": "🤖 [Chiến dịch TĐH 3/3 — Chung kết] Đêm Chung Kết Robocon DUT — Bùng cháy sân đấu!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "TDH"
+      ],
+      "require_flags": [
+        "tdh_arc_s2_done"
+      ]
+    },
+    "description": "Khán đài chật kín sinh viên Bách Khoa Đà Nẵng reo vang! Robot tự hành của đội bạn bước vào trận chung kết quyết định — chỉ cần chạy dò line siêu tốc và bắn trúng mục tiêu cuối cùng là chạm tay vào cúp Vô địch Robocon!",
+    "choices": [
+      {
+        "label": "★ [Chiến Thuật PID Tuyệt Đỉnh] Kích hoạt chế độ Turbo dò line — ăn điểm tuyệt đối trong 42 giây! (0đ)",
+        "require_flags": [
+          "tdh_plc_master"
+        ],
+        "d_health": [
+          -6,
+          -2
+        ],
+        "d_happiness": [
+          20,
+          28
+        ],
+        "d_smarts": [
+          9,
+          14
+        ],
+        "d_stress": [
+          -18,
+          -10
+        ],
+        "d_money": [
+          2000000,
+          3200000
+        ],
+        "d_gpa": [
+          0.14,
+          0.24
+        ],
+        "d_teachers": [
+          14,
+          20
+        ],
+        "d_friends": [
+          10,
+          16
+        ],
+        "d_exp": [
+          30,
+          44
+        ],
+        "d_credits": [
+          3,
+          3
+        ],
+        "npc_bond": {
+          "advisor": 18,
+          "teammate": 18
+        },
+        "set_flags": [
+          "tdh_robocon_champion",
+          "tdh_arc_s3_done"
+        ],
+        "result": "CHIẾN THẮNG TUYỆT ĐỐI! Cả nhà thi đấu vỡ òa tung hô đội Khoa Điện DUT — cúp Vô địch, tiền thưởng lớn & +3 TC!"
+      },
+      {
+        "label": "Chạy tốc độ tiêu chuẩn ăn chắc từng mục tiêu để bảo toàn điểm số (0đ)",
+        "d_health": [
+          -2,
+          2
+        ],
+        "d_happiness": [
+          13,
+          19
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          -12,
+          -5
+        ],
+        "d_money": [
+          900000,
+          1500000
+        ],
+        "d_gpa": [
+          0.08,
+          0.14
+        ],
+        "d_teachers": [
+          9,
+          14
+        ],
+        "d_exp": [
+          20,
+          28
+        ],
+        "d_credits": [
+          2,
+          2
+        ],
+        "npc_bond": {
+          "advisor": 10,
+          "teammate": 12
+        },
+        "set_flags": [
+          "tdh_robocon_champion",
+          "tdh_arc_s3_done"
+        ],
+        "result": "Robot hoàn thành trọn vẹn bài thi không một lỗi va chạm — đội bạn giành giải cao kèm +2 TC!"
+      }
+    ]
+  },
+  {
+    "id": "tdh_bode_nyquist_night",
+    "arc": "major_tdh",
+    "major_tag": "TDH",
+    "category": "hoc_tap",
+    "title": "📈 Đêm vẽ tay Biểu đồ Bode & Quỹ đạo nghiệm số — Lý thuyết Điều khiển Tự động!",
+    "weight": 36,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 4,
+      "require_majors": [
+        "TDH"
+      ],
+      "forbid_flags": [
+        "tdh_control_pro"
+      ]
+    },
+    "description": "Giấy kẻ ô ly phủ kín mặt bàn phòng trọ! Môn Lý thuyết Điều khiển Tự động 1 khiến cả lớp vò đầu bứt tai với tiêu chuẩn ổn định Routh-Hurwitz, Nyquist và thiết kế bộ điều khiển PID.",
+    "choices": [
+      {
+        "label": "Vừa vẽ tay từng đường tiệm cận Bode vừa kiểm tra lại bằng MATLAB Simulink (0đ)",
+        "d_health": [
+          -7,
+          -3
+        ],
+        "d_happiness": [
+          8,
+          14
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          3,
+          8
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_gpa": [
+          0.05,
+          0.11
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "d_teachers": [
+          6,
+          10
+        ],
+        "set_flags": [
+          "tdh_control_pro"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 4,
+            "storylet_id": "tdh_bf_hoakhanh_factory"
+          }
+        ],
+        "result": "Vẽ đồ thị mượt như in, bạn nắm trọn nguyên lý ổn định hệ thống — sẵn sàng chinh chiến nhà máy!"
+      },
+      {
+        "label": "Rủ {npc_roommate} & hội Khoa Điện học nhóm thâu đêm chia nhau từng chương (0đ)",
+        "d_health": [
+          -6,
+          -2
+        ],
+        "d_happiness": [
+          8,
+          13
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          -4,
+          2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          9,
+          14
+        ],
+        "d_exp": [
+          10,
+          16
+        ],
+        "npc_bond": {
+          "roommate": 10
+        },
+        "set_flags": [
+          "tdh_control_pro"
+        ],
+        "result": "Anh em Khoa Điện đồng lòng — cả nhóm cùng vượt qua bài kiểm tra giữa kỳ điểm cao!"
+      }
+    ]
+  },
+  {
+    "id": "tdh_bf_hoakhanh_factory",
+    "arc": "major_tdh",
+    "major_tag": "TDH",
+    "category": "lam_them",
+    "butterfly": true,
+    "title": "🦋 Kèo bảo trì & cân chỉnh biến tần dây chuyền tại KCN Hòa Khánh!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "TDH"
+      ],
+      "require_flags": [
+        "tdh_control_pro"
+      ]
+    },
+    "description": "Hiệu ứng cánh bướm! Đàn anh {npc_senior} đang phụ trách kỹ thuật tại một nhà máy ở KCN Hòa Khánh (cách trường chỉ 10 phút) cần người vững PID & biến tần sang phụ cân chỉnh hệ thống cuối tuần!",
+    "choices": [
+      {
+        "label": "Khoác áo kỹ sư sang KCN Hòa Khánh xử lý ca bảo trì lương siêu thơm! (0đ)",
+        "d_health": [
+          -9,
+          -4
+        ],
+        "d_happiness": [
+          13,
+          20
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          3,
+          8
+        ],
+        "d_money": [
+          2100000,
+          3200000
+        ],
+        "d_exp": [
+          24,
+          34
+        ],
+        "npc_bond": {
+          "senior": 14
+        },
+        "set_flags": [
+          "tdh_factory_pro"
+        ],
+        "result": "Cân chỉnh xong hệ thống điều khiển nhiệt và biến tần chạy êm ru — quản đốc nhà máy trả công sòng phẳng!"
+      }
+    ]
+  },
+  {
+    "id": "tdh_smart_grid_solar",
+    "arc": "major_tdh",
+    "major_tag": "TDH",
+    "category": "hoc_tap",
+    "title": "☀️ Dự án Năng lượng Mặt trời & Lưới điện Thông minh Miền Trung",
+    "weight": 34,
+    "once_only": true,
+    "conditions": {
+      "min_year": 3,
+      "max_year": 5,
+      "require_majors": [
+        "TDH"
+      ]
+    },
+    "description": "Miền Trung nắng gió quanh năm là mỏ vàng năng lượng tái tạo! {npc_advisor} rủ bạn cùng làm chuyên đề thiết kế bộ inverter hòa lưới và tối ưu bám điểm công suất cực đại (MPPT) cho hệ thống pin mặt trời.",
+    "choices": [
+      {
+        "label": "Bắt tay dựng mô phỏng MPPT & đo thực nghiệm tấm pin trên sân thượng (0đ)",
+        "d_health": [
+          -6,
+          -2
+        ],
+        "d_happiness": [
+          11,
+          17
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          2,
+          7
+        ],
+        "d_money": [
+          450000,
+          850000
+        ],
+        "d_teachers": [
+          10,
+          15
+        ],
+        "d_exp": [
+          18,
+          28
+        ],
+        "npc_bond": {
+          "advisor": 14
+        },
+        "set_flags": [
+          "tdh_green_grid"
+        ],
+        "result": "Hiệu suất bám MPPT đạt 98.5%! Đề tài nhận phụ cấp nghiên cứu từ Khoa Điện!"
+      }
+    ]
+  },
+  {
+    "id": "tdh_khuh_electric_shop",
+    "arc": "major_tdh",
+    "major_tag": "TDH",
+    "zone_id": "khu_h",
+    "hotspot_kind": "opportunity",
+    "category": "hoc_tap",
+    "title": "⚡ [TĐH • Xưởng Khu H] Buổi mở xưởng tự do thực hành Đấu Tủ Điện Công Nghiệp!",
+    "weight": 32,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5,
+      "require_majors": [
+        "TDH"
+      ]
+    },
+    "description": "Xưởng Thực tập Điện Khu H chiều nay mở cửa cho sinh viên Khoa Điện lên thực hành đi máng dây, bấm đầu cosse và kiểm tra rơ-le nhiệt cùng các thầy kỹ thuật viên kỳ cựu.",
+    "choices": [
+      {
+        "label": "Xắn tay áo đi dây tủ điện gọn như kẻ chỉ — luyện tay nghề chuẩn nhà máy! (0đ)",
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          10,
+          16
+        ],
+        "d_smarts": [
+          7,
+          11
+        ],
+        "d_stress": [
+          -6,
+          -1
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          8,
+          13
+        ],
+        "d_exp": [
+          15,
+          23
+        ],
+        "result": "Thầy xưởng chụp ảnh tủ điện bạn đi dây làm mẫu trưng bày cho khóa sau!"
+      }
+    ]
+  },
+  {
+    "id": "tdh_khuk_robot_garage",
+    "arc": "major_tdh",
+    "major_tag": "TDH",
+    "zone_id": "khu_k",
+    "hotspot_kind": "secret",
+    "category": "hoc_tap",
+    "title": "🟣 [TĐH • Khu K] Gara Chế tạo Robot — Đêm thử nghiệm cảm biến LiDAR & Servo!",
+    "weight": 30,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 5,
+      "require_majors": [
+        "TDH"
+      ]
+    },
+    "description": "Góc xưởng Khu K phía Tây Bắc trường luôn rộn ràng tiếng máy cắt nhôm và động cơ bước của CLB Robocon DUT. Đàn anh mời bạn vào thử thuật toán tự tránh vật cản trên khung robot mới.",
+    "choices": [
+      {
+        "label": "Nạp code điều khiển Servo & test chạy thực tế vòng quanh sân Khu K! (0đ)",
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          13,
+          20
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          -10,
+          -4
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          9,
+          14
+        ],
+        "d_exp": [
+          18,
+          28
+        ],
+        "npc_bond": {
+          "teammate": 12
+        },
+        "result": "Robot lách qua mọi chướng ngại vật mượt mà — tinh thần Robocon Bách Khoa bùng cháy!"
+      }
+    ]
+  }
+]

@@ -1,0 +1,714 @@
+{
+  "2ac3f0422cdd": {
+    "id": "2ac3f0422cdd",
+    "name": "Nguyễn Minh Khang",
+    "gender": "male",
+    "major": "KTMT",
+    "major_name": "Kỹ thuật Máy tính (Hệ thống nhúng & Vi mạch)",
+    "world_seed": 511668683235,
+    "turn_count": 1,
+    "origin_id": "danang_local",
+    "origin_name": "Thổ địa Đà Nẵng",
+    "origin_short": "Thổ địa ĐN",
+    "origin_icon": "🌊",
+    "origin_buff": "Tiền khởi đầu +1.5M • Tiết kiệm 700k chi phí sinh hoạt mỗi kỳ",
+    "origin_debuff": "Khóa một số kèo đi khuya • Dễ dính áp lực 'con nhà người ta'",
+    "traits": [
+      "no_rent",
+      "strict_curfew"
+    ],
+    "world_era_id": "central_storm_season",
+    "world_era_name": "Mùa Bão Lịch Sử Miền Trung",
+    "world_era_short": "Mùa Bão Miền Trung",
+    "world_era_icon": "⛈️",
+    "world_era_desc": "Thời tiết Liên Chiểu – Hòa Khánh mưa bão dồn dập suốt nhiều học kỳ. Ngập đường Mẹ Suốt thử thách sức bền, nhưng tình anh em xóm trọ càng thêm gắn kết.",
+    "world_era_buff": "Tăng mạnh điểm gắn kết NPC (+20%) • Dễ kích hoạt Arc Bão Hòa Khánh & giảm tiền trọ",
+    "world_era_debuff": "Dễ gặp biến cố thời tiết & mất điện KTX/xóm trọ hơn",
+    "story_flags": [],
+    "seen_storylets": [],
+    "delayed_events": [],
+    "arc_progress": {},
+    "npc_interact_count_sem": 0,
+    "max_npc_interact_per_sem": 2,
+    "npcs": {
+      "roommate": {
+        "role": "Bạn cùng phòng",
+        "name": "Nguyễn Văn Nam",
+        "trait": "Gọn gàng kỷ luật",
+        "trait_id": "neat_freak",
+        "hint": "Nhắc bạn đi học đúng giờ",
+        "bond": 55
+      },
+      "advisor": {
+        "role": "Cố vấn / GV",
+        "name": "Thầy Bình",
+        "trait": "Đam mê Lab & NCKH",
+        "trait_id": "lab_mentor",
+        "hint": "Rất hay rủ sinh viên làm dự án thực tế",
+        "bond": 45
+      },
+      "teammate": {
+        "role": "Đồng đội PBL",
+        "name": "Phạm Đức Quân",
+        "trait": "Chuyên gia Slide & Thuyết trình",
+        "trait_id": "slide_master",
+        "hint": "Cứu nguy phần báo cáo hội đồng",
+        "bond": 50
+      },
+      "senior": {
+        "role": "Đàn anh/chị DUT",
+        "name": "Trần Phương Thư",
+        "trait": "Founder Startup Đà Nẵng",
+        "trait_id": "startup_dev",
+        "hint": "Hay chia sẻ kèo freelance & thực tập sớm",
+        "bond": 45
+      },
+      "landlord": {
+        "role": "Chủ trọ / KTX",
+        "name": "Chú Ba",
+        "trait": "Thổ địa tin tức Hòa Khánh",
+        "trait_id": "gossip_pro",
+        "hint": "Biết hết các kèo gia sư & quán ngon quanh trường",
+        "bond": 50
+      }
+    },
+    "semester": 1,
+    "phase": 0,
+    "max_semesters": 9,
+    "required_credits": 150,
+    "tuition": 8600000,
+    "health": 84,
+    "happiness": 80,
+    "smarts": 58,
+    "stress": 11,
+    "money": 11000000,
+    "gpa": 2.8,
+    "credits": 0,
+    "english_passed": false,
+    "failed_courses": [],
+    "last_exam_passed": true,
+    "rel_friends": 41,
+    "rel_teachers": 30,
+    "rel_romance": 25,
+    "rel_parents": 72,
+    "exp": 10,
+    "preferred_school": "UED",
+    "partner_school": "",
+    "partner_count": 0,
+    "max_partners": 2,
+    "seen_events": [
+      "[Năm 1 • Kỳ 1] Tiếng chuông giảng đường Khu F — Chào tân binh KTMT"
+    ],
+    "work_count_sem": 0,
+    "max_work_per_sem": 3,
+    "study_count_sem": 0,
+    "max_study_per_sem": 3,
+    "rest_count_sem": 0,
+    "max_rest_per_sem": 2,
+    "exercise_count_sem": 0,
+    "max_exercise_per_sem": 2,
+    "play_game_count_sem": 0,
+    "max_play_game_per_sem": 2,
+    "join_club_count_sem": 0,
+    "max_join_club_per_sem": 2,
+    "date_count_sem": 0,
+    "max_date_per_sem": 2,
+    "hangout_count_sem": 0,
+    "max_hangout_per_sem": 2,
+    "visit_teacher_count_sem": 0,
+    "max_visit_teacher_per_sem": 2,
+    "call_parents_count_sem": 0,
+    "max_call_parents_per_sem": 2,
+    "ask_parents_count_sem": 0,
+    "extra_semesters": 0,
+    "future_outcome": "",
+    "status": "ACTIVE",
+    "rank": "",
+    "pending_event": {
+      "event_type": "major_story",
+      "ai_generated": false,
+      "title": "[Năm 1 • Kỳ 1] Tiếng chuông giảng đường Khu F — Chào tân binh KTMT",
+      "description": "Cầm tấm thẻ sinh viên Bách Khoa còn thơm mùi nhựa mới đi qua cổng 54 Nguyễn Lương Bằng, bạn chính thức chạm trán Giáo dục Thể chất 1 (1 TC). Tân sinh viên DUT chập chững làm quen C++, Giải tích 1 và những buổi tập quân sự nắng cháy da ở Trung tâm GDQP Hòa Khánh. Gió biển Nguyễn Tất Thành thổi lồng lộng đầu tuần, báo hiệu một kỳ học nhiều bất ngờ và thử thách tài chính phía trước.",
+      "choices": [
+        {
+          "label": "Gọi về báo bình an cho ba mẹ rồi lập quỹ tiết kiệm đóng học phí từ sớm (0đ)",
+          "d_health": [
+            3,
+            7
+          ],
+          "d_happiness": [
+            3,
+            7
+          ],
+          "d_smarts": [
+            6,
+            10
+          ],
+          "d_stress": [
+            -3,
+            2
+          ],
+          "d_money": [
+            250000,
+            500000
+          ],
+          "d_parents": [
+            6,
+            11
+          ],
+          "d_teachers": [
+            1,
+            4
+          ],
+          "d_exp": [
+            3,
+            6
+          ],
+          "result": "Ba mẹ khen bạn biết lo xa và gửi thêm ít tiền mở sổ tiết kiệm học phí!",
+          "d_gpa": [
+            0,
+            0
+          ],
+          "d_friends": [
+            0,
+            0
+          ],
+          "d_romance": [
+            0,
+            0
+          ],
+          "d_credits": [
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Xung phong làm lớp phó học tập, chủ động kết nối cố vấn học tập DUT (0đ)",
+          "d_health": [
+            -5,
+            -2
+          ],
+          "d_happiness": [
+            2,
+            6
+          ],
+          "d_smarts": [
+            4,
+            8
+          ],
+          "d_stress": [
+            4,
+            8
+          ],
+          "d_money": [
+            0,
+            0
+          ],
+          "d_friends": [
+            4,
+            9
+          ],
+          "d_teachers": [
+            8,
+            14
+          ],
+          "d_exp": [
+            6,
+            12
+          ],
+          "result": "Thầy cố vấn nhớ mặt bạn ngay từ tuần lễ sinh hoạt công dân đầu tiên!",
+          "d_gpa": [
+            0,
+            0
+          ],
+          "d_romance": [
+            0,
+            0
+          ],
+          "d_parents": [
+            0,
+            0
+          ],
+          "d_credits": [
+            0,
+            0
+          ]
+        },
+        {
+          "label": "💖 Giao lưu CLB liên kết Bách Khoa x Sư Phạm (UED sát vách Tôn Đức Thắng)",
+          "d_health": [
+            -3,
+            1
+          ],
+          "d_happiness": [
+            10,
+            16
+          ],
+          "d_smarts": [
+            3,
+            6
+          ],
+          "d_stress": [
+            -10,
+            -4
+          ],
+          "d_money": [
+            -90000,
+            -40000
+          ],
+          "d_friends": [
+            8,
+            14
+          ],
+          "d_romance": [
+            14,
+            22
+          ],
+          "d_exp": [
+            5,
+            10
+          ],
+          "set_partner_school": "Đại học Sư phạm - ĐH Đà Nẵng (UED)",
+          "result": "Khởi đầu truyền thuyết cặp đôi Bách Khoa x Sư Phạm ngay từ học kỳ đầu tiên!",
+          "d_gpa": [
+            0,
+            0
+          ],
+          "d_teachers": [
+            0,
+            0
+          ],
+          "d_parents": [
+            0,
+            0
+          ],
+          "d_credits": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "log": [
+      "Nhập học ĐH Bách Khoa Đà Nẵng (DUT) ngành Kỹ thuật Máy tính (Hệ thống nhúng & Vi mạch) (Nam)",
+      "[Xuất thân] 🌊 Thổ địa Đà Nẵng • Seed: #511668683235 • Bối cảnh: ⛈️ Mùa Bão Lịch Sử Miền Trung"
+    ],
+    "english_pass_rate": 45,
+    "english_fail_rate": 55,
+    "ued_special_active": false,
+    "daily_story_count_sem": 0,
+    "debt_warnings": 0,
+    "max_debt_turns": 2,
+    "sell_items_sem": 0,
+    "tutoring_sem": 0,
+    "borrow_friends_sem": 0,
+    "active_npc_perks": [],
+    "origin_exam_mod": 0,
+    "origin_proj_mod": 0,
+    "map_hotspot_count_sem": 0,
+    "max_map_hotspot_per_sem": 3,
+    "minigame_credit_sem": 0,
+    "minigame_pbl_sem": 0,
+    "timeline": [
+      {
+        "sem": 1,
+        "year": 1,
+        "phase": 0,
+        "icon": "🌊",
+        "title": "Nhập học DUT — Ngành KTMT",
+        "detail": "Xuất thân: Thổ địa Đà Nẵng • Bối cảnh: ⛈️ Mùa Bão Lịch Sử Miền Trung • Seed #511668683235",
+        "kind": "start"
+      }
+    ],
+    "butterflies_triggered": 0,
+    "map_hotspots_total": 0,
+    "night_hotspot_claimed": false,
+    "minigame_credit_won": false,
+    "minigame_pbl_won": false,
+    "can_farm_retreat": false,
+    "weather": {
+      "id": "storm",
+      "name": "Mưa bão Hòa Khánh",
+      "icon": "⛈️",
+      "desc": "Gió giật mạnh và mưa lớn miền Trung, đường Mẹ Suốt dễ ngập nước!",
+      "effect": "Hoạt động ngoài trời tốn thêm -3 SK • Ở trong nhà/KTX giảm thêm -3 Áp lực"
+    },
+    "time_of_day": {
+      "id": "morning",
+      "name": "Buổi sáng",
+      "icon": "🌅",
+      "desc": "Giảng đường Khu F — Khu C rộn ràng tiếng chuông vào tiết"
+    },
+    "map_hotspots": [
+      {
+        "id": "hs_1_khu_b",
+        "zone_id": "khu_b",
+        "storylet_id": "m2d_khub_projector_crash",
+        "kind": "trouble",
+        "night_only": false,
+        "label": "🔴 [Bản đồ 2D • Khu B] Máy chiếu giảng đường chập chờn ngay trước giờ thuyết trình!",
+        "expires_turn": 2,
+        "claimed": false
+      },
+      {
+        "id": "hs_1_khu_h",
+        "zone_id": "khu_h",
+        "storylet_id": "m2d_khuh_workshop_heat",
+        "kind": "trouble",
+        "night_only": false,
+        "label": "🔴 [Bản đồ 2D • Khu H / Xưởng] Ca thực tập xưởng trưa nắng gắt 38°C!",
+        "expires_turn": 2,
+        "claimed": false
+      },
+      {
+        "id": "hs_1_cong_phu_c",
+        "zone_id": "cong_phu_c",
+        "storylet_id": "m2d_congphuc_rain_flood",
+        "kind": "trouble",
+        "night_only": false,
+        "label": "🔴 [Bản đồ 2D • Cổng phụ C] Mưa trút ngập đoạn đường Ngô Sĩ Liên!",
+        "expires_turn": 2,
+        "claimed": false
+      }
+    ]
+  },
+  "e99ef517761b": {
+    "id": "e99ef517761b",
+    "name": "Nguyễn Minh Khang",
+    "gender": "male",
+    "major": "DTVT",
+    "major_name": "Kỹ thuật Điện tử - Viễn thông",
+    "world_seed": 148756600520,
+    "turn_count": 5,
+    "origin_id": "danang_local",
+    "origin_name": "Thổ địa Đà Nẵng",
+    "origin_short": "Thổ địa ĐN",
+    "origin_icon": "🌊",
+    "origin_buff": "Tiền khởi đầu +1.5M • Tiết kiệm 700k chi phí sinh hoạt mỗi kỳ",
+    "origin_debuff": "Khóa một số kèo đi khuya • Dễ dính áp lực 'con nhà người ta'",
+    "traits": [
+      "no_rent",
+      "strict_curfew"
+    ],
+    "world_era_id": "student_startup_wave",
+    "world_era_name": "Làn Sóng Khởi Nghiệp Sinh Viên",
+    "world_era_short": "Sóng Startup DUT",
+    "world_era_icon": "🚀",
+    "world_era_desc": "CLB sáng tạo, BKDN Techshow và cộng đồng freelance sinh viên Đà Nẵng sôi động chưa từng có. Tiền tươi đổ về dồi dào nếu bạn biết cân bằng thời gian.",
+    "world_era_buff": "+20% tiền làm thêm/gia sư • Dễ mở Arc Thực tập sớm & Kèo Freelance",
+    "world_era_debuff": "Dễ bị cuốn vào dự án ngoài mà lơ là ôn thi nếu không cẩn thận",
+    "story_flags": [],
+    "seen_storylets": [
+      "st_parttime_vs_exam"
+    ],
+    "delayed_events": [],
+    "arc_progress": {},
+    "npc_interact_count_sem": 0,
+    "max_npc_interact_per_sem": 2,
+    "npcs": {
+      "roommate": {
+        "role": "Bạn cùng phòng",
+        "name": "Huỳnh Nhật Khang",
+        "trait": "Cú đêm cày bài",
+        "trait_id": "night_owl",
+        "hint": "Hay thức khuya ôn thi chung",
+        "bond": 55
+      },
+      "advisor": {
+        "role": "Cố vấn / GV",
+        "name": "Thầy Minh",
+        "trait": "Đam mê Lab & NCKH",
+        "trait_id": "lab_mentor",
+        "hint": "Rất hay rủ sinh viên làm dự án thực tế",
+        "bond": 45
+      },
+      "teammate": {
+        "role": "Đồng đội PBL",
+        "name": "Bùi Khánh Huy",
+        "trait": "Trùm phần cứng / Debug",
+        "trait_id": "hardware_geek",
+        "hint": "Xử lý sự cố kỹ thuật siêu nhanh",
+        "bond": 50
+      },
+      "senior": {
+        "role": "Đàn anh/chị DUT",
+        "name": "Nguyễn Gia Phúc",
+        "trait": "Cựu chủ nhiệm CLB",
+        "trait_id": "club_lead",
+        "hint": "Rộng mối quan hệ khắp cụm ĐH Đà Nẵng",
+        "bond": 45
+      },
+      "landlord": {
+        "role": "Chủ trọ / KTX",
+        "name": "Chú Tư",
+        "trait": "Dễ tính thương sinh viên",
+        "trait_id": "kind_aunt",
+        "hint": "Cho khất tiền trọ khi kẹt học phí",
+        "bond": 50
+      }
+    },
+    "semester": 2,
+    "phase": 1,
+    "max_semesters": 9,
+    "required_credits": 150,
+    "tuition": 8600000,
+    "health": 52,
+    "happiness": 100,
+    "smarts": 81,
+    "stress": 35,
+    "money": 15940000,
+    "gpa": 4,
+    "credits": 17,
+    "english_passed": false,
+    "failed_courses": [],
+    "last_exam_passed": true,
+    "rel_friends": 56,
+    "rel_teachers": 32,
+    "rel_romance": 25,
+    "rel_parents": 80,
+    "exp": 54,
+    "preferred_school": "UED",
+    "partner_school": "",
+    "partner_count": 0,
+    "max_partners": 2,
+    "seen_events": [
+      "[Năm 1 • Kỳ 1] Tân sinh viên Điện tử - Viễn thông DUT",
+      "Chuyến phượt Đèo Hải Vân & Bán đảo Sơn Trà cùng hội lớp DUT",
+      "Bùng nổ điểm số môn: Đại số tuyến tính (3 TC)",
+      "Xung đột lịch: Quản lý quán ép tăng ca đúng đêm trước thi!",
+      "Cúp điện toàn khu trọ Hòa Khánh giữa mùa gió Lào trước ngày thi Giải tích 2 (3 TC)!"
+    ],
+    "work_count_sem": 0,
+    "max_work_per_sem": 3,
+    "study_count_sem": 0,
+    "max_study_per_sem": 3,
+    "rest_count_sem": 0,
+    "max_rest_per_sem": 2,
+    "exercise_count_sem": 0,
+    "max_exercise_per_sem": 2,
+    "play_game_count_sem": 0,
+    "max_play_game_per_sem": 2,
+    "join_club_count_sem": 0,
+    "max_join_club_per_sem": 2,
+    "date_count_sem": 0,
+    "max_date_per_sem": 2,
+    "hangout_count_sem": 0,
+    "max_hangout_per_sem": 2,
+    "visit_teacher_count_sem": 0,
+    "max_visit_teacher_per_sem": 2,
+    "call_parents_count_sem": 0,
+    "max_call_parents_per_sem": 2,
+    "ask_parents_count_sem": 0,
+    "extra_semesters": 0,
+    "future_outcome": "",
+    "status": "ACTIVE",
+    "rank": "",
+    "pending_event": {
+      "event_type": "exam_disruption",
+      "ai_generated": false,
+      "title": "Cúp điện toàn khu trọ Hòa Khánh giữa mùa gió Lào trước ngày thi Giải tích 2 (3 TC)!",
+      "description": "Đêm tháng 9 nóng hầm hập 39 độ mà dãy trọ bất ngờ mất điện lúc 10 giờ tối, đúng lúc cần ôn nước rút.",
+      "choices": [
+        {
+          "label": "Ra quán cà phê 24h điều hòa mát lạnh đường Nguyễn Lương Bằng ôn bài",
+          "d_health": [
+            -8,
+            -3
+          ],
+          "d_happiness": [
+            1,
+            5
+          ],
+          "d_smarts": [
+            4,
+            8
+          ],
+          "d_stress": [
+            2,
+            6
+          ],
+          "d_money": [
+            -100000,
+            -50000
+          ],
+          "result": "Cà phê giúp tỉnh táo và bạn ôn trúng gần hết phần trọng tâm.",
+          "d_gpa": [
+            0,
+            0
+          ],
+          "d_friends": [
+            0,
+            0
+          ],
+          "d_teachers": [
+            0,
+            0
+          ],
+          "d_romance": [
+            0,
+            0
+          ],
+          "d_exp": [
+            0,
+            0
+          ],
+          "d_parents": [
+            0,
+            0
+          ],
+          "d_credits": [
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Bật đèn pin điện thoại vừa quạt tay vừa đọc giáo trình tại phòng (0đ)",
+          "d_health": [
+            -10,
+            -4
+          ],
+          "d_happiness": [
+            -7,
+            -2
+          ],
+          "d_smarts": [
+            2,
+            5
+          ],
+          "d_stress": [
+            6,
+            12
+          ],
+          "d_money": [
+            0,
+            0
+          ],
+          "result": "Nóng nực khó chịu nhưng bạn vẫn bám trụ ôn được phần cơ bản.",
+          "d_gpa": [
+            0,
+            0
+          ],
+          "d_friends": [
+            0,
+            0
+          ],
+          "d_teachers": [
+            0,
+            0
+          ],
+          "d_romance": [
+            0,
+            0
+          ],
+          "d_exp": [
+            0,
+            0
+          ],
+          "d_parents": [
+            0,
+            0
+          ],
+          "d_credits": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "log": [
+      "Nhập học ĐH Bách Khoa Đà Nẵng (DUT) ngành Kỹ thuật Điện tử - Viễn thông (Nam)",
+      "[Xuất thân] 🌊 Thổ địa Đà Nẵng • Seed: #148756600520 • Bối cảnh: 🚀 Làn Sóng Khởi Nghiệp Sinh Viên",
+      "[Kỳ 1] [Năm 1 • Kỳ 1] Tân sinh viên Điện tử - Viễn thông DUT -> Ba mẹ khen bạn biết lo xa và gửi thêm ít tiền mở sổ tiết kiệm học phí! (SK +4, TT +6, HL +9, AL +2, Tiền +440.000đ, Thầy cô +2, Ba mẹ +8, EXP +4)",
+      "[Hành động] Thanh lý giáo trình cũ & đồ dùng cá nhân để hồi tiền (TT -6, HL -1, AL +4, Tiền +770.000đ)",
+      "[Hành động] Nhận gia sư cấp tốc / kèm đồ án cho khóa dưới (SK -8, TT +4, HL +4, AL +11, Tiền +2.040.000đ, EXP +6)",
+      "[Hành động] Vay nóng hội bạn thân xoay xở tiền học phí (SK +1, TT -4, AL +6, Tiền +750.000đ, Bạn bè -9)",
+      "[Hành động] Đi làm thêm lương cao (1/3 kỳ này) (SK -10, AL +14, Tiền +2.880.000đ, EXP +6)",
+      "[Hành động] Đi làm thêm lương cao (2/3 kỳ này) (SK -14, HL +1, AL +8, Tiền +3.260.000đ, EXP +7)",
+      "[Hành động] Đi làm thêm lương cao (3/3 kỳ này) (SK -13, TT +1, HL +1, AL +10, Tiền +3.160.000đ, EXP +7)",
+      "[Kỳ 1] Chuyến phượt Đèo Hải Vân & Bán đảo Sơn Trà cùng hội lớp DUT -> Chuyến đi để đời! Đỉnh Hải Vân mây mù tuyệt đẹp và stress bay sạch. (SK -1, TT +14, AL -12, Tiền -260.000đ, Bạn bè +13)",
+      "[Kỳ 1] Bùng nổ điểm số môn: Đại số tuyến tính (3 TC) -> Qua môn Đại số tuyến tính (3 TC) an toàn, anh em Bách Khoa nâng ly chúc mừng tưng bừng! (SK +5, TT +13, HL +3, AL -16, Tiền -200.000đ, GPA +0.11, +3 TC, Bạn bè +11, EXP +8)",
+      "[Thổ địa Đà Nẵng] Ở nhà cùng ba mẹ tiết kiệm +700.000đ tiền trọ kỳ này!",
+      "[Tổng kết kỳ] Cộng +14 TC (Tổng 17/150 TC) • GPA 4",
+      "[Học phí Kỳ 2] Trừ đúng tiền học phí ngành DTVT: -8.600.000đ (Số dư còn: 15.940.000đ)",
+      "[Kỳ 2] Xung đột lịch: Quản lý quán ép tăng ca đúng đêm trước thi! -> Quyết định sáng suốt! Sáng mai bạn vào phòng thi tỉnh táo và làm bài cực mượt. (SK +4, TT +5, HL +7, AL -3, GPA +0.1)"
+    ],
+    "english_pass_rate": 52,
+    "english_fail_rate": 48,
+    "ued_special_active": false,
+    "daily_story_count_sem": 0,
+    "debt_warnings": 0,
+    "max_debt_turns": 2,
+    "sell_items_sem": 0,
+    "tutoring_sem": 0,
+    "borrow_friends_sem": 0,
+    "active_npc_perks": [],
+    "origin_exam_mod": -0.02,
+    "origin_proj_mod": 0.03,
+    "map_hotspot_count_sem": 0,
+    "max_map_hotspot_per_sem": 3,
+    "minigame_credit_sem": 0,
+    "minigame_pbl_sem": 0,
+    "timeline": [
+      {
+        "sem": 1,
+        "year": 1,
+        "phase": 0,
+        "icon": "🌊",
+        "title": "Nhập học DUT — Ngành DTVT",
+        "detail": "Xuất thân: Thổ địa Đà Nẵng • Bối cảnh: 🚀 Làn Sóng Khởi Nghiệp Sinh Viên • Seed #148756600520",
+        "kind": "start"
+      }
+    ],
+    "butterflies_triggered": 0,
+    "map_hotspots_total": 0,
+    "night_hotspot_claimed": false,
+    "minigame_credit_won": false,
+    "minigame_pbl_won": false,
+    "can_farm_retreat": false,
+    "weather": {
+      "id": "rain",
+      "name": "Mưa rào Liên Chiểu",
+      "icon": "🌧️",
+      "desc": "Mưa rào rả rích quanh đường Nguyễn Lương Bằng — Ngô Sĩ Liên.",
+      "effect": "Hoạt động ngoài trời tốn thêm -3 SK • Tự học Khu L & Nghỉ KTX giảm thêm -3 Áp lực"
+    },
+    "time_of_day": {
+      "id": "sunset",
+      "name": "Chiều hoàng hôn",
+      "icon": "🌇",
+      "desc": "Nắng chiều nhuộm vàng sân Khu A & bờ biển Nguyễn Tất Thành"
+    },
+    "map_hotspots": [
+      {
+        "id": "hs_5_khu_l",
+        "zone_id": "khu_l",
+        "storylet_id": "m2d_khul_rare_notes",
+        "kind": "opportunity",
+        "night_only": false,
+        "label": "🟡 [Bản đồ 2D • Khu L] Cuốn sổ giải đề 'bảo bối' bỏ quên ở Trung tâm Học liệu",
+        "expires_turn": 6,
+        "claimed": false
+      },
+      {
+        "id": "hs_5_hoi_truong_f",
+        "zone_id": "hoi_truong_f",
+        "storylet_id": "m2d_hoitruongf_workshop",
+        "kind": "opportunity",
+        "night_only": false,
+        "label": "🟡 [Bản đồ 2D • Hội trường F] Tech Talk Doanh nghiệp tặng voucher & phỏng vấn nhanh",
+        "expires_turn": 6,
+        "claimed": false
+      },
+      {
+        "id": "hs_5_khu_c",
+        "zone_id": "khu_c",
+        "storylet_id": "dtvt_khuc_rf_lab",
+        "kind": "opportunity",
+        "night_only": false,
+        "label": "📡 [ĐT-VT • Lab Khu C] Hàn mạch khuếch đại âm thanh & đo méo hài tổng (THD)!",
+        "expires_turn": 6,
+        "claimed": false
+      }
+    ]
+  }
+}

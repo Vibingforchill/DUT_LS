@@ -1,0 +1,680 @@
+[
+  {
+    "id": "ktmt_arc_s1",
+    "arc": "arc_ktmt_silicon",
+    "arc_id": "arc_ktmt_silicon",
+    "arc_stage": 1,
+    "arc_total": 3,
+    "major_tag": "KTMT",
+    "category": "hoc_tap",
+    "title": "🧩 [Chiến dịch KTMT 1/3] Mạch in PCB đầu tay trên Proteus 8 — Ngâm bột sắt vàng tay!",
+    "weight": 44,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 3,
+      "require_majors": [
+        "KTMT"
+      ],
+      "forbid_flags": [
+        "ktmt_arc_s1_done"
+      ]
+    },
+    "description": "Mùi nhựa thông và thiếc hàn phủ kín phòng trọ đường Phạm Như Xương! Bạn và {npc_teammate} ({npc_teammate_trait}) đang hoàn thiện mạch cảm biến hồng ngoại (LM358N + Photodiode + 2N3904 + Buzzer) trên Proteus 8 trước buổi nộp mạch PBL1.",
+    "choices": [
+      {
+        "label": "Tự ủi mạch, ngâm bột sắt ăn mòn & hàn tay tỉ mỉ từng chân linh kiện (0đ)",
+        "d_health": [
+          -7,
+          -3
+        ],
+        "d_happiness": [
+          8,
+          14
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          4,
+          9
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          7,
+          12
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "npc_bond": {
+          "teammate": 12
+        },
+        "set_flags": [
+          "ktmt_arc_s1_done",
+          "ktmt_hand_solder_pro"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "ktmt_arc_s2"
+          }
+        ],
+        "result": "Đường mạch đồng sắc nét không đứt nét nào, cấp nguồn 12V còi buzzer kêu giòn tan ngay lần thử đầu tiên!"
+      },
+      {
+        "label": "Đặt gia công mạch in PCB 2 lớp chuyên nghiệp cho đẹp mắt & chống nhiễu",
+        "d_health": [
+          -2,
+          1
+        ],
+        "d_happiness": [
+          9,
+          14
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -4,
+          1
+        ],
+        "d_money": [
+          -240000,
+          -140000
+        ],
+        "d_teachers": [
+          6,
+          10
+        ],
+        "d_exp": [
+          11,
+          17
+        ],
+        "npc_bond": {
+          "teammate": 10
+        },
+        "set_flags": [
+          "ktmt_arc_s1_done",
+          "ktmt_hand_solder_pro"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "ktmt_arc_s2"
+          }
+        ],
+        "result": "Bo mạch xanh lá mướt mắt chuẩn công nghiệp khiến cả lớp xúm lại trầm trồ!"
+      }
+    ]
+  },
+  {
+    "id": "ktmt_arc_s2",
+    "arc": "arc_ktmt_silicon",
+    "arc_id": "arc_ktmt_silicon",
+    "arc_stage": 2,
+    "arc_total": 3,
+    "major_tag": "KTMT",
+    "category": "hoc_tap",
+    "butterfly": true,
+    "title": "🧩 [Chiến dịch KTMT 2/3] Cuộc chiến Thanh ghi STM32 & Mô phỏng FPGA Verilog!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "KTMT"
+      ],
+      "require_flags": [
+        "ktmt_arc_s1_done"
+      ]
+    },
+    "description": "Lên năm chuyên sâu, bạn cùng {npc_teammate} đối mặt bài toán hóc búa nhất ngành KTMT: nạp firmware điều khiển thời gian thực trên STM32 kết nối khối xử lý Verilog trên kit FPGA ở Khu C. Màn hình logic analyzer hiện xung clock bị lệch pha!",
+    "choices": [
+      {
+        "label": "★ [Bàn Tay Vàng Phần Cứng] Soi từng xung Clock & viết lại Testbench Verilog chuẩn Timing! (0đ)",
+        "require_flags": [
+          "ktmt_hand_solder_pro"
+        ],
+        "d_health": [
+          -8,
+          -4
+        ],
+        "d_happiness": [
+          14,
+          21
+        ],
+        "d_smarts": [
+          9,
+          14
+        ],
+        "d_stress": [
+          2,
+          7
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          10,
+          16
+        ],
+        "d_exp": [
+          20,
+          30
+        ],
+        "npc_bond": {
+          "teammate": 14,
+          "advisor": 12
+        },
+        "set_flags": [
+          "ktmt_arc_s2_done",
+          "ktmt_fpga_clean"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "ktmt_arc_s3"
+          }
+        ],
+        "result": "Sóng mô phỏng khớp từng nanosecond! {npc_advisor} mời bạn đại diện khoa tham dự đợt tuyển dụng kỹ sư vi mạch!"
+      },
+      {
+        "label": "Nhờ {npc_advisor} cho mượn bộ kit mới ở Lab & chạy lại cấu hình chân UART/SPI (0đ)",
+        "d_health": [
+          -4,
+          -1
+        ],
+        "d_happiness": [
+          7,
+          12
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          -2,
+          4
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          6,
+          10
+        ],
+        "d_exp": [
+          13,
+          20
+        ],
+        "npc_bond": {
+          "advisor": 10
+        },
+        "set_flags": [
+          "ktmt_arc_s2_done"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "ktmt_arc_s3"
+          }
+        ],
+        "result": "Hóa ra do nhiễu dây jumper cũ — thay dây mới hệ thống truyền dữ liệu chạy ổn định!"
+      }
+    ]
+  },
+  {
+    "id": "ktmt_arc_s3",
+    "arc": "arc_ktmt_silicon",
+    "arc_id": "arc_ktmt_silicon",
+    "arc_stage": 3,
+    "arc_total": 3,
+    "major_tag": "KTMT",
+    "category": "hoc_tap",
+    "butterfly": true,
+    "title": "🧩 [Chiến dịch KTMT 3/3 — Chung kết] Demo SoC / Nhúng trước Doanh nghiệp Bán dẫn Khu CNC!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "KTMT"
+      ],
+      "require_flags": [
+        "ktmt_arc_s2_done"
+      ]
+    },
+    "description": "Đà Nẵng đang trở thành tâm điểm vi mạch bán dẫn! Các kỹ sư trưởng từ Khu Công nghệ cao Hòa Liên về tận Hội trường F chấm đồ án thiết kế phần cứng & hệ thống nhúng của sinh viên KTMT.",
+    "choices": [
+      {
+        "label": "★ [Sẵn Sàng Tape-Out] Bật nguồn demo bo mạch chạy mượt & thuyết trình cấu trúc RTL sắc bén! (0đ)",
+        "require_flags": [
+          "ktmt_fpga_clean"
+        ],
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          18,
+          26
+        ],
+        "d_smarts": [
+          9,
+          14
+        ],
+        "d_stress": [
+          -16,
+          -8
+        ],
+        "d_money": [
+          1800000,
+          2800000
+        ],
+        "d_gpa": [
+          0.14,
+          0.24
+        ],
+        "d_teachers": [
+          12,
+          18
+        ],
+        "d_exp": [
+          28,
+          42
+        ],
+        "d_credits": [
+          3,
+          3
+        ],
+        "npc_bond": {
+          "advisor": 16,
+          "teammate": 15
+        },
+        "set_flags": [
+          "ktmt_silicon_master",
+          "ktmt_arc_s3_done"
+        ],
+        "result": "Doanh nghiệp bán dẫn chấm điểm tuyệt đối, trao học bổng Vi mạch + Offer thực tập Khu CNC Hòa Liên & +3 TC!"
+      },
+      {
+        "label": "Trình diễn trọn vẹn tính năng phần cứng & bản báo cáo đo kiểm công suất (0đ)",
+        "d_health": [
+          0,
+          3
+        ],
+        "d_happiness": [
+          11,
+          17
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          -10,
+          -4
+        ],
+        "d_money": [
+          600000,
+          1100000
+        ],
+        "d_gpa": [
+          0.08,
+          0.14
+        ],
+        "d_teachers": [
+          8,
+          12
+        ],
+        "d_exp": [
+          18,
+          26
+        ],
+        "d_credits": [
+          2,
+          2
+        ],
+        "npc_bond": {
+          "advisor": 10,
+          "teammate": 10
+        },
+        "set_flags": [
+          "ktmt_silicon_master",
+          "ktmt_arc_s3_done"
+        ],
+        "result": "Hệ thống hoạt động bền bỉ không hề nóng chip — bạn rinh điểm Giỏi cùng +2 TC!"
+      }
+    ]
+  },
+  {
+    "id": "ktmt_reverse_polarity_12v",
+    "arc": "major_ktmt",
+    "major_tag": "KTMT",
+    "category": "hoc_tap",
+    "title": "🔥 Bốc khói con IC LM358N vì cắm ngược nguồn 12V!",
+    "weight": 36,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 4,
+      "require_majors": [
+        "KTMT"
+      ],
+      "forbid_flags": [
+        "ktmt_diode_lesson"
+      ]
+    },
+    "description": "11 giờ đêm trong phòng trọ, vừa cấp nguồn 12V vào bo mạch vừa hàn thì nghe tiếng 'tách' nhỏ kèm làn khói trắng thơm mùi nhựa thông! Bạn vội rút nguồn — con op-amp LM358N nóng bỏng tay!",
+    "choices": [
+      {
+        "label": "Gắn thêm diode 1N4007 chống ngược cực & đi mua linh kiện dự phòng thay ngay",
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          6,
+          12
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          2,
+          6
+        ],
+        "d_money": [
+          -95000,
+          -50000
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "set_flags": [
+          "ktmt_diode_lesson"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 4,
+            "storylet_id": "ktmt_bf_pcb_commission"
+          }
+        ],
+        "result": "Bài học xương máu trị giá vài chục nghìn giúp mạch bạn chạy bền bỉ — lần sau chẳng bao giờ cháy IC nữa!"
+      },
+      {
+        "label": "Sang phòng {npc_teammate} mượn tạm con IC dự phòng & kiểm tra lại sơ đồ Proteus (0đ)",
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          4,
+          9
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          3,
+          8
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          6,
+          10
+        ],
+        "d_exp": [
+          10,
+          16
+        ],
+        "npc_bond": {
+          "teammate": 10
+        },
+        "set_flags": [
+          "ktmt_diode_lesson"
+        ],
+        "result": "{npc_teammate} còn tặng kèm thêm 2 con tụ lọc nguồn để mạch đỡ nhiễu!"
+      }
+    ]
+  },
+  {
+    "id": "ktmt_bf_pcb_commission",
+    "arc": "major_ktmt",
+    "major_tag": "KTMT",
+    "category": "lam_them",
+    "butterfly": true,
+    "title": "🦋 Đàn anh {npc_senior} đặt hàng vẽ mạch in PCB 2 lớp chuẩn công nghiệp!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "KTMT"
+      ],
+      "require_flags": [
+        "ktmt_diode_lesson"
+      ]
+    },
+    "description": "Hiệu ứng cánh bướm! Biết tay nghề đi dây mạch chống nhiễu và gắn bảo vệ nguồn cực cẩn thận của bạn, đàn anh {npc_senior} giao ngay kèo thiết kế layout PCB cho bộ điều khiển IoT nông nghiệp thông minh!",
+    "choices": [
+      {
+        "label": "Nhận job vẽ Schematic & Layout xuất file Gerber chuẩn xưởng — nhận tiền tươi! (0đ)",
+        "d_health": [
+          -7,
+          -3
+        ],
+        "d_happiness": [
+          14,
+          20
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          2,
+          7
+        ],
+        "d_money": [
+          1800000,
+          2900000
+        ],
+        "d_exp": [
+          20,
+          30
+        ],
+        "npc_bond": {
+          "senior": 14
+        },
+        "set_flags": [
+          "ktmt_pcb_freelancer"
+        ],
+        "result": "File Gerber vượt qua kiểm tra DRC không một lỗi! Đàn anh trả công sòng phẳng và khen hết lời."
+      }
+    ]
+  },
+  {
+    "id": "ktmt_multimeter_hunt",
+    "arc": "major_ktmt",
+    "major_tag": "KTMT",
+    "category": "hoc_tap",
+    "title": "🔎 Cầm đồng hồ vạn năng dò từng nút mạch — Lỗi hở chân đồng 'ma ám'!",
+    "weight": 34,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 4,
+      "require_majors": [
+        "KTMT"
+      ]
+    },
+    "description": "Mạch mô phỏng trên Proteus 8 chạy 100%, nhưng hàn ra bo thật lại im re không nhúc nhích! Bạn trải sơ đồ ra bàn, bật đồng hồ vạn năng chế độ đo thông mạch kiểm tra từng node điện áp.",
+    "choices": [
+      {
+        "label": "Kiên nhẫn cô lập từng khối (Nguồn → Cảm biến → Op-amp → Transistor) tìm đúng gốc lỗi (0đ)",
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          11,
+          17
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          -8,
+          -2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "d_teachers": [
+          5,
+          9
+        ],
+        "result": "Hóa ra một mối hàn lạnh ở chân biến trở POT-HG! Chấm lại một giọt thiếc là cả mạch sống dậy tức thì!"
+      }
+    ]
+  },
+  {
+    "id": "ktmt_semiconductor_workshop",
+    "arc": "major_ktmt",
+    "major_tag": "KTMT",
+    "category": "hoc_tap",
+    "title": "🏛️ Khóa tập huấn Thiết kế Vi mạch VLSI & Bán dẫn tại Hội trường F!",
+    "weight": 34,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 5,
+      "require_majors": [
+        "KTMT"
+      ],
+      "forbid_flags": [
+        "ktmt_vlsi_cert"
+      ]
+    },
+    "description": "Thành phố Đà Nẵng phối hợp cùng Trường ĐH Bách Khoa mở lớp tập huấn chuyên sâu thiết kế chip số (ASIC/VLSI) với các chuyên gia từ Synopsys & Marvell, cấp chứng nhận miễn phí cho sinh viên hoàn thành lab!",
+    "choices": [
+      {
+        "label": "Đăng ký học trọn 3 buổi thực hành công cụ thiết kế vi mạch chuẩn hãng (0đ)",
+        "d_health": [
+          -7,
+          -3
+        ],
+        "d_happiness": [
+          12,
+          18
+        ],
+        "d_smarts": [
+          9,
+          14
+        ],
+        "d_stress": [
+          3,
+          8
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          9,
+          14
+        ],
+        "d_exp": [
+          22,
+          32
+        ],
+        "d_gpa": [
+          0.05,
+          0.1
+        ],
+        "npc_bond": {
+          "advisor": 12
+        },
+        "set_flags": [
+          "ktmt_vlsi_cert"
+        ],
+        "result": "Cầm trên tay chứng nhận thiết kế vi mạch Đà Nẵng — hồ sơ kỹ sư KTMT của bạn sáng chói!"
+      }
+    ]
+  },
+  {
+    "id": "ktmt_khuc_oscilloscope",
+    "arc": "major_ktmt",
+    "major_tag": "KTMT",
+    "zone_id": "khu_c",
+    "hotspot_kind": "opportunity",
+    "category": "hoc_tap",
+    "title": "📟 [KTMT • Phòng Lab Khu C] Canh xung PWM trên Oscilloscope độ phân giải cao!",
+    "weight": 32,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 5,
+      "require_majors": [
+        "KTMT"
+      ]
+    },
+    "description": "Phòng thí nghiệm Kỹ thuật Máy tính Khu C vừa mở ca tự thực hành chiều nay. Bạn mang bo mạch vi điều khiển lên đo nhiễu nguồn và tinh chỉnh tần số xung PWM trên máy hiện sóng số.",
+    "choices": [
+      {
+        "label": "Đo đạc kỹ lưỡng, chụp ảnh dạng sóng đẹp như mơ đưa thẳng vào báo cáo PBL (0đ)",
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          10,
+          16
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          -6,
+          -1
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          8,
+          13
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "npc_bond": {
+          "advisor": 10
+        },
+        "result": "Hình chụp dạng sóng vuông sắc nét từ Oscilloscope Khu C khiến báo cáo của bạn thuyết phục tuyệt đối!"
+      }
+    ]
+  }
+]

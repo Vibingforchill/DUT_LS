@@ -1,0 +1,728 @@
+[
+  {
+    "id": "ot_arc_s1",
+    "arc": "arc_ot_eco_ev",
+    "arc_id": "arc_ot_eco_ev",
+    "arc_stage": 1,
+    "arc_total": 3,
+    "major_tag": "OT",
+    "category": "hoc_tap",
+    "title": "🏎️ [Chiến dịch Ô tô 1/3] Bổ máy Động cơ 4 kỳ tại Xưởng Động Lực — Tay lấm lem dầu nhớt!",
+    "weight": 44,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 4,
+      "require_majors": [
+        "OT"
+      ],
+      "forbid_flags": [
+        "ot_arc_s1_done"
+      ]
+    },
+    "description": "Mùi dầu nhớt đặc trưng bao trùm Xưởng Động lực DUT! Bạn và {npc_teammate} ({npc_teammate_trait}) vừa tháo rời hoàn toàn cụm nắp máy, trục khuỷu, thanh truyền và piston của khối động cơ 4 xi-lanh. Nhiệm vụ: đo khe hở xupáp và lắp lại nổ máy giòn tan!",
+    "choices": [
+      {
+        "label": "Đánh dấu kỹ từng bạc lót, canh đúng dấu cam & siết cờ-lê lực chuẩn mô-men quy định! (0đ)",
+        "d_health": [
+          -7,
+          -3
+        ],
+        "d_happiness": [
+          11,
+          17
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          3,
+          8
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          9,
+          15
+        ],
+        "d_exp": [
+          15,
+          23
+        ],
+        "npc_bond": {
+          "teammate": 12,
+          "advisor": 10
+        },
+        "set_flags": [
+          "ot_arc_s1_done",
+          "ot_engine_pro"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "ot_arc_s2"
+          }
+        ],
+        "result": "Vặn chìa khóa đề một phát động cơ nổ êm ru, tiếng máy giòn tan không gõ cò — cả xưởng vỗ tay rần rần!"
+      },
+      {
+        "label": "Lắp ráp cẩn thận theo sách hướng dẫn sửa chữa & nhờ thầy kiểm tra dấu cam trước khi đề (0đ)",
+        "d_health": [
+          -4,
+          -1
+        ],
+        "d_happiness": [
+          6,
+          11
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -2,
+          3
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          5,
+          9
+        ],
+        "d_exp": [
+          10,
+          16
+        ],
+        "npc_bond": {
+          "teammate": 8
+        },
+        "set_flags": [
+          "ot_arc_s1_done"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "ot_arc_s2"
+          }
+        ],
+        "result": "An toàn tuyệt đối không cong xupáp — động cơ nổ máy ổn định và nhóm bạn qua bài PBL1 ngon lành!"
+      }
+    ]
+  },
+  {
+    "id": "ot_arc_s2",
+    "arc": "arc_ot_eco_ev",
+    "arc_id": "arc_ot_eco_ev",
+    "arc_stage": 2,
+    "arc_total": 3,
+    "major_tag": "OT",
+    "category": "hoc_tap",
+    "butterfly": true,
+    "title": "🏎️ [Chiến dịch Ô tô 2/3] Chẩn đoán ECU, OBD-II & Mạng CAN-bus — Lỗi đèn Check Engine!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "OT"
+      ],
+      "require_flags": [
+        "ot_arc_s1_done"
+      ]
+    },
+    "description": "Xe thực hành tại Lab Điện Ô tô hiện đèn vàng Check Engine nhấp nháy liên tục! Cắm máy chẩn đoán OBD-II thấy báo đồng loạt 3 mã lỗi cảm biến Oxy, cảm biến trục khuỷu và mất tín hiệu mạng CAN-bus.",
+    "choices": [
+      {
+        "label": "★ [Bàn Tay Vàng Động Lực] Đo sóng xung cảm biến bằng Oscilloscope & bắt đúng bệnh đứt dây mass CAN! (0đ)",
+        "require_flags": [
+          "ot_engine_pro"
+        ],
+        "d_health": [
+          -6,
+          -2
+        ],
+        "d_happiness": [
+          15,
+          22
+        ],
+        "d_smarts": [
+          9,
+          14
+        ],
+        "d_stress": [
+          -4,
+          2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          11,
+          17
+        ],
+        "d_exp": [
+          20,
+          30
+        ],
+        "npc_bond": {
+          "advisor": 14,
+          "teammate": 14
+        },
+        "set_flags": [
+          "ot_arc_s2_done",
+          "ot_ecu_master"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "ot_arc_s3"
+          }
+        ],
+        "result": "Nối lại dây mass, xóa mã lỗi — đèn Check Engine tắt ngấm! {npc_advisor} tiến cử bạn vào đội chế tạo xe sinh thái DUT!"
+      },
+      {
+        "label": "Mua giắc nối & cảm biến thay thế thử từng cụm theo quy trình hãng",
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          8,
+          13
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          2,
+          6
+        ],
+        "d_money": [
+          -210000,
+          -110000
+        ],
+        "d_teachers": [
+          7,
+          11
+        ],
+        "d_exp": [
+          14,
+          20
+        ],
+        "npc_bond": {
+          "teammate": 10
+        },
+        "set_flags": [
+          "ot_arc_s2_done",
+          "ot_ecu_master"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "ot_arc_s3"
+          }
+        ],
+        "result": "Khoanh vùng chuẩn xác lỗi hệ thống điện — máy nổ tròn tua và thông số phun xăng chuẩn hãng!"
+      },
+      {
+        "label": "Đọc tài liệu sơ đồ mạch ECU & lập báo cáo khoanh vùng lỗi chi tiết nộp thầy (0đ)",
+        "d_health": [
+          -2,
+          1
+        ],
+        "d_happiness": [
+          4,
+          9
+        ],
+        "d_smarts": [
+          5,
+          8
+        ],
+        "d_stress": [
+          1,
+          5
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          10,
+          15
+        ],
+        "set_flags": [
+          "ot_arc_s2_done"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "ot_arc_s3"
+          }
+        ],
+        "result": "Quy trình chẩn đoán bài bản giúp bạn nắm vững kiến trúc mạng CAN-bus trên ô tô đời mới."
+      }
+    ]
+  },
+  {
+    "id": "ot_arc_s3",
+    "arc": "arc_ot_eco_ev",
+    "arc_id": "arc_ot_eco_ev",
+    "arc_stage": 3,
+    "arc_total": 3,
+    "major_tag": "OT",
+    "category": "hoc_tap",
+    "butterfly": true,
+    "title": "🏎️ [Chiến dịch Ô tô 3/3 — Chung kết] Đua Xe Tiết Kiệm Nhiên Liệu & Dự án Xe Điện EV THACO Chu Lai!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "OT"
+      ],
+      "require_flags": [
+        "ot_arc_s2_done"
+      ]
+    },
+    "description": "Đội xe sinh thái Khoa Cơ khí Giao thông DUT bước vào đường đua quyết định với mẫu xe siêu nhẹ khí động học chạy pin EV kết hợp hệ thống quản lý pin (BMS) tự tối ưu, trước sự chứng kiến của các kỹ sư trưởng THACO Chu Lai!",
+    "choices": [
+      {
+        "label": "★ [Bậc Thầy ECU & EV] Tinh chỉnh bản đồ phun/dòng xả pin BMS — phá kỷ lục hiệu suất năng lượng! (0đ)",
+        "require_flags": [
+          "ot_ecu_master"
+        ],
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          20,
+          28
+        ],
+        "d_smarts": [
+          9,
+          14
+        ],
+        "d_stress": [
+          -18,
+          -10
+        ],
+        "d_money": [
+          1900000,
+          3100000
+        ],
+        "d_gpa": [
+          0.14,
+          0.24
+        ],
+        "d_teachers": [
+          14,
+          20
+        ],
+        "d_friends": [
+          10,
+          16
+        ],
+        "d_exp": [
+          30,
+          44
+        ],
+        "d_credits": [
+          3,
+          3
+        ],
+        "npc_bond": {
+          "advisor": 18,
+          "teammate": 16
+        },
+        "set_flags": [
+          "ot_ev_champion",
+          "ot_arc_s3_done"
+        ],
+        "result": "PHÁ KỶ LỤC ĐƯỜNG ĐUA! Đội Ô tô DUT giật giải cao, THACO Chu Lai trao ngay học bổng & Offer Kỹ sư R&D Xe điện + 3 TC!"
+      },
+      {
+        "label": "Vận hành xe theo chiến thuật ổn định, hoàn thành đủ số vòng đua an toàn (0đ)",
+        "d_health": [
+          -2,
+          2
+        ],
+        "d_happiness": [
+          13,
+          19
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          -12,
+          -5
+        ],
+        "d_money": [
+          800000,
+          1400000
+        ],
+        "d_gpa": [
+          0.08,
+          0.14
+        ],
+        "d_teachers": [
+          9,
+          14
+        ],
+        "d_exp": [
+          20,
+          28
+        ],
+        "d_credits": [
+          2,
+          2
+        ],
+        "npc_bond": {
+          "advisor": 10,
+          "teammate": 12
+        },
+        "set_flags": [
+          "ot_ev_champion",
+          "ot_arc_s3_done"
+        ],
+        "result": "Xe về đích bền bỉ không một sự cố kỹ thuật — đội DUT ghi dấu ấn mạnh mẽ kèm +2 TC!"
+      }
+    ]
+  },
+  {
+    "id": "ot_firing_order_panic",
+    "arc": "major_ot",
+    "major_tag": "OT",
+    "category": "hoc_tap",
+    "title": "🔥 Lắp ngược thứ tự đánh lửa 1-3-4-2 — Động cơ khực khực không chịu nổ!",
+    "weight": 36,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 4,
+      "require_majors": [
+        "OT"
+      ],
+      "forbid_flags": [
+        "ot_ignition_ace"
+      ]
+    },
+    "description": "Còn đúng 15 phút nữa là chấm thực hành Động cơ đốt trong tại xưởng, nhóm bạn đề máy mãi mà động cơ chỉ nổ lụp bụp ở ống xả rồi tắt lịm! {npc_teammate} đổ mồ hôi hột không biết sai ở đâu.",
+    "choices": [
+      {
+        "label": "Kiểm tra lại thứ tự đánh lửa 1-3-4-2, đảo đúng dây cao áp & canh lại góc đánh lửa sớm (0đ)",
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          11,
+          17
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          2,
+          7
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          9,
+          15
+        ],
+        "d_friends": [
+          7,
+          12
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "npc_bond": {
+          "teammate": 12
+        },
+        "set_flags": [
+          "ot_ignition_ace"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 4,
+            "storylet_id": "ot_bf_showroom_intern"
+          }
+        ],
+        "result": "Vừa đổi đúng cặp dây máy 2 và 3 — động cơ gầm lên giòn tan đúng phút chót! Cả nhóm nhảy cẫng ăn mừng!"
+      },
+      {
+        "label": "Chạy nhanh mua bộ bugi mới phòng trường hợp bugi cũ bị sặc xăng",
+        "d_health": [
+          -3,
+          1
+        ],
+        "d_happiness": [
+          6,
+          11
+        ],
+        "d_smarts": [
+          5,
+          8
+        ],
+        "d_stress": [
+          3,
+          7
+        ],
+        "d_money": [
+          -130000,
+          -75000
+        ],
+        "d_exp": [
+          10,
+          16
+        ],
+        "set_flags": [
+          "ot_ignition_ace"
+        ],
+        "result": "Thay bugi mới kèm chỉnh lại dây cao áp — máy nổ mượt kịp lúc thầy đi tới bàn chấm!"
+      }
+    ]
+  },
+  {
+    "id": "ot_bf_showroom_intern",
+    "arc": "major_ot",
+    "major_tag": "OT",
+    "category": "lam_them",
+    "butterfly": true,
+    "title": "🦋 Thực tập Cố vấn Dịch vụ & Kỹ thuật viên tại Showroom Ô tô Đà Nẵng / THACO!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "OT"
+      ],
+      "require_flags": [
+        "ot_ignition_ace"
+      ]
+    },
+    "description": "Hiệu ứng cánh bướm! Đàn anh {npc_senior} đang làm Trưởng xưởng dịch vụ Showroom Ô tô tại Đà Nẵng cần sinh viên Ô tô Bách Khoa vững động cơ sang phụ kiểm tra bảo dưỡng định kỳ & đọc lỗi OBD-II cuối tuần!",
+    "choices": [
+      {
+        "label": "Nhận lịch thực chiến tại Xưởng dịch vụ Showroom — lương cao + tích kinh nghiệm hãng! (0đ)",
+        "d_health": [
+          -8,
+          -4
+        ],
+        "d_happiness": [
+          14,
+          21
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          3,
+          8
+        ],
+        "d_money": [
+          2100000,
+          3200000
+        ],
+        "d_exp": [
+          24,
+          34
+        ],
+        "npc_bond": {
+          "senior": 14
+        },
+        "set_flags": [
+          "ot_showroom_pro"
+        ],
+        "result": "Lần đầu tự tay bảo dưỡng xe đời mới dưới cầu nâng chuyên nghiệp — khách hàng lẫn quản đốc khen nức nở!"
+      }
+    ]
+  },
+  {
+    "id": "ot_ev_battery_charging",
+    "arc": "major_ot",
+    "major_tag": "OT",
+    "category": "hoc_tap",
+    "title": "🔋 Chuyên đề Công nghệ Pin Xe Điện (EV), Phanh tái sinh & Trạm sạc nhanh Đà Nẵng",
+    "weight": 34,
+    "once_only": true,
+    "conditions": {
+      "min_year": 3,
+      "max_year": 5,
+      "require_majors": [
+        "OT"
+      ]
+    },
+    "description": "Xu hướng xe điện (EV) và xe tự hành ADAS đang bùng nổ! {npc_advisor} tổ chức buổi seminar thực tế phân tích hệ thống làm mát pin Lithium-ion, phanh ABS/EBD và thu hồi năng lượng phanh tái sinh.",
+    "choices": [
+      {
+        "label": "Trình bày bài nghiên cứu tối ưu tản nhiệt khối pin EV dưới nắng nóng miền Trung (0đ)",
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          12,
+          18
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          2,
+          7
+        ],
+        "d_money": [
+          400000,
+          750000
+        ],
+        "d_teachers": [
+          10,
+          15
+        ],
+        "d_exp": [
+          18,
+          28
+        ],
+        "d_gpa": [
+          0.05,
+          0.1
+        ],
+        "npc_bond": {
+          "advisor": 14
+        },
+        "set_flags": [
+          "ot_ev_specialist"
+        ],
+        "result": "Báo cáo cực kỳ thực tiễn cho điều kiện khí hậu Đà Nẵng — nhận ngay học bổng chuyên đề từ Khoa!"
+      }
+    ]
+  },
+  {
+    "id": "ot_khud_drivetrain_lab",
+    "arc": "major_ot",
+    "major_tag": "OT",
+    "zone_id": "khu_d",
+    "hotspot_kind": "opportunity",
+    "category": "hoc_tap",
+    "title": "🏎️ [Ô tô • Xưởng Khu D] Cân chỉnh Hệ thống Phanh ABS & Hộp số tự động trên mô hình cắt bổ!",
+    "weight": 32,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5,
+      "require_majors": [
+        "OT"
+      ]
+    },
+    "description": "Xưởng Động lực Khu D mở cửa cho sinh viên Ô tô thực hành trực tiếp trên mô hình cắt bổ hộp số tự động hành tinh và băng thử phanh ABS.",
+    "choices": [
+      {
+        "label": "Tháo kiểm tra bộ van thủy lực & đo áp suất dầu phanh chuẩn thông số kỹ thuật (0đ)",
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          11,
+          17
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          -6,
+          -1
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          8,
+          13
+        ],
+        "d_exp": [
+          15,
+          23
+        ],
+        "npc_bond": {
+          "advisor": 10
+        },
+        "result": "Nắm tường tận đường đi dòng dầu trong hộp số tự động — tự tin ăn điểm tối đa phần Kết cấu Ô tô!"
+      }
+    ]
+  },
+  {
+    "id": "ot_khuk_ecocar_garage",
+    "arc": "major_ot",
+    "major_tag": "OT",
+    "zone_id": "khu_k",
+    "hotspot_kind": "secret",
+    "category": "hoc_tap",
+    "title": "🟣 [Ô tô • Gara Khu K] Chế tạo khung gầm khí động học cho đội Xe Sinh Thái DUT!",
+    "weight": 30,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 5,
+      "require_majors": [
+        "OT"
+      ]
+    },
+    "description": "Góc Gara Khu K sáng đèn rực rỡ với mùi sợi thủy tinh composite và khung nhôm siêu nhẹ của đội Xe tiết kiệm nhiên liệu DUT. Anh em đang cân bằng trọng tâm để chuẩn bị chạy thử quanh sân.",
+    "choices": [
+      {
+        "label": "Phụ hàn gá khung nhôm, căn chỉnh góc đặt bánh xe & lái thử vòng sân Khu K! (0đ)",
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          14,
+          21
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          -10,
+          -4
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          9,
+          15
+        ],
+        "d_exp": [
+          18,
+          28
+        ],
+        "npc_bond": {
+          "teammate": 12
+        },
+        "result": "Chiếc xe lướt êm ru trên mặt sân với lực cản gió siêu thấp — cảm giác làm kỹ sư ô tô đích thực!"
+      }
+    ]
+  }
+]

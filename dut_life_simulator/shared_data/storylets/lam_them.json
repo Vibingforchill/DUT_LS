@@ -1,0 +1,394 @@
+[
+  {
+    "id": "st_freelance_rush_gig",
+    "arc": "freelance_hustle",
+    "category": "lam_them",
+    "title": "Kèo Freelance gấp: Làm web / vẽ mạch kiếm 3 triệu trong 4 ngày!",
+    "weight": 32,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 4,
+      "forbid_flags": [
+        "freelance_reputation",
+        "freelance_burnt"
+      ]
+    },
+    "description": "Một khách hàng qua giới thiệu của {npc_senior} cần làm gấp sản phẩm nhỏ đúng chuyên ngành {major}, trả công sòng phẳng nhưng deadline trùng sát tuần kiểm tra giữa kỳ!",
+    "choices": [
+      {
+        "label": "Nhận kèo ngay — cày ngày cày đêm gom tiền đóng học phí (0đ)",
+        "d_health": [
+          -15,
+          -9
+        ],
+        "d_happiness": [
+          4,
+          10
+        ],
+        "d_smarts": [
+          4,
+          8
+        ],
+        "d_stress": [
+          12,
+          20
+        ],
+        "d_money": [
+          2400000,
+          3400000
+        ],
+        "d_exp": [
+          18,
+          28
+        ],
+        "npc_bond": {
+          "senior": 10
+        },
+        "set_flags": [
+          "freelance_reputation"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 5,
+            "storylet_id": "st_delayed_repeat_client"
+          }
+        ],
+        "result": "Khách cực kỳ ưng ý sản phẩm chuẩn kỹ sư Bách Khoa và thanh toán đủ ngay trong đêm!"
+      },
+      {
+        "label": "Chia đôi job cùng {npc_teammate} để vừa có tiền vừa không kiệt sức (0đ)",
+        "d_health": [
+          -7,
+          -3
+        ],
+        "d_happiness": [
+          7,
+          12
+        ],
+        "d_smarts": [
+          3,
+          6
+        ],
+        "d_stress": [
+          4,
+          8
+        ],
+        "d_money": [
+          1200000,
+          1800000
+        ],
+        "d_friends": [
+          8,
+          14
+        ],
+        "d_exp": [
+          12,
+          18
+        ],
+        "npc_bond": {
+          "teammate": 14
+        },
+        "set_flags": [
+          "freelance_reputation"
+        ],
+        "result": "Hai anh em phối hợp ăn ý, xong sớm hơn hẹn 1 ngày và chia đều tiền công!"
+      },
+      {
+        "label": "Từ chối để tập trung toàn lực cho bài thi giữa kỳ (0đ)",
+        "d_health": [
+          3,
+          6
+        ],
+        "d_happiness": [
+          0,
+          4
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -6,
+          -2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_gpa": [
+          0.04,
+          0.09
+        ],
+        "result": "Bỏ qua khoản tiền lớn nhưng bảng điểm kỳ này an toàn tuyệt đối."
+      }
+    ]
+  },
+  {
+    "id": "st_delayed_repeat_client",
+    "arc": "freelance_hustle",
+    "category": "lam_them",
+    "butterfly": true,
+    "title": "🦋 Khách cũ quay lại đặt hợp đồng bảo trì dài hạn!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_flags": [
+        "freelance_reputation"
+      ]
+    },
+    "description": "Hiệu ứng cánh bướm! Nhờ đợt làm job freelance uy tín trước đó, vị khách cũ giới thiệu bạn sang một công ty đối tác ở quận Hải Châu cần nâng cấp hệ thống với mức thù lao cực hậu hĩnh!",
+    "choices": [
+      {
+        "label": "Ký gói bảo trì linh hoạt cuối tuần — thu nhập khủng (0đ)",
+        "d_health": [
+          -8,
+          -4
+        ],
+        "d_happiness": [
+          12,
+          18
+        ],
+        "d_smarts": [
+          4,
+          8
+        ],
+        "d_stress": [
+          4,
+          10
+        ],
+        "d_money": [
+          3200000,
+          4600000
+        ],
+        "d_exp": [
+          20,
+          30
+        ],
+        "set_flags": [
+          "senior_freelancer"
+        ],
+        "result": "Tài khoản ngân hàng nhảy số rực rỡ — nỗi lo học phí kỳ tới chính thức được giải tỏa!"
+      }
+    ]
+  },
+  {
+    "id": "st_hustler_side_business",
+    "arc": "origin_special",
+    "category": "lam_them",
+    "title": "💼 Kèo kinh doanh nhỏ cổng Ngô Sĩ Liên — In ấn & Linh kiện PBL",
+    "weight": 38,
+    "once_only": true,
+    "conditions": {
+      "require_traits": [
+        "street_smart"
+      ]
+    },
+    "description": "Nhạy bén đúng chất dân Tự lập, bạn nhận ra mùa nộp PBL sinh viên toàn trường đổ xô đi mua linh kiện, in bản vẽ A0 và đóng bìa báo cáo. Bạn có cơ hội làm đầu mối gom đơn cho cả khóa!",
+    "choices": [
+      {
+        "label": "Bỏ vốn nhập sỉ linh kiện / nhận gom in ấn giao tận KTX",
+        "d_health": [
+          -8,
+          -4
+        ],
+        "d_happiness": [
+          10,
+          16
+        ],
+        "d_stress": [
+          5,
+          10
+        ],
+        "d_money": [
+          1800000,
+          2900000
+        ],
+        "d_friends": [
+          8,
+          14
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "set_flags": [
+          "campus_entrepreneur"
+        ],
+        "result": "Đơn nổ liên tục khắp group sinh viên DUT — bạn lời đậm mà anh em vẫn mua được giá rẻ!"
+      },
+      {
+        "label": "Chỉ nhận môi giới không cần ôm hàng để tránh rủi ro (0đ)",
+        "d_health": [
+          -3,
+          0
+        ],
+        "d_happiness": [
+          5,
+          9
+        ],
+        "d_stress": [
+          1,
+          4
+        ],
+        "d_money": [
+          650000,
+          1100000
+        ],
+        "d_exp": [
+          8,
+          12
+        ],
+        "result": "An toàn tuyệt đối, đút túi khoản hoa hồng kha khá."
+      }
+    ]
+  },
+  {
+    "id": "st_tutoring_olympiad",
+    "arc": "tutoring",
+    "category": "lam_them",
+    "title": "Phụ huynh quận Liên Chiểu tìm gia sư Toán - Lý - Tin cấp tốc",
+    "weight": 28,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 4,
+      "min_gpa": 2.4
+    },
+    "description": "Nhờ {npc_landlord} giới thiệu, một phụ huynh gần chợ Hòa Khánh muốn thuê sinh viên Bách Khoa kèm con thi học sinh giỏi Toán/Tin với mức lương 250k/buổi.",
+    "choices": [
+      {
+        "label": "Nhận lớp 3 buổi/tuần — thu nhập ổn định chuẩn sinh viên DUT (0đ)",
+        "d_health": [
+          -7,
+          -3
+        ],
+        "d_happiness": [
+          6,
+          11
+        ],
+        "d_smarts": [
+          3,
+          6
+        ],
+        "d_stress": [
+          3,
+          8
+        ],
+        "d_money": [
+          1600000,
+          2400000
+        ],
+        "d_exp": [
+          10,
+          16
+        ],
+        "npc_bond": {
+          "landlord": 8
+        },
+        "set_flags": [
+          "trusted_tutor"
+        ],
+        "result": "Học trò tiến bộ vù vù, phụ huynh cực kỳ ưng ý và thưởng nóng thêm!"
+      },
+      {
+        "label": "Nhường mối cho {npc_roommate} vì bạn cần tập trung đồ án (0đ)",
+        "d_health": [
+          2,
+          5
+        ],
+        "d_happiness": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -4,
+          0
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          9,
+          15
+        ],
+        "npc_bond": {
+          "roommate": 15
+        },
+        "result": "{npc_roommate} cảm kích ra mặt và bao bạn một chầu mì Quảng Hòa Khánh!"
+      }
+    ]
+  },
+  {
+    "id": "st_parttime_vs_exam",
+    "arc": "freelance_hustle",
+    "category": "lam_them",
+    "title": "Xung đột lịch: Quản lý quán ép tăng ca đúng đêm trước thi!",
+    "weight": 26,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 4
+    },
+    "description": "Chỗ làm thêm bất ngờ thiếu người và đề nghị trả lương x2 cho ca tối nay, nhưng sáng mai 7h30 bạn có bài kiểm tra hệ số lớn môn {subject}.",
+    "choices": [
+      {
+        "label": "Từ chối tăng ca — ưu tiên bảo vệ GPA và ngủ đủ giấc (0đ)",
+        "d_health": [
+          4,
+          8
+        ],
+        "d_happiness": [
+          2,
+          6
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -6,
+          -2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_gpa": [
+          0.05,
+          0.11
+        ],
+        "result": "Quyết định sáng suốt! Sáng mai bạn vào phòng thi tỉnh táo và làm bài cực mượt."
+      },
+      {
+        "label": "Nhận ca lương x2 rồi tranh thủ học nhẩm giữa giờ vắng khách (0đ)",
+        "d_health": [
+          -11,
+          -6
+        ],
+        "d_happiness": [
+          -3,
+          3
+        ],
+        "d_smarts": [
+          -2,
+          2
+        ],
+        "d_stress": [
+          8,
+          15
+        ],
+        "d_money": [
+          700000,
+          1150000
+        ],
+        "d_exp": [
+          6,
+          10
+        ],
+        "result": "Túi tiền rủng rỉnh hơn nhưng hôm sau mắt cay xè trong phòng thi."
+      }
+    ]
+  }
+]

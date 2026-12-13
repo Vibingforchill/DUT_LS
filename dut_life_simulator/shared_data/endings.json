@@ -1,0 +1,260 @@
+[
+  {
+    "id": "valedictorian_abroad",
+    "title": "Thủ Khoa Xuất Sắc — Học Bổng Toàn Phần Quốc Tế",
+    "icon": "🎓",
+    "rarity": "MYTHIC",
+    "category": "GRADUATED",
+    "badge": "HUYỀN THOẠI HỌC THUẬT",
+    "desc": "GPA ≥ 3.60, ra trường đúng hạn 0 kỳ ngoài kèm dấu ấn Nghiên cứu Khoa học / Học bổng Tài năng — bạn nhận ngay học bổng Thạc sĩ toàn phần nước ngoài!",
+    "hint": "Tốt nghiệp đúng hạn với GPA ≥ 3.60 và có bài báo Lab Nhà S, Học bổng Tài năng hoặc Quán quân Đội tuyển DUT."
+  },
+  {
+    "id": "dut_ued_legend",
+    "title": "Huyền Thoại Bách Khoa × Sư Phạm (DUT ❤️ UED)",
+    "icon": "💍",
+    "rarity": "MYTHIC",
+    "category": "GRADUATED",
+    "badge": "CẶP ĐÔI HUYỀN THOẠI",
+    "desc": "Từ cổng 54 Nguyễn Lương Bằng sang 459 Tôn Đức Thắng, chuyện tình kỹ sư DUT và nhà giáo UED đi tới cái kết viên mãn rực rỡ nhất Đà Nẵng!",
+    "hint": "Tốt nghiệp DUT khi đang hẹn hò sinh viên UED với độ gắn kết ≥ 70 hoặc mở dấu ấn Tri kỷ DUT × UED."
+  },
+  {
+    "id": "ktmt_silicon_engineer",
+    "title": "Kỹ Sư Vi Mạch Bán Dẫn Khu CNC Đà Nẵng",
+    "icon": "🧩",
+    "rarity": "MYTHIC",
+    "category": "GRADUATED",
+    "major_exclusive": "KTMT",
+    "badge": "ĐỘC QUYỀN NGÀNH KTMT",
+    "desc": "Từ bo mạch PCB Proteus 8 đầu tay đến hệ thống STM32/FPGA và khóa VLSI bán dẫn — bạn gia nhập đội ngũ kỹ sư thiết kế chip tinh hoa tại Khu Công nghệ cao Đà Nẵng!",
+    "hint": "Độc quyền ngành KTMT: Tốt nghiệp KTMT với dấu ấn Chiến dịch KTMT 3/3, chứng nhận VLSI hoặc PCB Freelancer."
+  },
+  {
+    "id": "cntt_software_architect",
+    "title": "Kiến Trúc Sư Phần Mềm FPT / Global Tech",
+    "icon": "💻",
+    "rarity": "MYTHIC",
+    "category": "GRADUATED",
+    "major_exclusive": "CNTT",
+    "badge": "ĐỘC QUYỀN NGÀNH CNTT",
+    "desc": "Chinh phục trọn vẹn đường đua 8 kỳ Khoa CNTT — từ những đêm cứu Production, giải ICPC Miền Trung đến vòng Live Coding FPT Complex. Bạn bước ra cổng 54 với tư duy Kiến trúc sư Phần mềm chuẩn quốc tế!",
+    "hint": "Độc quyền ngành CNTT: Tốt nghiệp CNTT với dấu ấn Chiến dịch CNTT 3/3, ICPC Miền Trung hoặc Live Coding FPT Complex."
+  },
+  {
+    "id": "tdh_robocon_leader",
+    "title": "Thủ Lĩnh Robocon & Tự Động Hóa Nhà Máy",
+    "icon": "🤖",
+    "rarity": "MYTHIC",
+    "category": "GRADUATED",
+    "major_exclusive": "TDH",
+    "badge": "ĐỘC QUYỀN NGÀNH TĐH",
+    "desc": "Từ những tủ điện khởi động từ ở Xưởng Khu H đến dây chuyền PLC Siemens/SCADA và cúp Robocon DUT — bạn bước ra trường với vị thế Kỹ sư trưởng Tự động hóa được các nhà máy săn đón!",
+    "hint": "Độc quyền ngành TĐH: Tốt nghiệp TĐH với dấu ấn Chiến dịch TĐH 3/3 (Robocon), Bảo trì KCN Hòa Khánh hoặc Lưới điện Xanh."
+  },
+  {
+    "id": "dtvt_5g_specialist",
+    "title": "Chuyên Gia Hạ Tầng 5G & Siêu Cao Tần RF",
+    "icon": "📡",
+    "rarity": "MYTHIC",
+    "category": "GRADUATED",
+    "major_exclusive": "DTVT",
+    "badge": "ĐỘC QUYỀN NGÀNH ĐT-VT",
+    "desc": "Vượt qua Trường điện từ, làm chủ máy hiện sóng Khu C, tinh chỉnh Anten sân thượng và tối ưu mạng lõi 5G — bạn trở thành chuyên gia viễn thông hàng đầu tại Viettel / VNPT & các tập đoàn bán dẫn!",
+    "hint": "Độc quyền ngành ĐT-VT: Tốt nghiệp ĐT-VT với dấu ấn Chiến dịch ĐT-VT 3/3, Thực tập trạm BTS hoặc Analog IC."
+  },
+  {
+    "id": "ot_ev_chief_engineer",
+    "title": "Kỹ Sư Trưởng Động Lực & Xe Điện (EV)",
+    "icon": "🏎️",
+    "rarity": "MYTHIC",
+    "category": "GRADUATED",
+    "major_exclusive": "OT",
+    "badge": "ĐỘC QUYỀN NGÀNH Ô TÔ",
+    "desc": "Vừa thuần thục bổ máy động cơ 4 kỳ, bắt bệnh ECU/OBD-II chuẩn hãng vừa dẫn dắt đội xe sinh thái EV bứt phá — bạn trở thành Kỹ sư Động lực & Xe điện được THACO Chu Lai cùng các hãng xe săn đón!",
+    "hint": "Độc quyền ngành OT: Tốt nghiệp OT với dấu ấn Chiến dịch Ô tô 3/3 (Xe sinh thái/EV), Thực tập Showroom Ô tô hoặc Chuyên đề Pin EV."
+  },
+  {
+    "id": "ck_master_machinist",
+    "title": "Bậc Thầy Chế Tạo Máy & Khuôn Mẫu Miền Trung",
+    "icon": "⚙️",
+    "rarity": "MYTHIC",
+    "category": "GRADUATED",
+    "major_exclusive": "CK",
+    "badge": "ĐỘC QUYỀN NGÀNH CƠ KHÍ",
+    "desc": "Từ đôi tay phồng rộp ở Xưởng Nguội - Hàn Khu H, cuộn bản vẽ Hộp giảm tốc A0 đến máy phay CNC 5 trục tại THACO — bạn bước ra trường với bản lĩnh thép của Kỹ sư Cơ khí Chế tạo máy hàng đầu!",
+    "hint": "Độc quyền ngành CK: Tốt nghiệp CK với dấu ấn Chiến dịch Cơ khí 3/3 (CNC/THACO), Thiết kế Khuôn mẫu SolidWorks hoặc In 3D công nghiệp."
+  },
+  {
+    "id": "kthh_green_process_engineer",
+    "title": "Kỹ Sư Công Nghệ Quy Trình & Thực Phẩm Xanh",
+    "icon": "🧪",
+    "rarity": "MYTHIC",
+    "category": "GRADUATED",
+    "major_exclusive": "KTHH",
+    "badge": "ĐỘC QUYỀN NGÀNH HÓA / TP",
+    "desc": "Từ giọt chuẩn độ hồng phớt ở Lab Khu C, bản vẽ Tháp chưng cất A1 trên Aspen HYSYS đến Nhà máy Lọc dầu Dung Quất & Khởi nghiệp Thực phẩm Xanh — bạn ghi dấu ấn rực rỡ của Kỹ sư Hóa / Thực phẩm DUT!",
+    "hint": "Độc quyền ngành KTHH: Tốt nghiệp KTHH với dấu ấn Chiến dịch Hóa/TP 3/3 (Dung Quất), Khởi nghiệp Thực phẩm Xanh hoặc chứng chỉ HACCP."
+  },
+  {
+    "id": "xddd_storm_commander",
+    "title": "Chỉ Huy Trưởng Công Trình Chịu Bão Đà Nẵng",
+    "icon": "🏗️",
+    "rarity": "MYTHIC",
+    "category": "GRADUATED",
+    "major_exclusive": "XDDD",
+    "badge": "ĐỘC QUYỀN NGÀNH XÂY DỰNG",
+    "desc": "Từ buổi Trắc địa nắng 38°C sân Khu A, những đêm chạy ETABS/BIM Revit đến công trường tòa nhà ven biển Mỹ Khê — bạn trở thành Chỉ huy trưởng kiến tạo những công trình vững chãi trước bão tố miền Trung!",
+    "hint": "Độc quyền ngành XDDD: Tốt nghiệp XDDD với dấu ấn Chiến dịch Xây dựng 3/3, Dự án BIM Revit hoặc Khảo sát UAV."
+  },
+  {
+    "id": "lab_prodigy",
+    "title": "Con Cưng Phòng Lab Nhà S — Nghiên Cứu Sinh Trẻ",
+    "icon": "🔬",
+    "rarity": "EPIC",
+    "category": "GRADUATED",
+    "badge": "TINH HOA PHÒNG LAB",
+    "desc": "Gắn bó bền bỉ với Phòng Lab Tòa Nhà S và giảng viên cố vấn, bạn được mời ở lại trường làm giảng viên trẻ hoặc tuyển thẳng vào viện nghiên cứu R&D.",
+    "hint": "Tốt nghiệp với Thầy cô ≥ 65 cùng dấu ấn Phòng Lab Nhà S / Bài báo Khoa học / Đội tuyển DUT."
+  },
+  {
+    "id": "early_senior_offer",
+    "title": "Kỹ Sư Săn Đầu Người — Chưa Ra Trường Đã Có Offer",
+    "icon": "💼",
+    "rarity": "EPIC",
+    "category": "GRADUATED",
+    "badge": "SỰ NGHIỆP BỨT PHÁ",
+    "desc": "Nhờ thực tập sớm tại FPT Complex / Khu Công nghệ cao và kinh nghiệm thực chiến dày dạn (EXP ≥ 120), doanh nghiệp ký Offer chính thức đón bạn ngay ngày nhận bằng!",
+    "hint": "Tốt nghiệp với EXP ≥ 120 và mở khóa Pre-Offer Kỹ sư sớm / Thực tập sớm / Team Startup ĐN."
+  },
+  {
+    "id": "pbl_god",
+    "title": "Chiến Thần Đồ Án PBL & BKDN Techshow",
+    "icon": "⚡",
+    "rarity": "EPIC",
+    "category": "GRADUATED",
+    "badge": "BẬC THẦY THỰC HÀNH",
+    "desc": "Mọi dự án từ PBL1 đến Đồ án Tốt nghiệp qua tay bạn đều chạy mượt như mơ. Sản phẩm tại BKDN Techshow và Hackathon đưa tên tuổi bạn nổi danh toàn khoa!",
+    "hint": "Tốt nghiệp và hoàn thành dấu ấn Chiến thần PBL 9.5/10, BKDN Techshow hoặc Hackathon 24h."
+  },
+  {
+    "id": "campus_tycoon",
+    "title": "Đại Gia Sinh Viên Đất Hòa Khánh",
+    "icon": "💰",
+    "rarity": "RARE",
+    "category": "GRADUATED",
+    "badge": "TÀI CHÍNH VỮNG MẠNH",
+    "desc": "Vừa lấy trọn tấm bằng Kỹ sư Bách Khoa, vừa tự gây dựng khoản tiết kiệm khủng từ ghế nhà trường — bạn bước ra đời với vị thế tự chủ hoàn toàn!",
+    "hint": "Tốt nghiệp với số dư ≥ 15.000.000đ hoặc mở dấu ấn Khởi nghiệp cổng B / Hợp đồng bảo trì."
+  },
+  {
+    "id": "phoenix_flower_love",
+    "title": "Mùa Xuân Hoa Phượng Đỏ — Thanh Xuân Trọn Vẹn",
+    "icon": "🌸",
+    "rarity": "RARE",
+    "category": "GRADUATED",
+    "badge": "THANH XUÂN VIÊN MÃN",
+    "desc": "Cầm tấm bằng tốt nghiệp đúng hạn bên cạnh người thương từ thuở sinh viên dưới tán phượng đỏ Hội trường Khu F — còn gì đẹp hơn thế!",
+    "hint": "Tốt nghiệp đúng hạn khi đang có người yêu (Bồ bịch ≥ 65 hoặc hoàn thành Chiến dịch Tình duyên)."
+  },
+  {
+    "id": "seven_year_warrior",
+    "title": "Chiến Thần Kỳ Ngoài — Không Bao Giờ Bỏ Cuộc",
+    "icon": "🛡️",
+    "rarity": "RARE",
+    "category": "GRADUATED",
+    "badge": "Ý CHÍ BÁCH KHOA",
+    "desc": "Dù phải học ghép cùng vài khóa đàn em qua nhiều kỳ ngoài đầy áp lực, bạn vẫn kiên cường trả sạch từng môn nợ và chạm tay vào tấm bằng Kỹ sư DUT!",
+    "hint": "Tốt nghiệp thành công sau khi đã trải qua ít nhất 2 kỳ ngoài gia hạn."
+  },
+  {
+    "id": "soulmate_brotherhood",
+    "title": "Thủ Lĩnh Hội Anh Em Bách Khoa",
+    "icon": "🤝",
+    "rarity": "RARE",
+    "category": "GRADUATED",
+    "badge": "MẠNG LƯỚI TRI KỶ",
+    "desc": "Tài sản lớn nhất sau đại học của bạn là dàn tri kỷ cùng phòng, đồng đội PBL, đàn anh và thầy cô — đi đâu ở Đà Nẵng cũng có anh em nâng đỡ!",
+    "hint": "Tốt nghiệp với ít nhất 2 NPC đạt mốc Tri kỷ (♥ ≥ 75) hoặc Bạn bè ≥ 80."
+  },
+  {
+    "id": "hoa_khanh_hero",
+    "title": "Hiệp Sĩ Xóm Trọ Hòa Khánh",
+    "icon": "⛈️",
+    "rarity": "RARE",
+    "category": "GRADUATED",
+    "badge": "NGHĨA TÌNH LIÊN CHIỂU",
+    "desc": "Từ những đêm chống bão đường Mẹ Suốt đến bữa cơm KTX, bạn để lại một huyền thoại đẹp về nghĩa tình sinh viên Hòa Khánh – Liên Chiểu.",
+    "hint": "Tốt nghiệp với dấu ấn Anh hùng Xóm trọ, Khách trọ cưng hoặc Huyền thoại KTX."
+  },
+  {
+    "id": "honors_engineer",
+    "title": "Tân Kỹ Sư Giỏi — Niềm Tự Hào Cổng 54",
+    "icon": "🌟",
+    "rarity": "UNCOMMON",
+    "category": "GRADUATED",
+    "badge": "TỐT NGHIỆP LOẠI GIỎI",
+    "desc": "Tốt nghiệp đúng hạn với GPA ≥ 3.20, ba mẹ rạng rỡ tự hào trong lễ trao bằng tại Hội trường Khu F — tương lai kỹ sư rộng mở phía trước!",
+    "hint": "Tốt nghiệp đúng hạn với GPA ≥ 3.20."
+  },
+  {
+    "id": "steady_engineer",
+    "title": "Kỹ Sư Bách Khoa Vững Vàng",
+    "icon": "📈",
+    "rarity": "COMMON",
+    "category": "GRADUATED",
+    "badge": "TÂN KỸ SƯ DUT",
+    "desc": "Hoàn thành đủ 150 tín chỉ, vượt chuẩn VSTEP và sạch nợ môn — bạn chính thức gia nhập hàng ngũ cựu sinh viên Trường Đại học Bách Khoa Đà Nẵng!",
+    "hint": "Hoàn thành đủ điều kiện tốt nghiệp DUT (150 TC, 0 nợ môn, đạt VSTEP, GPA ≥ 2.0)."
+  },
+  {
+    "id": "farm_retreat_secret",
+    "title": "Nợ Môn Quá Nhiều, Về Quê Trồng Rau Nuôi Cá!",
+    "icon": "🌾",
+    "rarity": "SECRET",
+    "category": "FARM_RETREAT",
+    "badge": "ENDING ẨN HUYỀN THOẠI",
+    "desc": "Nhìn bảng điểm đỏ rực và áp lực ngập đầu, bạn quyết định gấp laptop, rút hồ sơ khỏi cổng 54 Nguyễn Lương Bằng để về quê mở trang trại Pixel Garden trồng rau nuôi cá sống đời an yên!",
+    "hint": "Ending ẩn: Khi nợ ≥ 3 môn (hoặc Áp lực ≥ 80 & nợ ≥ 2 môn), mở mục 'Rút hồ sơ về quê trồng rau nuôi cá' ở tab Đời thường!"
+  },
+  {
+    "id": "dropout_founder",
+    "title": "Bỏ Học Khởi Nghiệp — Senior Sớm Không Cần Bằng",
+    "icon": "🚀",
+    "rarity": "SECRET",
+    "category": "NON_GRAD",
+    "badge": "LỐI RẼ TÁO BẠO",
+    "desc": "Dù hành trình học vụ tại DUT khép lại sớm, bạn đã kịp tích lũy số vốn khủng và kinh nghiệm dự án thực tế để rẽ thẳng sang con đường lập nghiệp công nghệ!",
+    "hint": "Dừng học (Buộc thôi học / Nghỉ học) nhưng sở hữu số dư ≥ 12.000.000đ hoặc có dấu ấn Startup / Senior Freelancer."
+  },
+  {
+    "id": "debt_expelled",
+    "title": "Khủng Hoảng Học Phí — Tạm Biệt Cổng 54",
+    "icon": "🚨",
+    "rarity": "COMMON",
+    "category": "NON_GRAD",
+    "badge": "THÔI HỌC DO NỢ PHÍ",
+    "desc": "Bài học đắt giá về quản trị tài chính sinh viên: số dư âm vượt hạn khiến bạn buộc phải tạm gác giấc mơ kỹ sư để đi làm gom vốn.",
+    "hint": "Kết thúc khi bị buộc thôi học do âm tiền quá hạn hoặc chạm mốc -6.000.000đ."
+  },
+  {
+    "id": "burnout_pause",
+    "title": "Kiệt Sức — Tạm Dừng Để Hồi Phục",
+    "icon": "🏥",
+    "rarity": "COMMON",
+    "category": "NON_GRAD",
+    "badge": "BẢO LƯU SỨC KHỎE",
+    "desc": "Những đêm thức trắng chạy deadline liên tiếp đã vắt kiệt sức khỏe về 0. Hãy nhớ giữ sức khỏe trước khi chinh phục bất kỳ tấm bằng nào!",
+    "hint": "Kết thúc khi chỉ số Sức khỏe tụt xuống 0."
+  },
+  {
+    "id": "academic_expelled",
+    "title": "Cảnh Báo Học Vụ — Vượt Ngưỡng Nợ Môn",
+    "icon": "📉",
+    "rarity": "COMMON",
+    "category": "NON_GRAD",
+    "badge": "BUỘC THÔI HỌC",
+    "desc": "Bão rớt môn và giới hạn đào tạo của Đại học Bách Khoa Đà Nẵng không khoan nhượng. Khóa sau quay lại với chiến thuật ôn thi và giữ GPA chặt chẽ hơn nhé!",
+    "hint": "Kết thúc khi nợ ≥ 6 môn, GPA < 1.0 hoặc quá 4 kỳ ngoài."
+  }
+]

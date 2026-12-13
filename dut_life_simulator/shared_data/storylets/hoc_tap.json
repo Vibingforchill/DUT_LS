@@ -1,0 +1,1114 @@
+[
+  {
+    "id": "st_share_notes_y1",
+    "arc": "roommate_bond",
+    "category": "hoc_tap",
+    "title": "Bộ đề cương Giải tích trước giờ G",
+    "weight": 36,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 2,
+      "forbid_flags": [
+        "shared_notes_y1",
+        "refused_notes_y1"
+      ]
+    },
+    "description": "Đêm trước ngày thi môn {subject}, {npc_roommate} ({npc_roommate_trait}) gõ cửa cầu cứu xin bộ đề cương tóm tắt bạn cày suốt 3 đêm ở Trung tâm Học liệu DUT.",
+    "choices": [
+      {
+        "label": "Gửi hết + ngồi giảng lại 2 dạng bài tủ lúc nửa đêm (0đ)",
+        "d_health": [
+          -7,
+          -3
+        ],
+        "d_happiness": [
+          4,
+          9
+        ],
+        "d_smarts": [
+          3,
+          6
+        ],
+        "d_stress": [
+          3,
+          7
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          8,
+          14
+        ],
+        "d_exp": [
+          4,
+          8
+        ],
+        "npc_bond": {
+          "roommate": 16
+        },
+        "set_flags": [
+          "shared_notes_y1"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 5,
+            "storylet_id": "st_delayed_intern_referral"
+          }
+        ],
+        "result": "{npc_roommate} cảm ơn rối rít và hứa sau này có kèo thực tập hay dự án ngon nhất định kéo bạn đi cùng!"
+      },
+      {
+        "label": "Chỉ gửi file PDF cơ bản, giữ bí kíp bài khó để tự ôn GPA (0đ)",
+        "d_health": [
+          0,
+          2
+        ],
+        "d_happiness": [
+          -2,
+          2
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -2,
+          2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_gpa": [
+          0.03,
+          0.08
+        ],
+        "d_friends": [
+          -4,
+          1
+        ],
+        "npc_bond": {
+          "roommate": -6
+        },
+        "set_flags": [
+          "refused_notes_y1"
+        ],
+        "result": "Bạn giữ được tiến độ ôn thi rất chắc, nhưng {npc_roommate} có vẻ hơi chạnh lòng."
+      }
+    ]
+  },
+  {
+    "id": "st_delayed_intern_referral",
+    "arc": "roommate_bond",
+    "category": "hoc_tap",
+    "butterfly": true,
+    "title": "🦋 Lời hứa năm nhất — Kèo thực tập từ {npc_roommate}",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_flags": [
+        "shared_notes_y1"
+      ]
+    },
+    "description": "Hiệu ứng cánh bướm! Nhờ bộ đề cương năm nhất bạn cứu nguy, {npc_roommate} vừa đậu thực tập sớm tại Khu Công nghệ cao / FPT Complex và gửi thẳng CV của bạn cho anh leader!",
+    "choices": [
+      {
+        "label": "Nhận lịch phỏng vấn ngay — bước đệm sự nghiệp sớm (0đ)",
+        "d_health": [
+          -6,
+          -2
+        ],
+        "d_happiness": [
+          12,
+          18
+        ],
+        "d_smarts": [
+          4,
+          8
+        ],
+        "d_stress": [
+          4,
+          9
+        ],
+        "d_money": [
+          1400000,
+          2200000
+        ],
+        "d_friends": [
+          6,
+          10
+        ],
+        "d_exp": [
+          18,
+          28
+        ],
+        "npc_bond": {
+          "roommate": 12
+        },
+        "set_flags": [
+          "early_intern_offer"
+        ],
+        "result": "Anh leader đánh giá rất cao CV được người trong team bảo chứng — bạn nhận luôn trợ cấp thực tập đợt đầu!"
+      },
+      {
+        "label": "Cảm ơn nhưng xin hẹn kỳ sau để giữ GPA và trả sạch tín chỉ (0đ)",
+        "d_health": [
+          2,
+          5
+        ],
+        "d_happiness": [
+          5,
+          9
+        ],
+        "d_smarts": [
+          4,
+          7
+        ],
+        "d_stress": [
+          -6,
+          -2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          5,
+          8
+        ],
+        "d_exp": [
+          8,
+          12
+        ],
+        "npc_bond": {
+          "roommate": 6
+        },
+        "set_flags": [
+          "intern_waitlisted"
+        ],
+        "result": "Anh leader vẫn lưu hồ sơ của bạn vào danh sách ưu tiên kỳ tới."
+      }
+    ]
+  },
+  {
+    "id": "st_pbl_ghost_teammate",
+    "arc": "pbl_crisis",
+    "category": "hoc_tap",
+    "title": "Biến cố nhóm PBL: Đồng đội 'lặn mất tăm' trước hạn nộp 3 ngày!",
+    "weight": 34,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 4,
+      "forbid_flags": [
+        "pbl_carried_solo",
+        "pbl_reported_ghost"
+      ]
+    },
+    "description": "Chỉ còn 72 giờ nữa là bảo vệ đồ án PBL tại Khu F, {npc_teammate} ({npc_teammate_trait}) vẫn để trống phần báo cáo & code cốt lõi, nhắn Zalo chỉ hiện 'đã xem'!",
+    "choices": [
+      {
+        "label": "Thức 2 đêm ở quán cà phê 24h Hòa Khánh gánh trọn phần việc thay nhóm",
+        "d_health": [
+          -18,
+          -11
+        ],
+        "d_happiness": [
+          -8,
+          -2
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          12,
+          20
+        ],
+        "d_money": [
+          -120000,
+          -60000
+        ],
+        "d_gpa": [
+          0.06,
+          0.14
+        ],
+        "d_exp": [
+          16,
+          25
+        ],
+        "d_friends": [
+          4,
+          9
+        ],
+        "npc_bond": {
+          "teammate": 10
+        },
+        "set_flags": [
+          "pbl_carried_solo"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 4,
+            "storylet_id": "st_delayed_pbl_showcase"
+          }
+        ],
+        "result": "Mắt thâm quầng nhưng sản phẩm chạy mượt không một lỗi! Cả nhóm nể phục khả năng gánh team của bạn."
+      },
+      {
+        "label": "Báo thẳng tiến độ Git/log lên {npc_advisor} để đánh giá công bằng (0đ)",
+        "d_health": [
+          -4,
+          -1
+        ],
+        "d_happiness": [
+          -3,
+          3
+        ],
+        "d_smarts": [
+          4,
+          7
+        ],
+        "d_stress": [
+          4,
+          9
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          8,
+          14
+        ],
+        "d_friends": [
+          -8,
+          -3
+        ],
+        "d_exp": [
+          8,
+          14
+        ],
+        "npc_bond": {
+          "advisor": 14,
+          "teammate": -18
+        },
+        "set_flags": [
+          "pbl_reported_ghost"
+        ],
+        "result": "{npc_advisor} khen bạn làm việc chuyên nghiệp minh bạch, tách điểm công bằng cho phần bạn phụ trách."
+      },
+      {
+        "label": "Chạy thẳng qua phòng trọ {npc_teammate} kéo cổ dậy cùng sửa xuyên đêm (0đ)",
+        "d_health": [
+          -12,
+          -6
+        ],
+        "d_happiness": [
+          2,
+          8
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          6,
+          12
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          6,
+          12
+        ],
+        "d_exp": [
+          12,
+          18
+        ],
+        "npc_bond": {
+          "teammate": 14
+        },
+        "set_flags": [
+          "pbl_carried_solo"
+        ],
+        "result": "Hóa ra {npc_teammate} bị kẹt lỗi bí ý tưởng không dám nói; hai đứa ngồi thông đêm gỡ bug kịp giờ nộp!"
+      }
+    ]
+  },
+  {
+    "id": "st_delayed_pbl_showcase",
+    "arc": "pbl_crisis",
+    "category": "hoc_tap",
+    "butterfly": true,
+    "title": "🦋 Sản phẩm PBL của bạn được chọn trưng bày BKDN Techshow!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_flags": [
+        "pbl_carried_solo"
+      ]
+    },
+    "description": "Hiệu ứng cánh bướm! Nhờ pha gánh team thần thánh đợt trước, {npc_advisor} đề cử sản phẩm của bạn đại diện khoa trưng bày trước doanh nghiệp tại BKDN Techshow Sảnh Khu A!",
+    "choices": [
+      {
+        "label": "Lên sân khấu pitch sản phẩm trước doanh nghiệp & báo chí (0đ)",
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          14,
+          22
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -6,
+          2
+        ],
+        "d_money": [
+          800000,
+          1500000
+        ],
+        "d_teachers": [
+          10,
+          16
+        ],
+        "d_exp": [
+          22,
+          34
+        ],
+        "d_gpa": [
+          0.06,
+          0.12
+        ],
+        "npc_bond": {
+          "advisor": 15
+        },
+        "set_flags": [
+          "techshow_winner"
+        ],
+        "result": "Gian hàng của bạn giật giải Ấn tượng kèm tiền thưởng và hàng loạt danh thiếp tuyển dụng!"
+      }
+    ]
+  },
+  {
+    "id": "st_lab_invite",
+    "arc": "research_lab",
+    "category": "hoc_tap",
+    "title": "Lời mời vào Phòng Lab NCKH Tòa Nhà S từ {npc_advisor}",
+    "weight": 30,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 4,
+      "min_gpa": 2.7,
+      "forbid_flags": [
+        "joined_lab",
+        "declined_lab"
+      ]
+    },
+    "description": "Sau buổi thực hành tại Khu C, {npc_advisor} ({npc_advisor_trait}) gọi bạn ở lại: 'Nhóm nghiên cứu trên Tòa Nhà S đang thiếu sinh viên phụ mảng {major}. Em muốn tham gia viết bài báo khoa học không?'",
+    "choices": [
+      {
+        "label": "Nhận lời vào Lab ngay — săn bài báo khoa học & học bổng (0đ)",
+        "d_health": [
+          -8,
+          -4
+        ],
+        "d_happiness": [
+          8,
+          14
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          8,
+          14
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          12,
+          18
+        ],
+        "d_exp": [
+          18,
+          28
+        ],
+        "npc_bond": {
+          "advisor": 18
+        },
+        "set_flags": [
+          "joined_lab"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 5,
+            "storylet_id": "st_delayed_paper_publish"
+          }
+        ],
+        "result": "Bạn có chìa khóa phòng Lab Tòa Nhà S mát lạnh và chính thức gia nhập đội ngũ NCKH DUT!"
+      },
+      {
+        "label": "Xin phép chỉ làm cộng tác viên cuối tuần để còn đi làm thêm (0đ)",
+        "d_health": [
+          -3,
+          1
+        ],
+        "d_happiness": [
+          3,
+          7
+        ],
+        "d_smarts": [
+          4,
+          7
+        ],
+        "d_stress": [
+          2,
+          6
+        ],
+        "d_money": [
+          300000,
+          600000
+        ],
+        "d_teachers": [
+          6,
+          10
+        ],
+        "d_exp": [
+          10,
+          16
+        ],
+        "npc_bond": {
+          "advisor": 8
+        },
+        "set_flags": [
+          "lab_part_timer"
+        ],
+        "result": "{npc_advisor} đồng ý và trả phụ cấp hỗ trợ đo đạc dữ liệu cho bạn."
+      },
+      {
+        "label": "Từ chối khéo để giữ thời gian cày tín chỉ ra trường đúng hạn (0đ)",
+        "d_health": [
+          3,
+          6
+        ],
+        "d_happiness": [
+          0,
+          4
+        ],
+        "d_stress": [
+          -6,
+          -2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          -4,
+          0
+        ],
+        "npc_bond": {
+          "advisor": -4
+        },
+        "set_flags": [
+          "declined_lab"
+        ],
+        "result": "Lịch học của bạn nhẹ nhàng hơn hẳn, ít rủi ro burnout."
+      }
+    ]
+  },
+  {
+    "id": "st_delayed_paper_publish",
+    "arc": "research_lab",
+    "category": "hoc_tap",
+    "butterfly": true,
+    "title": "🦋 Bài báo Khoa học Phòng Lab Nhà S được chấp nhận đăng kỷ yếu!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_flags": [
+        "joined_lab"
+      ]
+    },
+    "description": "Hiệu ứng cánh bướm! Công sức nhiều tháng thức đêm ở phòng Lab Tòa Nhà S cùng {npc_advisor} đã đơm hoa kết trái: Bài báo khoa học của nhóm chính thức được chấp nhận đăng tại Hội nghị Quốc tế!",
+    "choices": [
+      {
+        "label": "Nhận thưởng NCKH cấp Trường & xin thư giới thiệu học bổng (0đ)",
+        "d_health": [
+          2,
+          6
+        ],
+        "d_happiness": [
+          16,
+          24
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          -10,
+          -4
+        ],
+        "d_money": [
+          1800000,
+          2800000
+        ],
+        "d_gpa": [
+          0.12,
+          0.22
+        ],
+        "d_teachers": [
+          12,
+          18
+        ],
+        "d_exp": [
+          28,
+          40
+        ],
+        "d_credits": [
+          2,
+          2
+        ],
+        "npc_bond": {
+          "advisor": 20
+        },
+        "set_flags": [
+          "published_paper"
+        ],
+        "result": "Tên bạn được vinh danh trên bảng tin Khoa, nhận thưởng NCKH + quy đổi 2 TC chuyên đề!"
+      }
+    ]
+  },
+  {
+    "id": "st_senior_exam_vault",
+    "arc": "senior_network",
+    "category": "hoc_tap",
+    "title": "Kho đề thi 'mật truyền' từ đàn anh {npc_senior}",
+    "weight": 32,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 3,
+      "forbid_flags": [
+        "got_exam_vault"
+      ]
+    },
+    "description": "Ngồi uống trà đá trước Cổng phụ B, đàn anh {npc_senior} ({npc_senior_trait}) mở Google Drive chứa bộ đề thi 5 năm gần nhất của môn {subject} và đề nghị trao đổi vài kinh nghiệm chọn lớp trên sv.dut.udn.vn.",
+    "choices": [
+      {
+        "label": "Mời đàn anh ly cà phê muối Hòa Khánh & xin full bộ Drive tài liệu",
+        "d_health": [
+          0,
+          2
+        ],
+        "d_happiness": [
+          8,
+          13
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          -8,
+          -3
+        ],
+        "d_money": [
+          -65000,
+          -35000
+        ],
+        "d_friends": [
+          6,
+          10
+        ],
+        "d_exp": [
+          8,
+          14
+        ],
+        "npc_bond": {
+          "senior": 16
+        },
+        "set_flags": [
+          "got_exam_vault"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 6,
+            "storylet_id": "st_delayed_senior_startup"
+          }
+        ],
+        "result": "Chỉ tốn mấy chục nghìn tiền cà phê mà có kho đề cương chuẩn chỉnh cho cả 3 kỳ tới!"
+      },
+      {
+        "label": "Ngồi nghe kinh nghiệm săn tín chỉ miễn phí rồi tự về hệ thống lại (0đ)",
+        "d_health": [
+          0,
+          2
+        ],
+        "d_happiness": [
+          4,
+          8
+        ],
+        "d_smarts": [
+          4,
+          7
+        ],
+        "d_stress": [
+          -4,
+          -1
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          5,
+          9
+        ],
+        "npc_bond": {
+          "senior": 8
+        },
+        "set_flags": [
+          "got_exam_vault"
+        ],
+        "result": "Bạn nắm gọn danh sách các giảng viên chấm dễ - khó trên sv.dut.udn.vn."
+      }
+    ]
+  },
+  {
+    "id": "st_delayed_senior_startup",
+    "arc": "senior_network",
+    "category": "lam_them",
+    "butterfly": true,
+    "title": "🦋 Đàn anh {npc_senior} rủ vào team Startup tại Đà Nẵng!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_flags": [
+        "got_exam_vault"
+      ]
+    },
+    "description": "Hiệu ứng cánh bướm! Nhờ mối quan hệ từ hồi uống cà phê cổng phụ B, đàn anh {npc_senior} vừa gọi vốn thành công một dự án công nghệ tại Đà Nẵng và mời bạn làm cộng tác viên kỹ thuật trả lương theo dự án!",
+    "choices": [
+      {
+        "label": "Nhận job part-time cho Startup — vừa tiền tươi vừa đẹp CV (0đ)",
+        "d_health": [
+          -10,
+          -5
+        ],
+        "d_happiness": [
+          10,
+          16
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          6,
+          12
+        ],
+        "d_money": [
+          2200000,
+          3400000
+        ],
+        "d_exp": [
+          22,
+          32
+        ],
+        "d_friends": [
+          6,
+          10
+        ],
+        "npc_bond": {
+          "senior": 15
+        },
+        "set_flags": [
+          "startup_core_member"
+        ],
+        "result": "Dự án chạy ra sản phẩm thật! Bạn bỏ túi khoản tiền lớn đủ nhẹ gánh học phí kỳ sau."
+      },
+      {
+        "label": "Góp ý kỹ thuật miễn phí, hẹn tốt nghiệp xong sẽ đầu quân (0đ)",
+        "d_health": [
+          2,
+          5
+        ],
+        "d_happiness": [
+          6,
+          10
+        ],
+        "d_stress": [
+          -4,
+          1
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          10,
+          16
+        ],
+        "d_friends": [
+          8,
+          12
+        ],
+        "npc_bond": {
+          "senior": 12
+        },
+        "set_flags": [
+          "startup_offer_saved"
+        ],
+        "result": "{npc_senior} trân trọng sự thẳng thắn và giữ sẵn một suất kỹ sư cho bạn sau khi nhận bằng."
+      }
+    ]
+  },
+  {
+    "id": "st_cheating_temptation",
+    "arc": "integrity",
+    "category": "hoc_tap",
+    "title": "Cám dỗ trong phòng thi tầng 5 Khu F",
+    "weight": 26,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 4,
+      "forbid_flags": [
+        "honest_exam",
+        "caught_cheating"
+      ]
+    },
+    "description": "Đề thi giữa kỳ {subject} ra câu siêu khoai! Bạn bàn bên lén đẩy mẩu giấy công thức qua góc bàn trong lúc giám thị đang quay lên bảng.",
+    "choices": [
+      {
+        "label": "Lắc đầu từ chối, tự vận dụng kiến thức đã ôn để viết bài (0đ)",
+        "d_health": [
+          -2,
+          1
+        ],
+        "d_happiness": [
+          4,
+          9
+        ],
+        "d_smarts": [
+          4,
+          8
+        ],
+        "d_stress": [
+          -2,
+          3
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          4,
+          8
+        ],
+        "d_exp": [
+          5,
+          9
+        ],
+        "set_flags": [
+          "honest_exam"
+        ],
+        "result": "Điểm có thể không tuyệt đối nhưng lòng thanh thản, không lo bị lập biên bản đình chỉ thi!"
+      },
+      {
+        "label": "Liếc nhanh công thức rồi viết gấp — đánh cược với giám thị (0đ)",
+        "d_health": [
+          -4,
+          -1
+        ],
+        "d_happiness": [
+          -6,
+          4
+        ],
+        "d_smarts": [
+          -2,
+          2
+        ],
+        "d_stress": [
+          10,
+          18
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_gpa": [
+          -0.08,
+          0.1
+        ],
+        "d_teachers": [
+          -10,
+          -4
+        ],
+        "set_flags": [
+          "caught_cheating"
+        ],
+        "result": "Tim đập như trống trận vì giám thị liếc trúng hướng bạn — bị nhắc nhở gắt và trừ điểm cảnh cáo!"
+      }
+    ]
+  },
+  {
+    "id": "st_night_owl_hackathon",
+    "arc": "origin_special",
+    "category": "hoc_tap",
+    "title": "🦉 Hackathon 24 giờ xuyên đêm tại Tòa Nhà S — DUT",
+    "weight": 38,
+    "once_only": true,
+    "conditions": {
+      "require_traits": [
+        "night_coder"
+      ]
+    },
+    "description": "Đúng sở trường Cú đêm của bạn! CLB Công nghệ DUT tổ chức Hackathon 24 giờ ăn ngủ tại chỗ với chủ đề Smart City Đà Nẵng. {npc_teammate} rủ bạn lập đội săn giải thưởng.",
+    "choices": [
+      {
+        "label": "Bật mode thức trắng 24h cùng cà phê đen chiến tới cùng (0đ)",
+        "d_health": [
+          -14,
+          -8
+        ],
+        "d_happiness": [
+          14,
+          22
+        ],
+        "d_smarts": [
+          8,
+          14
+        ],
+        "d_stress": [
+          6,
+          12
+        ],
+        "d_money": [
+          1200000,
+          2200000
+        ],
+        "d_exp": [
+          22,
+          34
+        ],
+        "d_friends": [
+          8,
+          14
+        ],
+        "npc_bond": {
+          "teammate": 16
+        },
+        "set_flags": [
+          "hackathon_champion"
+        ],
+        "result": "3 giờ sáng bạn fix xong bug quyết định — đội bạn ẵm giải Nhì kèm tiền mặt và quà tài trợ!"
+      },
+      {
+        "label": "Tham gia giao lưu tới 11h đêm rồi về ngủ giữ sức (0đ)",
+        "d_health": [
+          1,
+          4
+        ],
+        "d_happiness": [
+          6,
+          10
+        ],
+        "d_smarts": [
+          3,
+          6
+        ],
+        "d_stress": [
+          -5,
+          -1
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          8,
+          12
+        ],
+        "result": "Học thêm được nhiều công nghệ mới mà không bị kiệt sức."
+      }
+    ]
+  },
+  {
+    "id": "st_valedictorian_pressure",
+    "arc": "origin_special",
+    "category": "hoc_tap",
+    "title": "🏅 Áp lực danh hiệu Thủ khoa — Đợt xét Học bổng Tài năng",
+    "weight": 38,
+    "once_only": true,
+    "conditions": {
+      "require_traits": [
+        "high_reputation"
+      ]
+    },
+    "description": "Khoa thông báo danh sách ứng viên Học bổng Doanh nghiệp tài trợ cho sinh viên có điểm cao nhất khóa. {npc_advisor} đặt nhiều kỳ vọng vào hồ sơ của bạn.",
+    "choices": [
+      {
+        "label": "Dốc toàn lực hoàn thiện hồ sơ + phỏng vấn học bổng (0đ)",
+        "d_health": [
+          -8,
+          -3
+        ],
+        "d_happiness": [
+          10,
+          16
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          8,
+          14
+        ],
+        "d_money": [
+          2500000,
+          3800000
+        ],
+        "d_teachers": [
+          10,
+          15
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "npc_bond": {
+          "advisor": 14
+        },
+        "set_flags": [
+          "talent_scholarship"
+        ],
+        "result": "Bạn xuất sắc nhận Học bổng Tài năng DUT! Khoản tiền thưởng gánh gần nửa học phí kỳ tới."
+      },
+      {
+        "label": "Giảm áp lực, nộp hồ sơ nhẹ nhàng không đặt nặng thắng thua (0đ)",
+        "d_health": [
+          3,
+          7
+        ],
+        "d_happiness": [
+          4,
+          8
+        ],
+        "d_stress": [
+          -10,
+          -4
+        ],
+        "d_money": [
+          500000,
+          900000
+        ],
+        "d_teachers": [
+          2,
+          5
+        ],
+        "result": "Nhận suất khuyến khích nhỏ nhưng tinh thần thoải mái hơn hẳn."
+      }
+    ]
+  },
+  {
+    "id": "st_hardware_smoke_khuc",
+    "arc": "campus_life",
+    "category": "hoc_tap",
+    "title": "Khói bốc nghi ngút trong phòng Thí nghiệm Khu C!",
+    "weight": 28,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 4
+    },
+    "description": "Đang đo kiểm mạch/mô hình cùng {npc_teammate} ở Khu C thì nghe tiếng 'tách' — một làn khói trắng bốc lên vì đấu nhầm cực nguồn 12V! Thầy phụ trách lab đang đi về phía bàn bạn.",
+    "choices": [
+      {
+        "label": "Ngắt nguồn ngay, tự nhận lỗi & bỏ tiền mua linh kiện thay thế",
+        "d_health": [
+          -3,
+          1
+        ],
+        "d_happiness": [
+          -4,
+          2
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          3,
+          8
+        ],
+        "d_money": [
+          -180000,
+          -90000
+        ],
+        "d_teachers": [
+          6,
+          11
+        ],
+        "d_exp": [
+          10,
+          16
+        ],
+        "npc_bond": {
+          "teammate": 10
+        },
+        "result": "Thầy đánh giá cao tác phong trung thực chuẩn kỹ sư và chỉ bạn cách gắn diode chống ngược cực!"
+      },
+      {
+        "label": "Nhanh tay rút nguồn, xin thầy kiểm tra lại sơ đồ chung cả nhóm (0đ)",
+        "d_health": [
+          -4,
+          -1
+        ],
+        "d_happiness": [
+          -6,
+          -1
+        ],
+        "d_smarts": [
+          3,
+          6
+        ],
+        "d_stress": [
+          6,
+          12
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          -3,
+          3
+        ],
+        "d_exp": [
+          6,
+          10
+        ],
+        "result": "Bị trừ nhẹ điểm thực hành buổi này nhưng nhớ đời bài học kiểm tra đồng hồ đo trước khi cấp nguồn."
+      }
+    ]
+  }
+]

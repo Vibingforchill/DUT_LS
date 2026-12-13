@@ -1,0 +1,732 @@
+[
+  {
+    "id": "dtvt_arc_s1",
+    "arc": "arc_dtvt_5g",
+    "arc_id": "arc_dtvt_5g",
+    "arc_stage": 1,
+    "arc_total": 3,
+    "major_tag": "DTVT",
+    "category": "hoc_tap",
+    "title": "📡 [Chiến dịch ĐT-VT 1/3] Đại chiến Trường Điện Từ & Biến đổi Fourier tại Khu F!",
+    "weight": 44,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 4,
+      "require_majors": [
+        "DTVT"
+      ],
+      "forbid_flags": [
+        "dtvt_arc_s1_done"
+      ]
+    },
+    "description": "Hai môn 'sát thủ' kinh điển của Khoa Điện tử - Viễn thông DUT cùng ập tới! Bảng phấn tầng 4 Khu F kín đặc phương trình Maxwell và phổ tín hiệu Fourier. {npc_teammate} ({npc_teammate_trait}) rủ bạn dựng bộ mô phỏng MATLAB kiểm chứng từng dạng sóng.",
+    "choices": [
+      {
+        "label": "Viết trọn bộ script MATLAB mô phỏng sóng điện từ & lọc phổ cùng {npc_teammate} (0đ)",
+        "d_health": [
+          -6,
+          -2
+        ],
+        "d_happiness": [
+          7,
+          13
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          5,
+          10
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          6,
+          11
+        ],
+        "d_exp": [
+          13,
+          21
+        ],
+        "npc_bond": {
+          "teammate": 12
+        },
+        "set_flags": [
+          "dtvt_arc_s1_done",
+          "dtvt_dsp_solid"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "dtvt_arc_s2"
+          }
+        ],
+        "result": "Nhìn đồ thị phổ tần số hiện rõ mồn một trên MATLAB, mọi công thức Maxwell bỗng trở nên dễ hiểu lạ thường!"
+      },
+      {
+        "label": "Lập nhóm giải sạch 100 bài tập trong kho đề cương cũ của đàn anh {npc_senior} (0đ)",
+        "d_health": [
+          -4,
+          -1
+        ],
+        "d_happiness": [
+          5,
+          10
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          2,
+          6
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          6,
+          10
+        ],
+        "d_exp": [
+          9,
+          15
+        ],
+        "npc_bond": {
+          "senior": 8,
+          "teammate": 8
+        },
+        "set_flags": [
+          "dtvt_arc_s1_done"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "dtvt_arc_s2"
+          }
+        ],
+        "result": "Nắm gọn mọi dạng bài thi 'lọc máu' của khoa ĐT-VT, tự tin bước vào học kỳ siêu cao tần!"
+      }
+    ]
+  },
+  {
+    "id": "dtvt_arc_s2",
+    "arc": "arc_dtvt_5g",
+    "arc_id": "arc_dtvt_5g",
+    "arc_stage": 2,
+    "arc_total": 3,
+    "major_tag": "DTVT",
+    "category": "hoc_tap",
+    "butterfly": true,
+    "title": "📡 [Chiến dịch ĐT-VT 2/3] Leo sân thượng Khu C đo đồ thị bức xạ Anten giữa nắng 38°C!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "DTVT"
+      ],
+      "require_flags": [
+        "dtvt_arc_s1_done"
+      ]
+    },
+    "description": "Gió biển Liên Chiểu thổi mạnh trên sân thượng Khu C! Bạn và {npc_teammate} đang đo hệ số phản xạ S11 và độ lợi của chiếc anten vi dải 2.4GHz tự chế trên máy phân tích mạng VNA — nhưng tần số cộng hưởng đang bị lệch mất 120 MHz!",
+    "choices": [
+      {
+        "label": "★ [Bản Lĩnh Xử Lý Sóng] Tinh chỉnh chiều dài mạch phối hợp trở kháng (Stub) khớp đúng 2.40 GHz! (0đ)",
+        "require_flags": [
+          "dtvt_dsp_solid"
+        ],
+        "d_health": [
+          -7,
+          -3
+        ],
+        "d_happiness": [
+          15,
+          22
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          -4,
+          2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          10,
+          16
+        ],
+        "d_exp": [
+          20,
+          30
+        ],
+        "npc_bond": {
+          "teammate": 14,
+          "advisor": 12
+        },
+        "set_flags": [
+          "dtvt_arc_s2_done",
+          "dtvt_rf_tuned"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "dtvt_arc_s3"
+          }
+        ],
+        "result": "Đỉnh suy hao S11 cắm sâu xuống -28 dB ngay vạch 2.40 GHz! {npc_advisor} chụp ngay màn hình VNA khen nức nở!"
+      },
+      {
+        "label": "Mua thêm tấm phíp đồng RF chuyên dụng làm lại anten bản mới cho chuẩn",
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          7,
+          12
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          2,
+          6
+        ],
+        "d_money": [
+          -220000,
+          -120000
+        ],
+        "d_teachers": [
+          6,
+          10
+        ],
+        "d_exp": [
+          14,
+          20
+        ],
+        "npc_bond": {
+          "teammate": 10
+        },
+        "set_flags": [
+          "dtvt_arc_s2_done",
+          "dtvt_rf_tuned"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "dtvt_arc_s3"
+          }
+        ],
+        "result": "Vật liệu chuẩn giúp anten thu phát ổn định gấp đôi, đạt yêu cầu kiểm định phòng Lab!"
+      },
+      {
+        "label": "Đo nhiều góc phương vị & viết phần phân tích sai số cực kỹ vào báo cáo (0đ)",
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          4,
+          9
+        ],
+        "d_smarts": [
+          4,
+          7
+        ],
+        "d_stress": [
+          1,
+          5
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          10,
+          15
+        ],
+        "set_flags": [
+          "dtvt_arc_s2_done"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "dtvt_arc_s3"
+          }
+        ],
+        "result": "Dù hơi lệch tần nhưng bảng phân tích lý thuyết sắc bén vẫn giúp nhóm qua ải thông bài."
+      }
+    ]
+  },
+  {
+    "id": "dtvt_arc_s3",
+    "arc": "arc_dtvt_5g",
+    "arc_id": "arc_dtvt_5g",
+    "arc_stage": 3,
+    "arc_total": 3,
+    "major_tag": "DTVT",
+    "category": "hoc_tap",
+    "butterfly": true,
+    "title": "📡 [Chiến dịch ĐT-VT 3/3 — Chung kết] Tối ưu phủ sóng trạm 5G cùng Kỹ sư Viettel / VNPT Đà Nẵng!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "DTVT"
+      ],
+      "require_flags": [
+        "dtvt_arc_s2_done"
+      ]
+    },
+    "description": "Chặng cuối tại Khoa Điện tử - Viễn thông! Nhóm bạn tham gia đề tài thực tế đo kiểm vùng lõm sóng và tối ưu trạm thu phát 5G khu vực trung tâm thành phố Đà Nẵng trước hội đồng và đại diện nhà mạng.",
+    "choices": [
+      {
+        "label": "★ [Chuyên Gia RF & 5G] Trình diễn bản đồ vùng phủ sóng 5G & thuật toán chống nhiễu đa đường! (0đ)",
+        "require_flags": [
+          "dtvt_rf_tuned"
+        ],
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          18,
+          26
+        ],
+        "d_smarts": [
+          9,
+          14
+        ],
+        "d_stress": [
+          -16,
+          -8
+        ],
+        "d_money": [
+          1600000,
+          2600000
+        ],
+        "d_gpa": [
+          0.14,
+          0.24
+        ],
+        "d_teachers": [
+          12,
+          18
+        ],
+        "d_exp": [
+          28,
+          42
+        ],
+        "d_credits": [
+          3,
+          3
+        ],
+        "npc_bond": {
+          "advisor": 16,
+          "teammate": 15
+        },
+        "set_flags": [
+          "dtvt_5g_master",
+          "dtvt_arc_s3_done"
+        ],
+        "result": "Đại diện Viettel/VNPT Đà Nẵng trầm trồ trước số liệu thực nghiệm, mời thẳng vào đội tối ưu mạng 5G kèm +3 TC!"
+      },
+      {
+        "label": "Báo cáo chỉn chu kết quả đo thực tế & phương án lắp đặt trạm phát bổ sung (0đ)",
+        "d_health": [
+          0,
+          3
+        ],
+        "d_happiness": [
+          11,
+          17
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          -10,
+          -4
+        ],
+        "d_money": [
+          550000,
+          950000
+        ],
+        "d_gpa": [
+          0.08,
+          0.14
+        ],
+        "d_teachers": [
+          8,
+          12
+        ],
+        "d_exp": [
+          18,
+          26
+        ],
+        "d_credits": [
+          2,
+          2
+        ],
+        "npc_bond": {
+          "advisor": 10,
+          "teammate": 10
+        },
+        "set_flags": [
+          "dtvt_5g_master",
+          "dtvt_arc_s3_done"
+        ],
+        "result": "Đề tài sát thực tế hạ tầng Đà Nẵng giúp bạn giành điểm Giỏi cùng +2 TC!"
+      }
+    ]
+  },
+  {
+    "id": "dtvt_oscilloscope_fuse",
+    "arc": "major_dtvt",
+    "major_tag": "DTVT",
+    "category": "hoc_tap",
+    "title": "⚡ 'Tách!' — Đứt cầu chì máy hiện sóng Oscilloscope tại Lab Khu C!",
+    "weight": 36,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 4,
+      "require_majors": [
+        "DTVT"
+      ],
+      "forbid_flags": [
+        "dtvt_scope_fixed"
+      ]
+    },
+    "description": "Trong ca thí nghiệm đo lường điện tử tại Khu C, bạn bàn bên cắm nhầm que đo mass vào nhánh nguồn làm máy hiện sóng tắt phụt! Ai cũng sợ bị thầy bắt viết tường trình trừ điểm thực hành.",
+    "choices": [
+      {
+        "label": "Ngắt nguồn an toàn, đọc sơ đồ đo kiểm & đề xuất thay đúng cầu chì dự phòng giúp thầy (0đ)",
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          9,
+          15
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          2,
+          7
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          10,
+          16
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "npc_bond": {
+          "advisor": 12
+        },
+        "set_flags": [
+          "dtvt_scope_fixed"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 4,
+            "storylet_id": "dtvt_bf_bts_intern"
+          }
+        ],
+        "result": "Máy hiện sóng bật sáng trở lại! Thầy khen bạn vững tay nghề đo lường và lưu tên bạn để giới thiệu đi thực tập!"
+      },
+      {
+        "label": "Tự bỏ tiền mua hộp cầu chì thủy tinh nộp lại phòng Lab cho trọn trách nhiệm nhóm",
+        "d_health": [
+          -2,
+          1
+        ],
+        "d_happiness": [
+          4,
+          9
+        ],
+        "d_smarts": [
+          4,
+          7
+        ],
+        "d_stress": [
+          -2,
+          3
+        ],
+        "d_money": [
+          -75000,
+          -40000
+        ],
+        "d_friends": [
+          8,
+          13
+        ],
+        "d_teachers": [
+          6,
+          10
+        ],
+        "d_exp": [
+          9,
+          14
+        ],
+        "set_flags": [
+          "dtvt_scope_fixed"
+        ],
+        "result": "Cả tổ thở phào cảm ơn bạn rối rít, bài thí nghiệm vẫn hoàn thành đúng giờ."
+      }
+    ]
+  },
+  {
+    "id": "dtvt_bf_bts_intern",
+    "arc": "major_dtvt",
+    "major_tag": "DTVT",
+    "category": "lam_them",
+    "butterfly": true,
+    "title": "🦋 Thực tập hiện trường trạm phát sóng BTS cùng Viettel / VNPT Đà Nẵng!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "DTVT"
+      ],
+      "require_flags": [
+        "dtvt_scope_fixed"
+      ]
+    },
+    "description": "Hiệu ứng cánh bướm! Nhớ lần bạn xử lý cực gọn sự cố máy đo tại Lab Khu C, {npc_advisor} giới thiệu thẳng bạn vào đợt thực tập kỹ thuật vận hành trạm BTS & cáp quang tại trung tâm Đà Nẵng có phụ cấp hậu hĩnh!",
+    "choices": [
+      {
+        "label": "Nhận suất thực tập đi đo kiểm thực tế quanh thành phố Đà Nẵng! (0đ)",
+        "d_health": [
+          -8,
+          -4
+        ],
+        "d_happiness": [
+          14,
+          21
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          3,
+          8
+        ],
+        "d_money": [
+          1900000,
+          3000000
+        ],
+        "d_exp": [
+          22,
+          34
+        ],
+        "d_teachers": [
+          6,
+          10
+        ],
+        "npc_bond": {
+          "advisor": 12
+        },
+        "set_flags": [
+          "dtvt_bts_intern"
+        ],
+        "result": "Lần đầu cầm máy đo quang OTDR và máy phân tích phổ ngoài hiện trường — kinh nghiệm lẫn ví tiền đều tăng vọt!"
+      }
+    ]
+  },
+  {
+    "id": "dtvt_dsp_audio_filter",
+    "arc": "major_dtvt",
+    "major_tag": "DTVT",
+    "category": "hoc_tap",
+    "title": "🎚️ Thử thách Xử lý tín hiệu số (DSP): Lọc sạch tiếng ồn xe cộ đường Nguyễn Lương Bằng!",
+    "weight": 34,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 4,
+      "require_majors": [
+        "DTVT"
+      ]
+    },
+    "description": "Bài tập lớn DSP yêu cầu ghi âm giọng nói ngay trước cổng 54 Nguyễn Lương Bằng ồn ào giờ cao điểm, rồi thiết kế bộ lọc số FIR/IIR trên MATLAB để tách sạch tiếng còi xe!",
+    "choices": [
+      {
+        "label": "Tối ưu bậc bộ lọc Butterworth & Chebyshev để giọng nói trong veo không méo tiếng (0đ)",
+        "d_health": [
+          -6,
+          -2
+        ],
+        "d_happiness": [
+          10,
+          16
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          -4,
+          2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_gpa": [
+          0.05,
+          0.11
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "d_teachers": [
+          6,
+          10
+        ],
+        "result": "Bật file âm thanh trước và sau khi lọc trước cả lớp — ai cũng bất ngờ vì độ trong trẻo!"
+      }
+    ]
+  },
+  {
+    "id": "dtvt_khuc_rf_lab",
+    "arc": "major_dtvt",
+    "major_tag": "DTVT",
+    "zone_id": "khu_c",
+    "hotspot_kind": "opportunity",
+    "category": "hoc_tap",
+    "title": "📡 [ĐT-VT • Lab Khu C] Hàn mạch khuếch đại âm thanh & đo méo hài tổng (THD)!",
+    "weight": 32,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5,
+      "require_majors": [
+        "DTVT"
+      ]
+    },
+    "description": "Phòng Lab Điện tử Khu C mở buổi thực hành tự do với đầy đủ máy phát hàm và máy hiện sóng 4 kênh. Bạn mang mạch khuếch đại công suất lên kiểm tra dạng sóng sin đầu ra.",
+    "choices": [
+      {
+        "label": "Tinh chỉnh điểm làm việc Transistor cho sóng sin tròn trịa không cắt đỉnh (0đ)",
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          11,
+          17
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          -6,
+          -1
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          8,
+          13
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "npc_bond": {
+          "advisor": 10
+        },
+        "set_flags": [
+          "dtvt_analog_pro"
+        ],
+        "result": "Cắm loa thử nhạc nghe cực ấm không hề rè — thầy chấm thẳng điểm A phần thực hành!"
+      }
+    ]
+  },
+  {
+    "id": "dtvt_khue_ic_seminar",
+    "arc": "major_dtvt",
+    "major_tag": "DTVT",
+    "zone_id": "khu_e",
+    "hotspot_kind": "secret",
+    "category": "hoc_tap",
+    "title": "🟣 [ĐT-VT • Khu E] Hội thảo Thiết kế Vi mạch tương tự (Analog IC) & Sợi quang tốc độ cao",
+    "weight": 30,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 5,
+      "require_majors": [
+        "DTVT"
+      ]
+    },
+    "description": "Tại tầng 3 Khu E, cựu sinh viên ĐT-VT DUT đang làm tại hãng bán dẫn Nhật Bản về chia sẻ bí kíp thiết kế mạch tương tự Analog IC và truyền dẫn quang DWDM.",
+    "choices": [
+      {
+        "label": "Tham dự, đặt câu hỏi sắc bén & xin tài liệu mô phỏng Cadence / LTspice (0đ)",
+        "d_health": [
+          -3,
+          1
+        ],
+        "d_happiness": [
+          11,
+          17
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          -6,
+          -1
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          18,
+          28
+        ],
+        "d_teachers": [
+          6,
+          11
+        ],
+        "npc_bond": {
+          "senior": 12
+        },
+        "set_flags": [
+          "dtvt_analog_ic_cert"
+        ],
+        "result": "Đàn anh ấn tượng với kiến thức nền của bạn, gửi tặng trọn bộ bài lab LTspice và giới thiệu nhóm nghiên cứu!"
+      }
+    ]
+  }
+]

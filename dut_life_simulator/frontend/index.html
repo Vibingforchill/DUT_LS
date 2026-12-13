@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#061833" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>DUT Life Simulator — Nhật Ký Sinh Viên Bách Khoa Đà Nẵng</title>
+  <link rel="icon" type="image/png" href="assets/logo_dut.png?v=2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=26.5" />
+  <link rel="stylesheet" href="css/map2d.css?v=26.5" />
+</head>
+<body class="dark-theme">
+  <div class="blueprint-bg"></div>
+
+  <!-- Top Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="logo-shell" id="topbar-logo-shell">
+          <img
+            id="dut-logo-top"
+            class="dut-logo-img"
+            src="assets/logo_dut.png?v=2"
+            alt="Logo Đại học Bách Khoa - Đại học Đà Nẵng (DUT)"
+            data-local-logo="assets/logo_dut.png?v=2"
+          />
+          <div class="logo-svg-fallback" aria-hidden="true"></div>
+        </div>
+        <div class="brand-text">
+          <div class="brand-title">DUT LIFE SIMULATOR</div>
+          <div class="brand-sub">Trường Đại học Bách Khoa - ĐH Đà Nẵng • 54 Nguyễn Lương Bằng</div>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="mode-pill" id="connection-pill" title="Trạng thái kết nối Backend">
+          <span class="dot dot-warn" id="conn-dot"></span>
+          <span id="conn-text">Đang kiểm tra Backend...</span>
+        </div>
+        <button class="btn btn-sm btn-map-2d" id="btn-open-map2d" type="button" title="Mở Bản đồ 2D Sống Động Trường ĐH Bách Khoa Đà Nẵng">🗺️ Bản đồ 2D <span class="map-hs-badge hidden" id="map2d-hs-badge">3</span></button>
+        <button class="btn btn-ghost btn-sm btn-codex-top" id="btn-open-codex" type="button" title="Bộ sưu tập Kết cục, Thành tựu, Codex Cốt truyện & Seed Thử thách">🏆 Codex <span class="codex-top-badge mono" id="codex-top-count">0/25</span></button>
+        <button class="btn btn-ghost btn-sm btn-save-top" id="btn-open-save-mgr" type="button" title="Lưu / Tải 3 ô Save & Xuất/Nhập Backup Game + Codex cho Render Free">💾 Save</button>
+        <button class="btn btn-ghost btn-sm hidden" id="btn-open-timeline" type="button" title="Xem lại Timeline hành trình & Xuất ảnh DUT Wrapped">📜 Timeline</button>
+        <button class="btn btn-ghost btn-sm btn-theme-toggle active" id="btn-toggle-theme" type="button" title="Chuyển đổi giao diện Nền tối / Nền sáng">🌙 Nền tối</button>
+        <button class="btn btn-ghost btn-sm" id="btn-settings" type="button">Cấu hình API</button>
+        <button class="btn btn-outline btn-sm hidden" id="btn-home" type="button">Đổi hồ sơ</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="container">
+    <!-- SCREEN 1: ONBOARDING / MAJOR SELECTION -->
+    <section id="screen-setup" class="setup-screen">
+      <div class="hero-card">
+        <div class="hero-left">
+          <div class="hero-badge">HỆ THỐNG MÔ PHỎNG ĐỜI SỐNG SINH VIÊN • BITLIFE EDITION</div>
+          <h1>Sống trọn những năm tháng tại <span class="highlight">Đại học Bách Khoa - ĐH Đà Nẵng</span></h1>
+          <p class="hero-desc">
+            Từ ngày đầu bước qua cổng 54 Nguyễn Lương Bằng, chinh chiến đồ án PBL tại Khu F đến khoảnh khắc bảo vệ Đồ án Tốt nghiệp Kỹ sư Bách Khoa Đà Nẵng.
+            Đối mặt Sức bền vật liệu, thông bài xuyên đêm, chuẩn đầu ra Tiếng Anh và vô số biến cố bất ngờ.
+          </p>
+
+          <div class="service-strip" id="setup-services">
+            <span class="svc-tag" data-svc="gateway">Node Gateway :3000</span>
+            <span class="svc-tag" data-svc="rust_core">Rust Core :4001</span>
+            <span class="svc-tag" data-svc="cpp_rng">C++17 RNG</span>
+            <span class="svc-tag" data-svc="python_ai">Python AI :4002</span>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-emblem-card">
+            <img
+              id="dut-logo-hero"
+              class="dut-logo-hero"
+              src="assets/logo_dut.png?v=2"
+              alt="Logo DUT"
+              data-local-logo="assets/logo_dut.png?v=2"
+            />
+            <div class="logo-svg-fallback hero-fallback" aria-hidden="true"></div>
+            <div class="emblem-caption">DA NANG UNIVERSITY OF SCIENCE AND TECHNOLOGY</div>
+            <div class="emblem-year">EST. 1975 • TƯ DUY — SÁNG TẠO — NHÂN ÁI</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Resume Saved Session Banner -->
+      <div id="resume-box" class="resume-box hidden">
+        <div class="resume-info">
+          <div class="resume-title">Phát hiện hồ sơ sinh viên đang chơi dở</div>
+          <div class="resume-sub" id="resume-desc"></div>
+        </div>
+        <div class="resume-actions">
+          <button class="btn btn-primary" id="btn-resume" type="button">Tiếp tục hành trình</button>
+          <button class="btn btn-ghost" id="btn-clear-save" type="button">Xóa lưu tạm</button>
+        </div>
+      </div>
+
+      <!-- Registration Form -->
+      <div class="setup-panel">
+        <div class="setup-row setup-row-3">
+          <div class="input-group">
+            <label for="input-name">Họ và tên sinh viên</label>
+            <input id="input-name" type="text" maxlength="40" placeholder="Ví dụ: Nguyễn Minh Khang" value="Nguyễn Minh Khang" />
+          </div>
+
+          <div class="input-group">
+            <label>Giới tính sinh viên</label>
+            <div class="segmented" id="gender-segmented">
+              <button type="button" class="seg-btn active" data-gender="male">♂ Nam</button>
+              <button type="button" class="seg-btn" data-gender="female">♀ Nữ</button>
+            </div>
+          </div>
+
+          <div class="input-group mode-group">
+            <label>Chế độ chạy Engine</label>
+            <div class="segmented" id="mode-segmented">
+              <button type="button" class="seg-btn active" data-mode="auto">Tự động (Ưu tiên Backend)</button>
+              <button type="button" class="seg-btn" data-mode="offline">Offline độc lập</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="v18-seed-bar">
+          <div class="input-group seed-input-group">
+            <label for="input-world-seed">🌱 Mã Seed Thế Giới (World Seed — Tùy chọn)</label>
+            <div class="seed-input-wrap">
+              <input id="input-world-seed" type="text" maxlength="20" placeholder="Để trống để hệ thống C++17 tự sinh Seed mới..." />
+              <button type="button" class="btn btn-ghost btn-sm" id="btn-roll-seed">🎲 Seed ngẫu nhiên</button>
+            </div>
+            <span class="hint">Mỗi Seed tạo ra dàn bạn cùng phòng, cố vấn, đồng đội PBL và chuỗi biến cố ngẫu nhiên khác biệt. Nhập cùng Seed để thử thách cùng bạn bè!</span>
+          </div>
+        </div>
+
+        <div class="section-head">
+          <h2>Chọn Xuất thân & Đặc tính khởi đầu (v26.5)</h2>
+          <div class="origin-head-actions">
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-roll-origins">🎲 Quay 3 chọn 1</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-show-all-origins">Hiện cả 6</button>
+          </div>
+        </div>
+        <div id="origin-grid" class="origin-grid"></div>
+
+        <div class="section-head">
+          <h2>Chọn ngành đào tạo tại DUT (8 ngành)</h2>
+          <span class="hint">Mỗi ngành có lộ trình tuyến tính, học phần đặc thù, đồ án và số học kỳ riêng biệt</span>
+        </div>
+
+        <div id="major-grid" class="major-grid"></div>
+
+        <div class="start-bar">
+          <div class="selected-summary" id="selected-major-summary">Đang tải danh sách ngành...</div>
+          <button id="btn-start-game" class="btn btn-primary btn-lg" type="button">
+            Nhập học DUT ngay →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 2: MAIN GAMEPLAY -->
+    <section id="screen-game" class="game-screen hidden" data-mobile-tab="event">
+      <!-- Mobile Sticky Mini-HUD (visible <= 960px) -->
+      <div id="mobile-mini-hud" class="mobile-mini-hud">
+        <span class="mh-pill mh-sem" id="mh-sem">K1 • Đầu</span>
+        <span class="mh-pill mh-money mono" id="mh-money">9.5M</span>
+        <span class="mh-pill">❤️<b id="mh-health">80</b></span>
+        <span class="mh-pill">📘<b id="mh-smarts">60</b></span>
+        <span class="mh-pill">🔥<b id="mh-stress">15</b></span>
+        <span class="mh-pill mh-cr">🎓<b id="mh-credits">0</b>/150</span>
+      </div>
+
+      <div class="game-grid">
+        <!-- LEFT: STUDENT CARD & STATS -->
+        <aside class="col-left">
+          <div class="student-card">
+            <div class="sc-header">
+              <div class="sc-logo-wrap">
+                <img
+                  class="dut-logo-sm"
+                  src="assets/logo_dut.png?v=2"
+                  alt="DUT"
+                  data-local-logo="assets/logo_dut.png?v=2"
+                />
+                <div class="logo-svg-fallback sm-fallback" aria-hidden="true"></div>
+              </div>
+              <div class="sc-school">
+                <div class="sc-school-top">TRƯỜNG ĐẠI HỌC BÁCH KHOA - ĐH ĐÀ NẴNG</div>
+                <div class="sc-school-bot">THẺ SINH VIÊN • STUDENT ID</div>
+              </div>
+              <span class="status-badge" id="ui-status">ACTIVE</span>
+            </div>
+
+            <div class="sc-body">
+              <div class="sc-avatar" id="ui-avatar">XD</div>
+              <div class="sc-meta">
+                <div class="sc-name" id="ui-name">Sinh viên DUT</div>
+                <div class="sc-major" id="ui-major-name">Công nghệ Thông tin</div>
+                <div class="sc-id-line">
+                  <span>MSSV: <strong id="ui-mssv" class="mono">6800001</strong></span>
+                  <span>•</span>
+                  <span id="ui-year-label">Năm 1</span>
+                  <span>•</span>
+                  <span id="ui-gender-label">Nam</span>
+                </div>
+                <div class="sc-v18-badges hidden" aria-hidden="true">
+                  <span class="origin-pill" id="ui-origin-badge" title="Xuất thân sinh viên">🎓 Tiêu chuẩn</span>
+                  <span class="era-pill" id="ui-era-badge" title="Bối cảnh niên khóa">🌏 Niên khóa DUT</span>
+                  <span class="weather-pill" id="ui-weather-badge" title="Thời tiết & Khung giờ Đà Nẵng">🌅 Sáng • ☀️ Nắng đẹp</span>
+                  <button type="button" class="seed-pill mono" id="ui-seed-chip" title="Bấm để sao chép World Seed">#SEED</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="sc-semester-bar">
+              <div>
+                <div class="label-xs">TIẾN ĐỘ HỌC TẬP</div>
+                <div class="sem-val" id="ui-sem-text">Kỳ 1 / 9 • Đầu kỳ</div>
+              </div>
+              <div class="phase-pills" id="ui-phase-pills">
+                <span class="pp active">Đầu kỳ</span>
+                <span class="pp">Giữa kỳ</span>
+                <span class="pp">Cuối kỳ</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- v26 Left Column 3-Tab Switcher (No-Scroll Desktop + Mobile) -->
+          <div class="left-tabs" id="left-tabs">
+            <button type="button" class="left-tab active" data-ltab="stats">📊 Chỉ số</button>
+            <button type="button" class="left-tab" data-ltab="social">👥 Quan hệ & NPC</button>
+            <button type="button" class="left-tab" data-ltab="log">📜 Nhật ký <span class="ltab-badge mono" id="ltab-log-badge">0</span></button>
+          </div>
+
+          <div class="left-tab-panes">
+            <!-- LEFT TAB 1: STATS & FINANCE -->
+            <div class="left-pane" id="ltab-stats">
+              <!-- Core Stats -->
+          <div class="panel">
+            <div class="panel-title">
+              <span>Chỉ số sinh tồn</span>
+              <span class="mono muted-xs" id="ui-mode-tag">LIVE API</span>
+            </div>
+
+            <div class="stat-list">
+              <div class="stat-item">
+                <div class="stat-head">
+                  <span>❤️ Sức khỏe</span>
+                  <span class="stat-val-wrap"><strong id="val-health" class="mono">80</strong><span class="delta-pop" id="pop-health"></span></span>
+                </div>
+                <div class="bar"><div class="bar-fill fill-health" id="bar-health"></div></div>
+              </div>
+
+              <div class="stat-item">
+                <div class="stat-head">
+                  <span>😄 Tinh thần</span>
+                  <span class="stat-val-wrap"><strong id="val-happiness" class="mono">80</strong><span class="delta-pop" id="pop-happiness"></span></span>
+                </div>
+                <div class="bar"><div class="bar-fill fill-happiness" id="bar-happiness"></div></div>
+              </div>
+
+              <div class="stat-item">
+                <div class="stat-head">
+                  <span>📘 Học lực</span>
+                  <span class="stat-val-wrap"><strong id="val-smarts" class="mono">55</strong><span class="delta-pop" id="pop-smarts"></span></span>
+                </div>
+                <div class="bar"><div class="bar-fill fill-smarts" id="bar-smarts"></div></div>
+              </div>
+
+              <div class="stat-item">
+                <div class="stat-head">
+                  <span>🔥 Áp lực (≥95 Burnout)</span>
+                  <span class="stat-val-wrap"><strong id="val-stress" class="mono">15</strong><span class="delta-pop" id="pop-stress"></span></span>
+                </div>
+                <div class="bar"><div class="bar-fill fill-stress" id="bar-stress"></div></div>
+              </div>
+            </div>
+          </div>
+
+              <!-- Academic & Finance (v26.4 Simplified) -->
+          <div class="panel acad-panel-simple">
+            <div class="panel-title">
+              <span>Học vụ & Tài chính</span>
+              <button class="btn-link" id="btn-open-curriculum" type="button">📖 Khung CT</button>
+            </div>
+
+            <div class="kpi-strip-3">
+              <div class="kpi-mini">
+                <span class="kpi-label">Ví tiền</span>
+                <span class="kpi-value mono" id="val-money">9.500.000đ</span>
+              </div>
+              <div class="kpi-mini">
+                <span class="kpi-label">GPA</span>
+                <span class="kpi-value mono" id="val-gpa">2.80</span>
+              </div>
+              <div class="kpi-mini">
+                <span class="kpi-label">VSTEP</span>
+                <span class="kpi-value" id="val-english"><span class="tag-warn">Chưa đạt</span></span>
+              </div>
+            </div>
+
+            <div id="debt-alert-banner" class="debt-alert hidden">
+              <div class="debt-alert-title" id="debt-alert-title">🚨 CẢNH BÁO ÂM TIỀN!</div>
+              <div class="debt-alert-desc" id="debt-alert-desc">Hồi tiền về ≥ 0đ trước khi hết hạn!</div>
+            </div>
+
+            <div class="credit-progress-wrap credit-highlight credit-simple">
+              <div class="credit-progress-head">
+                <span>🎓 Tín chỉ: <strong class="mono" id="val-credits">0 / 150</strong></span>
+                <span class="stat-val-wrap">
+                  <span class="delta-pop" id="pop-credits"></span>
+                  <strong class="mono" id="val-credit-pct">0%</strong>
+                </span>
+              </div>
+              <div class="bar"><div class="bar-fill fill-credits" id="bar-credits"></div></div>
+              <div class="muted-xs credit-sub hidden" id="val-credit-sub"></div>
+            </div>
+
+            <div class="failed-box failed-simple">
+              <div class="failed-head">
+                <span>Nợ môn</span>
+                <span class="mono" id="val-failed-count">0 / 6</span>
+              </div>
+              <div id="failed-list" class="failed-list">
+                <span class="muted-xs">Không nợ môn</span>
+              </div>
+            </div>
+          </div>
+            </div>
+
+            <!-- LEFT TAB 2: RELATIONSHIPS & NPCS -->
+            <div class="left-pane hidden" id="ltab-social">
+              <!-- Relationships & Experience -->
+          <div class="panel">
+            <div class="panel-title">
+              <span>Mối quan hệ & Kinh nghiệm</span>
+              <span class="mono exp-badge" id="val-exp-badge">EXP: 10</span>
+            </div>
+
+            <div class="stat-list">
+              <div class="stat-item">
+                <div class="stat-head">
+                  <span>🤝 Bạn bè</span>
+                  <span class="stat-val-wrap"><strong id="val-friends" class="mono">45</strong><span class="delta-pop" id="pop-friends"></span></span>
+                </div>
+                <div class="bar"><div class="bar-fill fill-friends" id="bar-friends"></div></div>
+              </div>
+
+              <div class="stat-item">
+                <div class="stat-head">
+                  <span>👨‍🏫 Thầy cô <span class="muted-xs" id="val-teacher-hint"></span></span>
+                  <span class="stat-val-wrap"><strong id="val-teachers" class="mono">30</strong><span class="delta-pop" id="pop-teachers"></span></span>
+                </div>
+                <div class="bar"><div class="bar-fill fill-teachers" id="bar-teachers"></div></div>
+              </div>
+
+              <div class="stat-item">
+                <div class="stat-head">
+                  <span>💘 Bồ bịch</span>
+                  <span class="stat-val-wrap"><strong id="val-romance" class="mono">25</strong><span class="delta-pop" id="pop-romance"></span></span>
+                </div>
+                <div class="bar"><div class="bar-fill fill-romance" id="bar-romance"></div></div>
+                <div class="partner-line muted-xs" id="val-partner-school">Tình trạng: Độc thân • Mối tình: 0/2</div>
+              </div>
+
+              <div class="stat-item">
+                <div class="stat-head">
+                  <span>🏡 Ba mẹ <span class="muted-xs" id="val-parents-hint"></span></span>
+                  <span class="stat-val-wrap"><strong id="val-parents" class="mono">60</strong><span class="delta-pop" id="pop-parents"></span></span>
+                </div>
+                <div class="bar"><div class="bar-fill fill-parents" id="bar-parents"></div></div>
+              </div>
+            </div>
+
+            <div class="exp-hint muted-xs" id="val-exp-bonus">
+              EXP tăng tỉ lệ đậu đồ án (+0%), thi (+0%) & tương lai
+            </div>
+          </div>
+
+              <!-- v19: Deep Interactive NPCs, Perks, Story Arcs & Flags -->
+          <div class="panel npc-panel" id="npc-story-panel">
+            <div class="panel-title">
+              <span>Nhân vật quanh bạn (NPC)</span>
+              <div class="npc-title-pills">
+                <span class="npc-quota-pill mono" id="val-npc-interact-limit" title="Lượt gặp gỡ trực tiếp NPC còn lại trong kỳ">💬 2/2</span>
+                <span class="butterfly-pill mono" id="val-butterfly-count" title="Số sự kiện Hiệu ứng Cánh bướm / Chặng Arc đang chờ kích hoạt">🦋 0 chờ</span>
+              </div>
+            </div>
+            <div class="muted-xs npc-tip-line">Đạt <strong>♥ ≥ 75</strong> với từng NPC để mở khóa <strong>Đặc quyền Tri kỷ ★</strong> & nhánh thoại ẩn!</div>
+            <div id="npc-list" class="npc-list"></div>
+          </div>
+            </div>
+
+            <!-- LEFT TAB 3: UPGRADED NHẬT KÝ (replaces Hành trình) -->
+            <div class="left-pane hidden" id="ltab-log">
+              <div class="panel log-panel log-panel-upgraded">
+                <div class="panel-title">
+                  <span>📜 Nhật ký <span class="mono muted-xs" id="log-count">(0)</span></span>
+                  <div class="log-head-actions">
+                    <button type="button" class="btn-link" id="btn-expand-log">📖 Mở rộng</button>
+                  </div>
+                </div>
+
+                <div class="mobile-log-shortcuts">
+                  <button type="button" class="btn btn-sm btn-map-2d" id="btn-mob-map2d">🗺️ Bản đồ 2D</button>
+                  <button type="button" class="btn btn-sm btn-ghost" id="btn-mob-codex">🏆 Codex</button>
+                  <button type="button" class="btn btn-sm btn-ghost" id="btn-mob-timeline">📜 Timeline</button>
+                  <button type="button" class="btn btn-sm btn-ghost" id="btn-mob-save-mgr">💾 Save</button>
+                </div>
+
+                <div class="log-toolbar">
+                  <div class="log-filters" id="log-filters">
+                    <button type="button" class="log-fpill active" data-lfilter="all">Tất cả</button>
+                    <button type="button" class="log-fpill" data-lfilter="good">⭐ Tốt</button>
+                    <button type="button" class="log-fpill" data-lfilter="warn">⚠️ Cảnh báo</button>
+                    <button type="button" class="log-fpill" data-lfilter="act">⚡ Hoạt động</button>
+                    <button type="button" class="log-fpill" data-lfilter="milestones">🏆 Chiến dịch</button>
+                  </div>
+                  <input type="search" id="log-search-input" class="log-search-input" placeholder="🔍 Lọc nhanh nhật ký..." autocomplete="off" />
+                </div>
+
+                <div id="life-log" class="life-log"></div>
+
+                <!-- Sub-view when selecting '🏆 Chiến dịch' filter inside Nhật ký -->
+                <div id="log-milestones-view" class="log-milestones-view hidden">
+                  <div class="arcs-wrap" id="story-arcs-wrap">
+                    <div class="label-xs">CHIẾN DỊCH CỐT TRUYỆN NHIỀU CHẶNG (ARCS)</div>
+                    <div id="story-arcs-list" class="arc-chips">
+                      <span class="muted-xs">Chưa kích hoạt chiến dịch nào — hãy tiếp tục hành trình!</span>
+                    </div>
+                  </div>
+                  <div class="flags-wrap" id="story-flags-wrap">
+                    <div class="label-xs">DẤU ẤN CỐT TRUYỆN ĐÃ MỞ</div>
+                    <div id="story-flags-list" class="flag-chips">
+                      <span class="muted-xs">Chưa có dấu ấn đặc biệt</span>
+                    </div>
+                  </div>
+                  <div class="quick-tools-inline">
+                    <div class="label-xs">LỐI TẮT NHANH</div>
+                    <div class="quick-tools-grid">
+                      <button type="button" class="btn btn-ghost btn-sm" id="btn-qt-map2d">🗺️ Bản đồ 2D</button>
+                      <button type="button" class="btn btn-ghost btn-sm" id="btn-qt-codex">🏆 Codex</button>
+                      <button type="button" class="btn btn-ghost btn-sm" id="btn-qt-timeline">📜 Timeline</button>
+                      <button type="button" class="btn btn-ghost btn-sm" id="btn-qt-curriculum">📖 Khung CT</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- CENTER: EVENT STAGE & LIFE LOG -->
+        <section class="col-center">
+          <!-- Last Rolled Delta Feedback Banner -->
+          <div id="feedback-banner" class="feedback-banner hidden">
+            <div class="fb-text" id="fb-text"></div>
+            <div class="fb-deltas" id="fb-deltas"></div>
+          </div>
+
+          <!-- Center Debt Crisis Alert -->
+          <div id="center-debt-crisis" class="debt-crisis-box hidden">
+            <div class="dc-left">
+              <div class="dc-title">🚨 BÁO ĐỘNG ĐỎ: TÀI KHOẢN ĐANG ÂM TIỀN!</div>
+              <div class="dc-sub" id="dc-sub">Cần hồi tiền về ≥ 0đ trong 2 lượt tới — nếu không hồi được sẽ bị ĐUỔI HỌC (End Game)!</div>
+            </div>
+            <button type="button" class="btn btn-sm dc-jump-btn" id="btn-jump-recovery">Kiếm tiền ngay →</button>
+          </div>
+
+          <!-- Active Event Card -->
+          <div class="event-stage" id="event-stage">
+            <div id="event-active-view">
+              <div class="event-top">
+                <span class="event-chip" id="ev-type-chip">CỐT TRUYỆN NGÀNH</span>
+                <span class="ai-chip hidden" id="ev-ai-chip">✦ AI GENERATED</span>
+              </div>
+              <h2 class="event-title" id="ev-title">Đang tải sự kiện...</h2>
+              <p class="event-desc" id="ev-desc"></p>
+              <div id="ev-choices" class="choices-list"></div>
+            </div>
+
+            <div id="event-idle-view" class="event-idle hidden">
+              <div class="idle-icon">📐</div>
+              <h3 id="idle-title">Đã xử lý xong tình huống giai đoạn này</h3>
+              <p id="idle-desc">
+                Bạn có thể thực hiện các hoạt động ngoài giờ ở cột bên phải (tự học tại Trung tâm Học liệu, nghỉ ngơi, đi làm thêm, trả nợ môn, thi Tiếng Anh) hoặc bấm sang lượt tiếp theo.
+              </p>
+              <button id="btn-next-turn" class="btn btn-primary btn-lg btn-pulse" type="button">
+                Tiếp tục giai đoạn kế tiếp →
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- RIGHT: ACTIVITIES & ENGINE TELEMETRY -->
+        <aside class="col-right">
+          <div class="panel right-act-panel">
+            <div class="panel-title">
+              <span>Hoạt động trong kỳ</span>
+              <span class="muted-xs">Ngoài Đầu-GK-CK</span>
+            </div>
+
+            <div class="act-tabs act-tabs-4" id="act-tabs">
+              <button type="button" class="act-tab active" data-tab="life">Đời thường</button>
+              <button type="button" class="act-tab" data-tab="rel">Quan hệ</button>
+              <button type="button" class="act-tab" data-tab="acad">Học vụ</button>
+              <button type="button" class="act-tab tab-risk" data-tab="gamble">Đỏ đen</button>
+            </div>
+
+            <!-- TAB 1: DAILY LIFE -->
+            <div class="actions-stack tab-pane" id="tab-life">
+              <button class="action-card action-story" id="btn-daily-story" type="button">
+                <div class="act-icon">✨</div>
+                <div class="act-info">
+                  <div class="act-name">Cốt truyện đời thường ngoài giờ <span class="limit-tag" id="val-story-limit">Còn 2/2</span></div>
+                  <div class="act-range">Phượt, NCKH, Hiến máu, Tăng tiền trọ, Mùa hè xanh...</div>
+                </div>
+              </button>
+
+              <button class="action-card" id="act-study" data-action="study" type="button">
+                <div class="act-icon">📚</div>
+                <div class="act-info">
+                  <div class="act-name">Tự học tại Trung tâm Học liệu DUT <span class="free-tag">0đ</span> <span class="limit-tag" id="val-study-limit">Còn 3/3</span></div>
+                  <div class="act-range">HL +4..9 • EXP +3..7 • AL +5..10</div>
+                </div>
+              </button>
+
+              <button class="action-card" id="act-rest" data-action="rest" type="button">
+                <div class="act-icon">🛌</div>
+                <div class="act-info">
+                  <div class="act-name">Nghỉ ngơi hồi sức <span class="free-tag">0đ</span> <span class="limit-tag" id="val-rest-limit">Còn 2/2</span></div>
+                  <div class="act-range">SK +8..16 • TT +5..12 • AL -18..-10</div>
+                </div>
+              </button>
+
+              <button class="action-card" id="act-exercise" data-action="exercise" data-paid="1" type="button">
+                <div class="act-icon">⚽</div>
+                <div class="act-info">
+                  <div class="act-name">Tập gym / Đá bóng sân cỏ DUT <span class="limit-tag" id="val-exercise-limit">Còn 2/2</span></div>
+                  <div class="act-range">SK +10..17 • AL -15..-8 • Phí 40k..90k</div>
+                </div>
+              </button>
+
+              <button class="action-card" id="act-play-game" data-action="play_game" type="button">
+                <div class="act-icon">🎮</div>
+                <div class="act-info">
+                  <div class="act-name">Chơi game / Lướt mạng <span class="free-tag">0đ</span> <span class="limit-tag" id="val-game-limit">Còn 2/2</span></div>
+                  <div class="act-range">TT +9..16 • AL -17..-9 • HL -3..-1</div>
+                </div>
+              </button>
+
+              <button class="action-card" id="act-join-club" data-action="join_club" type="button">
+                <div class="act-icon">🎸</div>
+                <div class="act-info">
+                  <div class="act-name">Hoạt động CLB / Tình nguyện <span class="free-tag">0đ</span> <span class="limit-tag" id="val-club-limit">Còn 2/2</span></div>
+                  <div class="act-range">Bạn +6..12 • EXP +6..12 • TT +6..12</div>
+                </div>
+              </button>
+
+              <button class="action-card" id="act-part-time" data-action="part_time" type="button">
+                <div class="act-icon">💼</div>
+                <div class="act-info">
+                  <div class="act-name">Đi làm thêm (Lương cao) <span class="limit-tag" id="val-work-limit">Còn 3/3</span></div>
+                  <div class="act-range">Tiền +1.8M..2.8M • EXP +6..12 • SK -12..-6</div>
+                </div>
+              </button>
+
+              <div class="recovery-divider">💰 Cách hồi tiền khẩn cấp (khi âm tiền)</div>
+
+              <button class="action-card action-recover" id="act-sell-items" data-action="sell_items" type="button">
+                <div class="act-icon">📦</div>
+                <div class="act-info">
+                  <div class="act-name">Thanh lý giáo trình / Đồ cũ <span class="limit-tag" id="val-sell-limit">Còn 1/1</span></div>
+                  <div class="act-range">Tiền +500k..950k • TT -7..-2 • Miễn phí 0đ</div>
+                </div>
+              </button>
+
+              <button class="action-card action-recover" id="act-tutoring" data-action="tutoring" type="button">
+                <div class="act-icon">🧑‍🏫</div>
+                <div class="act-info">
+                  <div class="act-name">Gia sư cấp tốc khóa dưới <span class="limit-tag" id="val-tutor-limit">Còn 1/1</span></div>
+                  <div class="act-range">Tiền +1.2M..1.9M • EXP +6..12 • Cần HL ≥ 45</div>
+                </div>
+              </button>
+
+              <button class="action-card action-recover" id="act-borrow-friends" data-action="borrow_friends" type="button">
+                <div class="act-icon">🤝</div>
+                <div class="act-info">
+                  <div class="act-name">Vay nóng hội bạn thân <span class="limit-tag" id="val-borrow-limit">Còn 1/1</span></div>
+                  <div class="act-range">Tiền +600k..1.2M • Bạn -12..-6 • Cần Bạn ≥ 40</div>
+                </div>
+              </button>
+
+              <button class="action-card action-secret-farm hidden" id="act-farm-retreat" data-action="farm_retreat" type="button">
+                <div class="act-icon">🌾</div>
+                <div class="act-info">
+                  <div class="act-name">Rút hồ sơ về quê trồng rau nuôi cá <span class="secret-tag">ENDING ẨN</span></div>
+                  <div class="act-range">Nợ môn quá nhiều — gác lại cổng 54, mở trang trại sống đời an yên!</div>
+                </div>
+              </button>
+            </div>
+
+            <!-- TAB 2: RELATIONSHIPS -->
+            <div class="actions-stack tab-pane hidden" id="tab-rel">
+              <div class="school-picker-box">
+                <label for="select-partner-school" class="label-xs">CHỌN TRƯỜNG GHÉP ĐÔI HẸN HÒ</label>
+                <select id="select-partner-school" class="school-select">
+                  <option value="UED">💖 ĐẶC BIỆT: ĐH Sư phạm - ĐH Đà Nẵng (UED)</option>
+                  <option value="DUE">⭐ Cụm ĐHĐN: ĐH Kinh tế - ĐH Đà Nẵng (DUE)</option>
+                  <option value="UFLS">⭐ Cụm ĐHĐN: ĐH Ngoại ngữ - ĐH Đà Nẵng (UFLS)</option>
+                  <option value="DUT">⭐ Nội bộ: Cùng trường Bách Khoa Đà Nẵng (DUT)</option>
+                  <option value="VKU">ĐH CNTT & Truyền thông Việt - Hàn (VKU)</option>
+                  <option value="UTE">ĐH Sư phạm Kỹ thuật - ĐH Đà Nẵng (UTE)</option>
+                  <option value="DTU">Đại học Duy Tân (DTU)</option>
+                  <option value="UDA">Đại học Đông Á (UDA)</option>
+                </select>
+                <div class="muted-xs" id="school-neighbor-tip">💖 ĐẶC BIỆT Bách Khoa x Sư Phạm (UED): Phí siêu rẻ 40k..120k • Bồ +14..22 • HL +4..8 • +6% đậu VSTEP & +4% đậu thi!</div>
+              </div>
+
+              <button class="action-card special-ued-card" id="act-date-romance" data-action="date_romance" data-paid="1" type="button">
+                <div class="act-icon">💘</div>
+                <div class="act-info">
+                  <div class="act-name"><span id="date-btn-title">💖 Hẹn hò ĐẶC BIỆT: Bách Khoa x Sư Phạm (UED)</span> <span class="limit-tag" id="val-date-limit">Còn 2/2</span></div>
+                  <div class="act-range" id="date-btn-range">Phí 40k..120k • Bồ +14..22 • HL +4..8 • Tối đa 2 người yêu cả khóa</div>
+                </div>
+              </button>
+
+              <button class="action-card action-danger" id="act-breakup" data-action="breakup" type="button">
+                <div class="act-icon">💔</div>
+                <div class="act-info">
+                  <div class="act-name">Chủ động chia tay người yêu <span class="free-tag">0đ</span></div>
+                  <div class="act-range">Hết tốn phí hẹn hò • TT -22..-12 • Về độc thân</div>
+                </div>
+              </button>
+
+              <button class="action-card" id="act-hangout" data-action="hangout_friends" data-paid="1" type="button">
+                <div class="act-icon">🧋</div>
+                <div class="act-info">
+                  <div class="act-name">Trà tắc / Chạy PBL cùng hội bạn <span class="limit-tag" id="val-hangout-limit">Còn 2/2</span></div>
+                  <div class="act-range">Bạn +6..12 • TT +7..14 • Phí 70k..160k</div>
+                </div>
+              </button>
+
+              <button class="action-card" id="act-teacher" data-action="visit_teacher" type="button">
+                <div class="act-icon">🎓</div>
+                <div class="act-info">
+                  <div class="act-name">Gặp thầy cô / Phụ việc lab <span class="free-tag">0đ</span> <span class="limit-tag" id="val-teacher-limit">Còn 2/2</span></div>
+                  <div class="act-range">Thầy +7..13 • EXP +10..20 • Tăng đậu đồ án</div>
+                </div>
+              </button>
+
+              <button class="action-card" id="act-call-parents" data-action="call_parents" type="button">
+                <div class="act-icon">📞</div>
+                <div class="act-info">
+                  <div class="act-name">Gọi điện / Hỏi thăm Ba Mẹ <span class="free-tag">0đ</span> <span class="limit-tag" id="val-call-limit">Còn 2/2</span></div>
+                  <div class="act-range">Ba mẹ +8..14 • TT +7..13 • AL -11..-5</div>
+                </div>
+              </button>
+
+              <button class="action-card action-gold" id="act-ask-parents" data-action="ask_parents_money" type="button">
+                <div class="act-icon">💸</div>
+                <div class="act-info">
+                  <div class="act-name">Vòi tiền Ba Mẹ <span class="limit-tag" id="val-parents-limit">Còn 2/2</span></div>
+                  <div class="act-range">Thân ≥65: 700k..1.3M • Thân thấp dễ bị mắng</div>
+                </div>
+              </button>
+            </div>
+
+            <!-- TAB 3: ACADEMIC -->
+            <div class="actions-stack tab-pane hidden" id="tab-acad">
+              <button class="action-card action-warn" id="act-retake" data-action="retake_course" data-paid="1" type="button">
+                <div class="act-icon">📝</div>
+                <div class="act-info">
+                  <div class="act-name">Đăng ký thi lại / Trả nợ môn</div>
+                  <div class="act-range">Phí 1.3M..1.8M • Đậu cộng +2..3 TC</div>
+                </div>
+              </button>
+
+              <button class="action-card action-accent" id="act-english" data-action="take_english" data-paid="1" type="button">
+                <div class="act-icon">🌐</div>
+                <div class="act-info">
+                  <div class="act-name">Thi chuẩn đầu ra Tiếng Anh (VSTEP)</div>
+                  <div class="act-range" id="val-english-rate">Lệ phí 1.0M..1.4M • Tỉ lệ rớt: 45%</div>
+                </div>
+              </button>
+
+              <div class="recovery-divider">🎮 Mini-game Kỹ sư DUT (Thưởng nóng 0đ • v20)</div>
+
+              <button class="action-card action-minigame" id="btn-mg-credit" type="button">
+                <div class="act-icon">⚡</div>
+                <div class="act-info">
+                  <div class="act-name">Săn Tín Chỉ 00:00 (sv.dut.udn.vn) <span class="free-tag">0đ</span> <span class="limit-tag" id="val-mg-credit-limit">Còn 1/1</span></div>
+                  <div class="act-range">Canh nhịp server xanh 3 lần • Thắng +1 TC, +HL, +EXP!</div>
+                </div>
+              </button>
+
+              <button class="action-card action-minigame" id="btn-mg-pbl" type="button">
+                <div class="act-icon">🔌</div>
+                <div class="act-info">
+                  <div class="act-name">Gỡ Bug / Nối Mạch Bảo Vệ PBL <span class="free-tag">0đ</span> <span class="limit-tag" id="val-mg-pbl-limit">Còn 1/1</span></div>
+                  <div class="act-range">Sửa 6 chốt lỗi trong 14s • Thắng +250k..450k, +HL, +Thầy!</div>
+                </div>
+              </button>
+            </div>
+
+            <!-- TAB 4: GAMBLING (HIGH LOSS RISK) -->
+            <div class="actions-stack tab-pane hidden" id="tab-gamble">
+              <div class="gamble-warn-box">
+                ⚠️ Cảnh báo: Các bộ môn đỏ đen có tỉ lệ thua lỗ rất cao (65%–82%), dễ cháy ví & tăng áp lực mạnh!
+              </div>
+
+              <button class="action-card action-danger" data-action="gamble_taixiu" data-paid="1" type="button">
+                <div class="act-icon">🎲</div>
+                <div class="act-info">
+                  <div class="act-name">Tài Xỉu online <span class="risk-tag">Thua 68%</span></div>
+                  <div class="act-range">Cược 300k • Thắng +260k..340k • Thua mất sạch</div>
+                </div>
+              </button>
+
+              <button class="action-card action-danger" data-action="gamble_lode" data-paid="1" type="button">
+                <div class="act-icon">🎟️</div>
+                <div class="act-info">
+                  <div class="act-name">Đánh lô đề cầu may <span class="risk-tag">Thua 82%</span></div>
+                  <div class="act-range">Cược 200k • Nổ lớn +900k..1.4M • Rất dễ trắng tay</div>
+                </div>
+              </button>
+
+              <button class="action-card action-danger" data-action="gamble_football" data-paid="1" type="button">
+                <div class="act-icon">🏟️</div>
+                <div class="act-info">
+                  <div class="act-name">Cá độ bóng đá đêm <span class="risk-tag">Thua 72%</span></div>
+                  <div class="act-range">Cược 500k • Thắng +480k..780k • Tụt SK & tăng AL</div>
+                </div>
+              </button>
+
+              <button class="action-card action-danger" data-action="gamble_cards" data-paid="1" type="button">
+                <div class="act-icon">🃏</div>
+                <div class="act-info">
+                  <div class="act-name">Đánh bài / Bầu cua khu trọ <span class="risk-tag">Thua 65%</span></div>
+                  <div class="act-range">Cược 150k • Thắng +130k..220k • Nguy cơ mất lòng ba mẹ</div>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Engine Telemetry -->
+          <div class="panel telemetry-panel hidden" id="telemetry-panel">
+            <div class="panel-title">
+              <span>Backend Telemetry</span>
+              <button class="btn-link" id="btn-ping-health" type="button">Kiểm tra lại</button>
+            </div>
+            <div class="tele-grid" id="tele-services">
+              <div class="tele-row"><span>Node.js Gateway</span><span class="mono" id="t-gateway">...</span></div>
+              <div class="tele-row"><span>Rust Core :4001</span><span class="mono" id="t-rust">...</span></div>
+              <div class="tele-row"><span>C++17 RNG Engine</span><span class="mono" id="t-cpp">...</span></div>
+              <div class="tele-row"><span>Python AI :4002</span><span class="mono" id="t-python">...</span></div>
+            </div>
+            <div class="tele-box">
+              <div class="label-xs">XÁC SUẤT C++ LƯỢT GẦN NHẤT</div>
+              <pre id="tele-roll" class="mono tele-pre">Chưa có lượt tung xúc xắc</pre>
+            </div>
+            <div class="tele-box">
+              <div class="label-xs">BIẾN THIÊN NGẪU NHIÊN (ROLLED DELTA)</div>
+              <pre id="tele-delta" class="mono tele-pre">{}</pre>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Mobile Bottom Navigation Bar (visible <= 960px) -->
+      <nav id="mobile-bottom-nav" class="mobile-bottom-nav" aria-label="Điều hướng di động">
+        <button type="button" class="mob-nav-btn active" data-mtab="event">
+          <span class="mob-nav-ico">🎯<span class="mob-ev-dot hidden" id="mob-ev-dot"></span></span>
+          <span class="mob-nav-lbl">Sự kiện</span>
+        </button>
+        <button type="button" class="mob-nav-btn" data-mtab="actions">
+          <span class="mob-nav-ico">⚡</span>
+          <span class="mob-nav-lbl">Hoạt động</span>
+        </button>
+        <button type="button" class="mob-nav-btn" data-mtab="profile">
+          <span class="mob-nav-ico">🎓</span>
+          <span class="mob-nav-lbl">Hồ sơ</span>
+        </button>
+        <button type="button" class="mob-nav-btn" data-mtab="log">
+          <span class="mob-nav-ico">📜</span>
+          <span class="mob-nav-lbl">Nhật ký</span>
+        </button>
+      </nav>
+    </section>
+  </main>
+
+  <!-- MODAL: v26 FULL LIFE LOG -->
+  <div id="modal-full-log" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card modal-lg">
+      <div class="modal-head">
+        <div>
+          <h3>📜 Nhật Ký Toàn Khóa — DUT</h3>
+          <div class="muted-xs" id="full-log-sub">Mới nhất hiển thị ở trên cùng</div>
+        </div>
+        <button class="icon-close" id="close-full-log" type="button">×</button>
+      </div>
+      <div class="modal-body full-log-body" id="full-log-content"></div>
+      <div class="modal-foot">
+        <button class="btn btn-primary" id="btn-close-full-log" type="button">Đóng nhật ký</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: v26.5 SAVE MANAGER & RENDER-FREE CLOUD BACKUP (GAME + CODEX) -->
+  <div id="modal-save-mgr" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card modal-lg">
+      <div class="modal-head">
+        <div>
+          <h3>💾 Quản Lý Lưu Game & Sao Lưu Codex (Render Free)</h3>
+          <div class="muted-xs" id="save-mgr-sub">Tự động lưu vào trình duyệt & đồng bộ lại lên Render khi server ngủ đông</div>
+        </div>
+        <button class="icon-close" id="close-save-mgr" type="button">×</button>
+      </div>
+      <div class="modal-body save-mgr-body">
+        <div class="save-info-banner">
+          <div>☁️ <strong>Bảo vệ tiến trình trên Render Free:</strong> Hồ sơ đang chơi &amp; toàn bộ <strong>Codex</strong> được tự động sao lưu ngay trên trình duyệt của bạn và tự phục hồi lên server nếu Render ngủ đông.</div>
+          <div class="save-codex-pill mono" id="save-codex-summary">🏆 Codex: 0/25 Kết cục • 0/29 Thành tựu • 0/148 Cốt truyện</div>
+        </div>
+
+        <div class="save-section">
+          <div class="save-sec-head">
+            <span class="label-xs">3 Ô LƯU GAME TRÊN TRÌNH DUYỆT (SAVE SLOTS)</span>
+            <span class="muted-xs" id="save-active-hint">Đang ở màn hình chính</span>
+          </div>
+          <div id="save-slots-list" class="save-slots-list"></div>
+        </div>
+
+        <div class="save-section">
+          <div class="save-sec-head">
+            <span class="label-xs">SAO LƯU FILE .JSON (HỒ SƠ + 3 Ô LƯU + TOÀN BỘ CODEX)</span>
+          </div>
+          <div class="save-file-actions">
+            <button type="button" class="btn btn-primary btn-sm" id="btn-export-backup-file">⬇️ Tải file Backup (.json)</button>
+            <button type="button" class="btn btn-outline btn-sm" id="btn-import-backup-file">⬆️ Nhập file Backup (.json)</button>
+            <input type="file" id="input-import-backup-file" accept=".json,application/json" class="hidden" />
+          </div>
+        </div>
+
+        <div class="save-section">
+          <div class="save-sec-head">
+            <span class="label-xs">MÃ SAVE NHANH (CHUYỂN TIẾN TRÌNH + CODEX GIỮA PC ↔ ĐIỆN THOẠI)</span>
+            <button type="button" class="btn-link" id="btn-copy-save-code">📋 Sao chép Mã Backup</button>
+          </div>
+          <div class="save-code-row">
+            <textarea id="input-save-code" class="save-code-input mono" rows="2" placeholder="Dán Mã Backup (DUTSAVE1:...) vào đây rồi bấm Khôi phục..."></textarea>
+            <button type="button" class="btn btn-primary btn-sm" id="btn-restore-save-code">📥 Khôi phục từ Mã</button>
+          </div>
+        </div>
+      </div>
+      <div class="modal-foot">
+        <button class="btn btn-primary" id="btn-close-save-mgr" type="button">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: API SETTINGS -->
+  <div id="modal-settings" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>Cấu hình kết nối Backend & Logo DUT</h3>
+        <button class="icon-close" id="close-settings" type="button">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="input-group">
+          <label for="cfg-api-url">Địa chỉ Node.js Gateway</label>
+          <input id="cfg-api-url" type="text" value="http://127.0.0.1:3000" />
+          <span class="hint">Mặc định từ gói <code>dut_life_simulator_v3.zip</code> là <code>http://127.0.0.1:3000</code></span>
+        </div>
+        <div class="input-group">
+          <label for="cfg-logo-url">URL Logo DUT tùy chỉnh (để trống để dùng logo DUT tích hợp sẵn)</label>
+          <input id="cfg-logo-url" type="text" placeholder="https://..." />
+        </div>
+        <label class="cfg-check-row" for="cfg-show-telemetry">
+          <input id="cfg-show-telemetry" type="checkbox" />
+          <span>Hiện bảng Backend Telemetry (ẩn mặc định)</span>
+        </label>
+      </div>
+      <div class="modal-foot">
+        <button class="btn btn-ghost" id="btn-reset-cfg" type="button">Khôi phục mặc định</button>
+        <button class="btn btn-primary" id="btn-save-cfg" type="button">Lưu & Kết nối lại</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: ENDING (GRADUATED / EXPELLED / DROPPED_OUT) -->
+  <div id="modal-ending" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card ending-card" id="ending-card">
+      <div class="ending-logo-wrap">
+        <img
+          class="dut-logo-hero"
+          src="assets/logo_dut.png?v=2"
+          alt="Logo DUT"
+          data-local-logo="assets/logo_dut.png?v=2"
+        />
+        <div class="logo-svg-fallback hero-fallback" aria-hidden="true"></div>
+      </div>
+      <div class="ending-badge" id="end-badge">KẾT QUẢ HỌC TẬP</div>
+      <h2 id="end-title">Tốt nghiệp Đại học Bách Khoa - ĐH Đà Nẵng!</h2>
+      <p id="end-desc"></p>
+      <div id="end-future" class="ending-future hidden"></div>
+      <div class="ending-stats" id="end-stats"></div>
+      <div id="end-timeline-preview" class="end-timeline-preview hidden"></div>
+      <div class="ending-actions">
+        <button class="btn btn-wrapped btn-lg" id="btn-export-wrapped" type="button">📸 Xuất ảnh DUT Wrapped (PNG)</button>
+        <button class="btn btn-primary" id="btn-play-again" type="button">Nhập học khóa mới</button>
+        <button class="btn btn-outline" id="btn-ending-codex" type="button">🏆 Mở Codex</button>
+        <button class="btn btn-outline" id="btn-close-ending" type="button">Xem lại nhật ký</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- MODAL: CURRICULUM (KHUNG CHƯƠNG TRÌNH ĐÀO TẠO) -->
+  <div id="modal-curriculum" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card modal-lg">
+      <div class="modal-head">
+        <div>
+          <h3 id="cur-title">Khung chương trình đào tạo & PBL — DUT</h3>
+          <div class="muted-xs" id="cur-subtitle">Chi tiết học phần & số tín chỉ theo từng học kỳ</div>
+        </div>
+        <button class="icon-close" id="close-curriculum" type="button">×</button>
+      </div>
+      <div class="modal-body cur-body" id="cur-content"></div>
+      <div class="modal-foot">
+        <button class="btn btn-primary" id="btn-close-curriculum" type="button">Đóng khung chương trình</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: v21 CODEX, ACHIEVEMENTS & SEED CHALLENGES -->
+  <div id="modal-codex" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card modal-xl">
+      <div class="modal-head">
+        <div>
+          <h3>🏆 Bộ Sưu Tập DUT — Kết Cục, Thành Tựu & Codex</h3>
+          <div class="muted-xs" id="codex-subtitle">Lưu vĩnh viễn qua mọi lần chơi • Khám phá trọn vẹn 25 Kết cục & 148 Cốt truyện</div>
+        </div>
+        <button class="icon-close" id="close-codex" type="button">×</button>
+      </div>
+      <div class="codex-tabs" id="codex-tabs">
+        <button type="button" class="codex-tab active" data-ctab="endings">🏁 Kết cục (<span id="ct-end">0/25</span>)</button>
+        <button type="button" class="codex-tab" data-ctab="achievements">🏅 Thành tựu (<span id="ct-ach">0/29</span>)</button>
+        <button type="button" class="codex-tab" data-ctab="storylets">📖 Cốt truyện (<span id="ct-sto">0/148</span>)</button>
+        <button type="button" class="codex-tab" data-ctab="challenges">🎲 Seed Thử thách (4)</button>
+      </div>
+      <div class="modal-body codex-body" id="codex-content"></div>
+      <div class="modal-foot">
+        <button class="btn btn-ghost" id="btn-reset-codex" type="button">Xóa tiến độ Codex</button>
+        <button class="btn btn-primary" id="btn-close-codex" type="button">Đóng Bộ Sưu Tập</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: v21 4-YEAR TIMELINE & WRAPPED PREVIEW -->
+  <div id="modal-timeline" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card modal-lg">
+      <div class="modal-head">
+        <div>
+          <h3 id="tl-title">📜 Timeline Hành Trình Sinh Viên DUT</h3>
+          <div class="muted-xs" id="tl-subtitle">Nhìn lại toàn bộ cột mốc đáng nhớ & xuất ảnh tổng kết</div>
+        </div>
+        <button class="icon-close" id="close-timeline" type="button">×</button>
+      </div>
+      <div class="modal-body tl-body" id="tl-content"></div>
+      <div class="modal-foot">
+        <button class="btn btn-wrapped" id="btn-tl-export" type="button">📸 Xuất ảnh DUT Wrapped (PNG)</button>
+        <button class="btn btn-primary" id="btn-close-timeline" type="button">Đóng Timeline</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: v20 INTERACTIVE MINI-GAMES -->
+  <div id="modal-minigame" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card modal-mg">
+      <div class="modal-head">
+        <div>
+          <h3 id="mg-title">🎮 Mini-game DUT</h3>
+          <div class="muted-xs" id="mg-subtitle">Thử thách phản xạ nhanh nhận thưởng nóng</div>
+        </div>
+        <button class="icon-close" id="close-minigame" type="button">×</button>
+      </div>
+      <div class="modal-body mg-body">
+        <div class="mg-hud-row">
+          <span class="mg-pill mono" id="mg-timer">⏱️ 12.0s</span>
+          <span class="mg-pill mono" id="mg-score">🎯 0 / 3</span>
+          <span class="mg-pill" id="mg-status-tag">SẴN SÀNG</span>
+        </div>
+
+        <!-- Mini-game 1: Credit Registration Rush -->
+        <div id="mg-pane-credit" class="mg-pane hidden">
+          <p class="mg-desc">Cổng <code>sv.dut.udn.vn</code> sắp mở lúc 00:00! Canh con trỏ chạy vào đúng vùng xanh <strong>KẾT NỐI MỞ</strong> và bấm <strong>ĐĂNG KÝ NGAY</strong> (hoặc phím <kbd>Space</kbd>) đủ 3 nhịp!</p>
+          <div class="mg-track" id="mg-credit-track">
+            <div class="mg-zone-green" id="mg-credit-zone"></div>
+            <div class="mg-cursor" id="mg-credit-cursor"></div>
+          </div>
+          <div class="mg-center-actions">
+            <button type="button" class="btn btn-primary btn-lg" id="btn-mg-credit-hit">⚡ BẤM ĐĂNG KÝ NGAY (SPACE)</button>
+          </div>
+        </div>
+
+        <!-- Mini-game 2: PBL Debug & Circuit Repair -->
+        <div id="mg-pane-pbl" class="mg-pane hidden">
+          <p class="mg-desc">Hệ thống phần cứng / code PBL phát sinh chập mạch ngay trước giờ bảo vệ! Bấm thật nhanh vào các module báo đỏ <strong>LỖI</strong> để xử lý đủ <strong>6 lỗi</strong> trong 14 giây!</p>
+          <div class="mg-circuit-grid" id="mg-pbl-grid"></div>
+        </div>
+
+        <div id="mg-result-box" class="mg-result-box hidden"></div>
+      </div>
+      <div class="modal-foot">
+        <button class="btn btn-ghost" id="btn-mg-cancel" type="button">Đóng</button>
+        <button class="btn btn-primary hidden" id="btn-mg-claim" type="button">Nhận kết quả & Quay lại Game</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="js/shared_story_bundle.js?v=26.5"></script>
+  <script src="js/offline_engine.js?v=26.5"></script>
+  
+  <!-- 2D INTERACTIVE ORIGINAL DUT MAP OVERLAY -->
+  <div id="map-2d-overlay" class="map2d-overlay hidden" role="dialog" aria-label="Bản đồ 2D gốc Trường ĐH Bách Khoa Đà Nẵng">
+    <canvas id="map2d-canvas"></canvas>
+    <div id="m2d-toast" class="m2d-toast hidden"></div>
+
+    <!-- Top HUD -->
+    <div class="m2d-topbar">
+      <div class="m2d-brand-hud">
+        <div class="m2d-title-row">
+          <span class="m2d-badge">BẢN ĐỒ 2D GỐC</span>
+          <span class="m2d-zone-label" id="m2d-zone-label">📍 ĐH Bách Khoa</span>
+        </div>
+        <div class="m2d-stats-strip" id="m2d-stats-strip">
+          <span class="m2d-stat-pill">Sơ đồ gốc 2D • ĐH Bách Khoa - ĐH Đà Nẵng</span>
+        </div>
+      </div>
+
+      <div class="m2d-controls-bar">
+        <button type="button" class="m2d-btn" id="m2d-zoom-in" title="Phóng to">＋</button>
+        <button type="button" class="m2d-btn" id="m2d-zoom-out" title="Thu nhỏ">－</button>
+        <button type="button" class="m2d-btn" id="m2d-zoom-fit" title="Vừa khung màn hình">⊡ Toàn bản đồ</button>
+        <button type="button" class="m2d-btn" id="m2d-btn-follow" title="Camera bám theo nhân vật">📍 Theo dõi</button>
+        <button type="button" class="m2d-btn active" id="m2d-btn-pins" title="Hiện/Ẩn điểm tương tác">📌 Điểm khu</button>
+        <button type="button" class="m2d-btn active" id="m2d-btn-weather" title="Bật/Tắt hiệu ứng Thời tiết & Ngày/Đêm">🌦️ Thời tiết</button>
+        <button type="button" class="m2d-btn m2d-mobile-only" id="m2d-btn-toggle-hs" title="Hiện/Ẩn danh sách Sự kiện 2D">🎯 Sự kiện</button>
+        <button type="button" class="m2d-btn m2d-mobile-only" id="m2d-btn-toggle-zones" title="Hiện/Ẩn danh sách Khu vực">🗺️ Khu</button>
+        <button type="button" class="m2d-btn m2d-btn-danger" id="btn-close-map2d">← Quay lại Game (ESC)</button>
+      </div>
+    </div>
+
+    <!-- Left Hotspots Panel (v20) -->
+    <div class="m2d-hotspots-panel" id="m2d-hotspots-panel">
+      <div class="m2d-panel-head">
+        <span>🎯 SỰ KIỆN ĐANG MỞ</span>
+        <span class="m2d-head-right"><span id="m2d-hs-quota">Còn 3/3</span><button type="button" class="m2d-drawer-close m2d-mobile-only" id="m2d-close-hs" aria-label="Đóng">×</button></span>
+      </div>
+      <div class="m2d-hs-list" id="m2d-hotspots-list">
+        <div class="m2d-hs-empty">Đang tải điểm sự kiện trên khuôn viên...</div>
+      </div>
+    </div>
+
+    <!-- Bottom Left Controls -->
+    <div class="m2d-help-box">
+      <div><b>Bấm vào bản đồ</b> hoặc dùng <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> để di chuyển</div>
+      <div><b>Kéo chuột</b> di chuyển bản đồ • <b>Cuộn chuột</b> phóng to/thu nhỏ</div>
+      <div><kbd>F</kbd> Tương tác khu vực • Tiến gần từng khu để xem giới thiệu</div>
+    </div>
+
+    <!-- Bottom Center Zone Interaction Card -->
+    <div id="m2d-interact-card" class="m2d-interact-card hidden">
+      <div class="m2d-interact-head">
+        <div class="m2d-interact-title" id="m2d-interact-title">Khu vực</div>
+        <span class="m2d-interact-key">NHẤN F</span>
+      </div>
+      <div class="m2d-interact-desc hidden" id="m2d-interact-desc"></div>
+      <div class="m2d-interact-actions" id="m2d-interact-actions"></div>
+    </div>
+
+    <!-- Bottom Right Quick Zone List -->
+    <div class="m2d-zone-panel" id="m2d-zone-panel">
+      <div class="m2d-panel-head">
+        <span>🗺️ CHỌN KHU VỰC</span>
+        <span class="m2d-head-right"><span>2D GỐC</span><button type="button" class="m2d-drawer-close m2d-mobile-only" id="m2d-close-zones" aria-label="Đóng">×</button></span>
+      </div>
+      <div class="m2d-tp-grid">
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="cong_chinh">Cổng chính</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_l">Khu L (Học liệu)</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="can_tin">Căn tin</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_a">Khu A</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_b">Khu B</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_c">Khu C</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_d">Khu D</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_e">Khu E1 / E2</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_f">Khu F</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_h">Khu H</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_n">Khu N</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_m">Khu M</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khu_k">Khu K</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="nha_s">Nhà S</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="ktx" style="border-color:rgba(99,102,241,0.65);">Ký túc xá</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="khoa_gdtc" style="border-color:rgba(34,197,94,0.65);">Khoa GDTC</button>
+        <button type="button" class="m2d-tp-btn" data-m2d-tp="cong_ued" style="grid-column:1/-1;border-color:rgba(244,114,182,0.55);">UED</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/map2d.js?v=26.5"></script>
+  <script src="js/wrapped_export.js?v=26.5"></script>
+  <script src="js/app.js?v=26.5"></script>
+</body>
+</html>

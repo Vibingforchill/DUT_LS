@@ -1,0 +1,410 @@
+[
+  {
+    "id": "inter_smart_agri_iot",
+    "arc": "interdisciplinary_dut",
+    "interdisciplinary": true,
+    "category": "hoc_tap",
+    "title": "🤝 [Đồ án Liên ngành DUT] Nông nghiệp Thông minh Hòa Vang (CNTT × KTMT × TĐH × Hóa/TP)!",
+    "weight": 30,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 5,
+      "require_majors": [
+        "CNTT",
+        "KTMT",
+        "TDH",
+        "KTHH"
+      ],
+      "forbid_flags": [
+        "inter_smart_agri_done"
+      ]
+    },
+    "description": "Trường ĐH Bách Khoa phát động dự án Liên ngành giúp nông dân huyện Hòa Vang (Đà Nẵng) dựng nhà kính thông minh: dân KTMT/TĐH lắp cảm biến & bơm tưới tự động, dân CNTT làm dashboard AI, còn dân Hóa/TP pha dung dịch dinh dưỡng thủy canh!",
+    "choices": [
+      {
+        "label": "Xung phong đảm nhận mảng chuyên môn ngành {major} phối hợp cùng 3 khoa bạn! (0đ)",
+        "d_health": [
+          -7,
+          -3
+        ],
+        "d_happiness": [
+          12,
+          19
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          2,
+          7
+        ],
+        "d_money": [
+          900000,
+          1600000
+        ],
+        "d_friends": [
+          10,
+          16
+        ],
+        "d_teachers": [
+          8,
+          13
+        ],
+        "d_exp": [
+          20,
+          30
+        ],
+        "npc_bond": {
+          "teammate": 10,
+          "advisor": 10
+        },
+        "set_flags": [
+          "inter_smart_agri_done",
+          "dut_interdisciplinary_star"
+        ],
+        "result": "Nhà kính thông minh Hòa Vang chạy tự động mượt mà, dự án liên ngành nhận bằng khen UBND huyện & thưởng nóng!"
+      }
+    ]
+  },
+  {
+    "id": "inter_autonomous_ev",
+    "arc": "interdisciplinary_dut",
+    "interdisciplinary": true,
+    "category": "hoc_tap",
+    "title": "🤝 [Đồ án Liên ngành DUT] Chế tạo Xe Điện Tự Hành Mini Sân Trường (Ô tô × Cơ khí × KTMT × CNTT)!",
+    "weight": 30,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 5,
+      "require_majors": [
+        "OT",
+        "CK",
+        "KTMT",
+        "CNTT"
+      ],
+      "forbid_flags": [
+        "inter_auto_ev_done"
+      ]
+    },
+    "description": "4 khoa kỹ thuật mũi nhọn DUT bắt tay dựng mẫu xe điện tự hành mini chạy thử quanh vòng xuyến Khu A: Cơ khí & Ô tô thiết kế khung lái, KTMT làm bo mạch điều khiển động cơ, CNTT chạy AI nhận diện làn đường!",
+    "choices": [
+      {
+        "label": "Góp sức hết mình cho phần việc ngành {major} — chạy thử quanh sân Khu A! (0đ)",
+        "d_health": [
+          -8,
+          -4
+        ],
+        "d_happiness": [
+          14,
+          21
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          3,
+          8
+        ],
+        "d_money": [
+          1000000,
+          1800000
+        ],
+        "d_friends": [
+          10,
+          16
+        ],
+        "d_teachers": [
+          9,
+          14
+        ],
+        "d_exp": [
+          22,
+          32
+        ],
+        "npc_bond": {
+          "teammate": 12
+        },
+        "set_flags": [
+          "inter_auto_ev_done",
+          "dut_interdisciplinary_star"
+        ],
+        "result": "Chiếc xe tự hành lượn trọn vòng sân Khu A tự dừng trước vật cản — video demo đạt chục nghìn lượt xem!"
+      }
+    ]
+  },
+  {
+    "id": "inter_green_smart_building",
+    "arc": "interdisciplinary_dut",
+    "interdisciplinary": true,
+    "category": "hoc_tap",
+    "title": "🤝 [Đồ án Liên ngành DUT] Tòa Nhà Xanh Chống Bão Biển Mỹ Khê (Xây dựng × TĐH × ĐT-VT)!",
+    "weight": 30,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 5,
+      "require_majors": [
+        "XDDD",
+        "TDH",
+        "DTVT"
+      ],
+      "forbid_flags": [
+        "inter_green_bldg_done"
+      ]
+    },
+    "description": "Cuộc thi Thiết kế Đô thị Thông minh Đà Nẵng quy tụ liên quân Xây dựng (kết cấu chịu bão & BIM), Tự động hóa (lưới điện mặt trời & BMS) và ĐT-VT (mạng cảm biến 5G cảnh báo rung lắc gió bão)!",
+    "choices": [
+      {
+        "label": "Cầm trịch phần chuyên môn ngành {major} & ghép bản thuyết trình liên khoa! (0đ)",
+        "d_health": [
+          -7,
+          -3
+        ],
+        "d_happiness": [
+          13,
+          20
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          2,
+          7
+        ],
+        "d_money": [
+          1000000,
+          1750000
+        ],
+        "d_friends": [
+          10,
+          16
+        ],
+        "d_teachers": [
+          9,
+          14
+        ],
+        "d_exp": [
+          22,
+          32
+        ],
+        "npc_bond": {
+          "advisor": 10
+        },
+        "set_flags": [
+          "inter_green_bldg_done",
+          "dut_interdisciplinary_star"
+        ],
+        "result": "Mô hình Tòa nhà Xanh chống bão giật giải Nhất cuộc thi thành phố — mở ra vô số mối quan hệ liên khoa!"
+      }
+    ]
+  },
+  {
+    "id": "inter_food_packing_line",
+    "arc": "interdisciplinary_dut",
+    "interdisciplinary": true,
+    "category": "hoc_tap",
+    "title": "🤝 [Đồ án Liên ngành DUT] Dây Chuyền Đóng Gói Đặc Sản Đà Nẵng Tự Động (Hóa/TP × Cơ khí × TĐH)!",
+    "weight": 30,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 5,
+      "require_majors": [
+        "KTHH",
+        "CK",
+        "TDH"
+      ],
+      "forbid_flags": [
+        "inter_food_line_done"
+      ]
+    },
+    "description": "Một xưởng đặc sản miền Trung đặt hàng sinh viên Bách Khoa chế tạo dây chuyền sấy - đóng gói hút chân không tự động: Hóa/TP chuẩn hóa thông số bảo quản, Cơ khí chế tạo cơ cấu máy, TĐH lập trình PLC điều khiển!",
+    "choices": [
+      {
+        "label": "Nhận dự án liên khoa — đưa kiến thức ngành {major} giải bài toán doanh nghiệp thật! (0đ)",
+        "d_health": [
+          -8,
+          -4
+        ],
+        "d_happiness": [
+          13,
+          20
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          3,
+          8
+        ],
+        "d_money": [
+          1400000,
+          2300000
+        ],
+        "d_friends": [
+          9,
+          15
+        ],
+        "d_teachers": [
+          8,
+          13
+        ],
+        "d_exp": [
+          22,
+          32
+        ],
+        "npc_bond": {
+          "senior": 10
+        },
+        "set_flags": [
+          "inter_food_line_done",
+          "dut_interdisciplinary_star"
+        ],
+        "result": "Dây chuyền chạy thử năng suất tăng gấp 3 lần — doanh nghiệp thanh toán hậu hĩnh cho cả nhóm liên khoa!"
+      }
+    ]
+  },
+  {
+    "id": "inter_drone_rescue",
+    "arc": "interdisciplinary_dut",
+    "interdisciplinary": true,
+    "category": "hoc_tap",
+    "title": "🤝 [Đồ án Liên ngành DUT] Drone Cứu Hộ Mùa Bão Miền Trung (ĐT-VT × KTMT × Cơ khí × CNTT)!",
+    "weight": 30,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 5,
+      "require_majors": [
+        "DTVT",
+        "KTMT",
+        "CK",
+        "CNTT"
+      ],
+      "forbid_flags": [
+        "inter_drone_done"
+      ]
+    },
+    "description": "Sau những trận lụt đường Mẹ Suốt và vùng trũng miền Trung, nhóm sinh viên 4 khoa DUT cùng phát triển Drone chống nước giao phao cứu sinh: ĐT-VT lo truyền sóng RF tầm xa, KTMT làm mạch điều khiển bay, Cơ khí in khung carbon nhẹ, CNTT tích hợp AI nhận diện người cần cứu!",
+    "choices": [
+      {
+        "label": "Đóng góp công nghệ ngành {major} cho dự án nhân văn mang dấu ấn Bách Khoa Đà Nẵng! (0đ)",
+        "d_health": [
+          -7,
+          -3
+        ],
+        "d_happiness": [
+          16,
+          24
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          -2,
+          4
+        ],
+        "d_money": [
+          1100000,
+          1900000
+        ],
+        "d_friends": [
+          11,
+          17
+        ],
+        "d_teachers": [
+          10,
+          15
+        ],
+        "d_exp": [
+          24,
+          34
+        ],
+        "npc_bond": {
+          "teammate": 12,
+          "advisor": 10
+        },
+        "set_flags": [
+          "inter_drone_done",
+          "dut_interdisciplinary_star"
+        ],
+        "result": "Drone bay ổn định giữa gió mạnh ngoài sân vận động — dự án được báo chí Đà Nẵng đưa tin rầm rộ!"
+      }
+    ]
+  },
+  {
+    "id": "inter_dut_tech_summit",
+    "arc": "interdisciplinary_dut",
+    "interdisciplinary": true,
+    "category": "hoc_tap",
+    "title": "🤝 [Liên Quân 8 Khoa DUT] Đêm Chung Kết Sáng Tạo Kỹ Thuật Quốc Gia tại Hội Trường F!",
+    "weight": 26,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 5,
+      "forbid_flags": [
+        "inter_summit_done"
+      ]
+    },
+    "description": "Sự kiện lớn nhất năm của Trường Đại học Bách Khoa Đà Nẵng! Sinh viên từ đủ 8 ngành (CNTT, KTMT, ĐT-VT, TĐH, Cơ khí, Ô tô, Xây dựng, Hóa/TP) ghép đội liên ngành giải bài toán Thành phố Thông minh & Bền vững trong 48 giờ ngay tại Hội trường F!",
+    "choices": [
+      {
+        "label": "Đại diện ngành {major} tỏa sáng cùng liên quân 8 khoa — mang giải Đặc biệt về trường! (0đ)",
+        "d_health": [
+          -8,
+          -4
+        ],
+        "d_happiness": [
+          16,
+          25
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          -6,
+          2
+        ],
+        "d_money": [
+          1500000,
+          2500000
+        ],
+        "d_gpa": [
+          0.06,
+          0.12
+        ],
+        "d_friends": [
+          12,
+          18
+        ],
+        "d_teachers": [
+          10,
+          16
+        ],
+        "d_exp": [
+          26,
+          38
+        ],
+        "npc_bond": {
+          "roommate": 10,
+          "teammate": 12,
+          "advisor": 12
+        },
+        "set_flags": [
+          "inter_summit_done",
+          "dut_interdisciplinary_star"
+        ],
+        "result": "Tự hào màu áo xanh Bách Khoa Đà Nẵng! Sự kết hợp đa ngành tạo ra giải pháp toàn diện ẵm trọn giải Nhất!"
+      }
+    ]
+  }
+]

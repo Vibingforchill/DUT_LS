@@ -1,0 +1,530 @@
+[
+  {
+    "id": "st_storm_hoa_khanh",
+    "arc": "danang_weather",
+    "category": "doi_song",
+    "title": "Bão số 6 áp sát Đà Nẵng — Nước dâng trắng đường Mẹ Suốt!",
+    "weight": 34,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Còi cảnh báo mưa bão hú vang khắp Liên Chiểu. Sân dãy trọ {npc_landlord} bắt đầu ngập tới mắt cá chân, trường ra thông báo khẩn chuyển sang học online 2 ngày.",
+    "choices": [
+      {
+        "label": "Cùng {npc_roommate} và {npc_landlord} kê đồ lên cao, nấu nồi mì trứng chống bão (0đ)",
+        "d_health": [
+          2,
+          6
+        ],
+        "d_happiness": [
+          7,
+          13
+        ],
+        "d_stress": [
+          -10,
+          -4
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          8,
+          14
+        ],
+        "d_exp": [
+          4,
+          8
+        ],
+        "npc_bond": {
+          "roommate": 12,
+          "landlord": 14
+        },
+        "set_flags": [
+          "storm_helper"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 4,
+            "storylet_id": "st_delayed_landlord_discount"
+          }
+        ],
+        "result": "Cả xóm trọ quây quần chống bão ấm tình hàng xóm, {npc_landlord} nhớ mãi sự nhiệt tình của bạn!"
+      },
+      {
+        "label": "Tận dụng 2 ngày nghỉ bão bật đèn dự phòng cày sạch đề cương {subject} (0đ)",
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          2,
+          6
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          2,
+          7
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          6,
+          10
+        ],
+        "result": "Ngoài trời gió rít nhưng trong phòng bạn hoàn thành xong lượng bài bằng cả tuần!"
+      }
+    ]
+  },
+  {
+    "id": "st_delayed_landlord_discount",
+    "arc": "danang_weather",
+    "category": "doi_song",
+    "butterfly": true,
+    "title": "🦋 Tấm lòng {npc_landlord} — Giảm tiền phòng & gửi thêm đồ ăn!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_flags": [
+        "storm_helper"
+      ]
+    },
+    "description": "Hiệu ứng cánh bướm! Nhớ lần bạn nhiệt tình phụ dọn dẹp đợt mưa bão Hòa Khánh, {npc_landlord} ({npc_landlord_trait}) quyết định giảm hẳn tiền trọ tháng này và gửi thêm hộp cá kho cho bạn ăn ôn thi!",
+    "choices": [
+      {
+        "label": "Cảm ơn {npc_landlord} rối rít — nhẹ gánh ví tiền cuối kỳ! (0đ)",
+        "d_health": [
+          5,
+          9
+        ],
+        "d_happiness": [
+          12,
+          18
+        ],
+        "d_stress": [
+          -12,
+          -6
+        ],
+        "d_money": [
+          650000,
+          1100000
+        ],
+        "npc_bond": {
+          "landlord": 15
+        },
+        "set_flags": [
+          "favorite_tenant"
+        ],
+        "result": "Ở hiền gặp lành — tiền tiết kiệm được đủ lo thêm tiền sách vở và ăn uống cả tháng!"
+      }
+    ]
+  },
+  {
+    "id": "st_dorm_blackout_night",
+    "arc": "origin_special",
+    "category": "doi_song",
+    "title": "🏫 Đêm cúp điện KTX Ngô Sĩ Liên — Hòa nhạc Acoustic hành lang!",
+    "weight": 38,
+    "once_only": true,
+    "conditions": {
+      "require_traits": [
+        "dorm_resident"
+      ]
+    },
+    "description": "10 giờ đêm cả tòa Ký túc xá Bách Khoa tối om vì sự cố trạm biến áp. Sinh viên các phòng đồng loạt vác ghế nhựa và đàn guitar ra hành lang hóng gió, {npc_roommate} rủ bạn nhập cuộc.",
+    "choices": [
+      {
+        "label": "Ra hành lang hát vang cùng anh em KTX — kỷ niệm thanh xuân để đời (0đ)",
+        "d_health": [
+          1,
+          4
+        ],
+        "d_happiness": [
+          14,
+          22
+        ],
+        "d_stress": [
+          -20,
+          -12
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          10,
+          16
+        ],
+        "npc_bond": {
+          "roommate": 14
+        },
+        "set_flags": [
+          "ktx_legend"
+        ],
+        "result": "Cả dãy KTX đồng thanh hát dưới ánh đèn flash điện thoại — stress học kỳ tan biến sạch!"
+      },
+      {
+        "label": "Bật đèn sạc tự ôn nốt công thức môn {subject} trong phòng (0đ)",
+        "d_health": [
+          -4,
+          -1
+        ],
+        "d_happiness": [
+          -2,
+          3
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          2,
+          6
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "result": "Giữa tiếng đàn ồn ào bạn vẫn giữ kỷ luật thép hoàn thành mục tiêu học tập."
+      }
+    ]
+  },
+  {
+    "id": "st_local_curfew_dilemma",
+    "arc": "origin_special",
+    "category": "doi_song",
+    "title": "🌊 Lệnh giới nghiêm 22h của gia đình Thổ địa Đà Nẵng",
+    "weight": 38,
+    "once_only": true,
+    "conditions": {
+      "require_traits": [
+        "strict_curfew"
+      ]
+    },
+    "description": "Hội bạn cùng lớp rủ ăn khuya bánh tráng kẹp + chạy deadline thâu đêm ở Hòa Khánh, nhưng ba mẹ ở nhà vừa nhắn: '22h khóa cổng, về nhà ăn cơm mẹ nấu!'",
+    "choices": [
+      {
+        "label": "Chạy về nhà đúng giờ ăn cơm gia đình, giữ hòa khí với ba mẹ (0đ)",
+        "d_health": [
+          6,
+          10
+        ],
+        "d_happiness": [
+          5,
+          10
+        ],
+        "d_stress": [
+          -10,
+          -4
+        ],
+        "d_money": [
+          250000,
+          450000
+        ],
+        "d_parents": [
+          10,
+          16
+        ],
+        "d_friends": [
+          -4,
+          1
+        ],
+        "result": "Bữa cơm nhà đầy đủ dinh dưỡng, ba mẹ còn dúi thêm tiền đổ xăng tuần mới!"
+      },
+      {
+        "label": "Xin phép ba mẹ tử tế rồi ở lại chạy PBL với nhóm tới khuya",
+        "d_health": [
+          -7,
+          -3
+        ],
+        "d_happiness": [
+          7,
+          13
+        ],
+        "d_smarts": [
+          4,
+          7
+        ],
+        "d_stress": [
+          -4,
+          2
+        ],
+        "d_money": [
+          -90000,
+          -45000
+        ],
+        "d_friends": [
+          9,
+          15
+        ],
+        "d_parents": [
+          -6,
+          -1
+        ],
+        "result": "Ba mẹ hơi lo nhưng nể bạn báo rõ địa chỉ; nhóm bạn cực quý tinh thần đồng đội của bạn."
+      }
+    ]
+  },
+  {
+    "id": "st_motorbike_breakdown",
+    "arc": "danang_daily",
+    "category": "doi_song",
+    "title": "Chiếc xe máy cà tàng 'đình công' ngay Cầu vượt Ngã Ba Huế",
+    "weight": 28,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 4
+    },
+    "description": "Giữa trưa nắng 38°C Đà Nẵng, chiếc xe máy bất ngờ tắt lịm ngay dốc Ngã Ba Huế. Đẩy bộ được một đoạn thì gặp {npc_senior} chạy ngang qua.",
+    "choices": [
+      {
+        "label": "Nhờ {npc_senior} đẩy xe vào tiệm sửa uy tín & thay luôn phụ tùng",
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          -2,
+          4
+        ],
+        "d_stress": [
+          2,
+          6
+        ],
+        "d_money": [
+          -320000,
+          -180000
+        ],
+        "d_friends": [
+          5,
+          9
+        ],
+        "npc_bond": {
+          "senior": 10
+        },
+        "result": "Tốn khoản sửa xe nhưng tránh được cảnh bị chặt chém và xe chạy êm ru trở lại."
+      },
+      {
+        "label": "Tự vọc bugi & kiểm tra dây xăng theo bản năng dân Bách Khoa (0đ)",
+        "d_health": [
+          -6,
+          -2
+        ],
+        "d_happiness": [
+          4,
+          10
+        ],
+        "d_smarts": [
+          2,
+          5
+        ],
+        "d_stress": [
+          -2,
+          4
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          6,
+          10
+        ],
+        "result": "Tay dính đầy dầu nhớt nhưng hóa ra chỉ tuột dây chụp bugi — nổ máy chạy ngon lành tốn đúng 0đ!"
+      }
+    ]
+  },
+  {
+    "id": "st_roommate_gaming_tilt",
+    "arc": "roommate_bond",
+    "category": "doi_song",
+    "title": "Kèo leo rank đêm khuya cùng {npc_roommate}",
+    "weight": 26,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 4
+    },
+    "description": "11 giờ đêm sau tuần thi căng thẳng, {npc_roommate} rủ bạn đánh vài trận bóng đá ảo / chiến thuật xả stress, hứa chỉ chơi 1 tiếng rồi ngủ.",
+    "choices": [
+      {
+        "label": "Chốt kèo luôn — nhưng đặt báo thức 12h30 nghỉ đúng giờ (0đ)",
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          12,
+          18
+        ],
+        "d_stress": [
+          -18,
+          -10
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          7,
+          12
+        ],
+        "npc_bond": {
+          "roommate": 10
+        },
+        "result": "Thắng chuỗi 3 trận cực đã, xả sạch áp lực mà sáng mai vẫn dậy đúng giờ!"
+      },
+      {
+        "label": "Say máu cày tới 3h sáng làm lố cả chuông báo thức (0đ)",
+        "d_health": [
+          -14,
+          -8
+        ],
+        "d_happiness": [
+          14,
+          22
+        ],
+        "d_smarts": [
+          -4,
+          -1
+        ],
+        "d_stress": [
+          -14,
+          -6
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          10,
+          15
+        ],
+        "npc_bond": {
+          "roommate": 14
+        },
+        "result": "Cười bể bụng cả phòng trọ nhưng hôm sau vật vờ như zombie trên giảng đường Khu F."
+      }
+    ]
+  },
+  {
+    "id": "st_danang_fireworks",
+    "arc": "danang_daily",
+    "category": "doi_song",
+    "title": "Lễ hội Pháo hoa Quốc tế Đà Nẵng (DIFF) rực sáng Sông Hàn!",
+    "weight": 28,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Cả thành phố Đà Nẵng nô nức đổ về sông Hàn xem Pháo hoa Quốc tế. Hội bạn Bách Khoa rủ nhau đi sớm giữ chỗ trên cầu Thuận Phước ngắm miễn phí.",
+    "choices": [
+      {
+        "label": "Đi cùng hội bạn giữ chỗ ngắm pháo hoa & ăn bánh mì chả nóng",
+        "d_health": [
+          0,
+          4
+        ],
+        "d_happiness": [
+          15,
+          23
+        ],
+        "d_stress": [
+          -22,
+          -13
+        ],
+        "d_money": [
+          -90000,
+          -45000
+        ],
+        "d_friends": [
+          9,
+          15
+        ],
+        "result": "Bầu trời sông Hàn rực rỡ sắc màu — cảm giác sống trọn tuổi trẻ sinh viên Đà Nẵng!"
+      },
+      {
+        "label": "Nhận job làm cộng tác viên sự kiện / bán nước ven sông đêm pháo hoa (0đ)",
+        "d_health": [
+          -10,
+          -5
+        ],
+        "d_happiness": [
+          4,
+          9
+        ],
+        "d_stress": [
+          3,
+          8
+        ],
+        "d_money": [
+          550000,
+          950000
+        ],
+        "d_exp": [
+          8,
+          14
+        ],
+        "result": "Mỏi rã chân nhưng vừa xem pháo hoa miễn phí vừa đút túi gần triệu bạc trong một tối!"
+      }
+    ]
+  },
+  {
+    "id": "st_family_care_package",
+    "arc": "family_bond",
+    "category": "doi_song",
+    "title": "Chuyến xe khách gửi thùng quà từ quê ra Bến xe Trung tâm ĐN",
+    "weight": 26,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 4,
+      "forbid_traits": [
+        "no_rent"
+      ]
+    },
+    "description": "Sáng sớm mẹ gọi điện báo vừa gửi thùng gạo quê, chả bò, mắm nêm và ít trái cây theo xe khách ra Bến xe Trung tâm Đà Nẵng (cách Hòa Khánh chỉ 10 phút).",
+    "choices": [
+      {
+        "label": "Chạy ra bến xe nhận quà rồi nấu bữa cơm thịnh soạn mời {npc_roommate} (0đ)",
+        "d_health": [
+          8,
+          14
+        ],
+        "d_happiness": [
+          12,
+          18
+        ],
+        "d_stress": [
+          -14,
+          -7
+        ],
+        "d_money": [
+          200000,
+          400000
+        ],
+        "d_parents": [
+          10,
+          15
+        ],
+        "d_friends": [
+          7,
+          12
+        ],
+        "npc_bond": {
+          "roommate": 10
+        },
+        "result": "Cơm nhà mẹ gửi ăn ngon gấp trăm lần quán bụi, đỡ tốn tiền ăn cả hai tuần liền!"
+      }
+    ]
+  }
+]

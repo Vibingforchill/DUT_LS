@@ -1,0 +1,137 @@
+[
+  {
+    "id": "dorm_prodigy",
+    "name": "Dân chuyên tỉnh lẻ ở KTX",
+    "short": "KTX DUT",
+    "icon": "🏫",
+    "desc": "Từ quê lên Đà Nẵng ở Ký túc xá đường Ngô Sĩ Liên, tự học rất bền bỉ nhưng ví tiền đầu kỳ khá mỏng.",
+    "start_deltas": {
+      "money": -1800000,
+      "smarts": 6,
+      "health": 2,
+      "happiness": -2,
+      "stress": 4,
+      "rel_friends": 8,
+      "rel_parents": 8,
+      "exp": 4
+    },
+    "traits": [
+      "fast_self_study",
+      "dorm_resident"
+    ],
+    "buff": "+6% tỉ lệ đậu thi năm 1–2 • Tự học +2 Học lực",
+    "debuff": "Tiền khởi đầu -1.8M • Hay gặp sự cố KTX cúp điện/ồn ào"
+  },
+  {
+    "id": "danang_local",
+    "name": "Thổ địa Đà Nẵng",
+    "short": "Thổ địa ĐN",
+    "icon": "🌊",
+    "desc": "Sống cùng gia đình tại Đà Nẵng, không tốn tiền trọ nên dư dả tài chính hơn nhưng bị ba mẹ quản giờ giấc kỹ.",
+    "start_deltas": {
+      "money": 1500000,
+      "smarts": 0,
+      "health": 6,
+      "happiness": 5,
+      "stress": -4,
+      "rel_parents": 12,
+      "rel_friends": -4,
+      "exp": 0
+    },
+    "traits": [
+      "no_rent",
+      "strict_curfew"
+    ],
+    "buff": "Tiền khởi đầu +1.5M • Tiết kiệm 700k chi phí sinh hoạt mỗi kỳ",
+    "debuff": "Khóa một số kèo đi khuya • Dễ dính áp lực 'con nhà người ta'"
+  },
+  {
+    "id": "cpp_night_owl",
+    "name": "Cú đêm hệ Kỹ thuật / C++",
+    "short": "Cú đêm",
+    "icon": "🦉",
+    "desc": "Chuyên cày code, vẽ mạch và chạy đồ án PBL sau 0h đêm. Hiệu suất làm đồ án cực cao nhưng hay thiếu ngủ.",
+    "start_deltas": {
+      "money": -400000,
+      "smarts": 7,
+      "health": -8,
+      "happiness": 0,
+      "stress": 5,
+      "exp": 12
+    },
+    "traits": [
+      "night_coder",
+      "skip_morning_risk"
+    ],
+    "buff": "+8% tỉ lệ qua đồ án PBL • +4 EXP mỗi lần hoàn thành đồ án",
+    "debuff": "Sức khỏe khởi đầu -8 • Dễ dính sự cố ngủ quên tiết 1 sáng"
+  },
+  {
+    "id": "valedictorian",
+    "name": "Thủ khoa đầu vào DUT",
+    "short": "Thủ khoa",
+    "icon": "🏅",
+    "desc": "Đạt điểm tuyển sinh cao chót vót, được thầy cô nhớ mặt từ tuần đầu nhưng áp lực giữ GPA cực nặng.",
+    "start_deltas": {
+      "money": 1200000,
+      "smarts": 10,
+      "health": -2,
+      "happiness": 2,
+      "stress": 8,
+      "gpa": 0.25,
+      "rel_teachers": 14,
+      "exp": 8
+    },
+    "traits": [
+      "high_reputation",
+      "perfectionist"
+    ],
+    "buff": "Thầy cô +14 • Thưởng +400k/kỳ nếu GPA ≥ 3.3 • Sớm mở tuyến Lab NCKH",
+    "debuff": "Áp lực +8 từ đầu • Tinh thần & Áp lực tụt mạnh hơn khi rớt môn"
+  },
+  {
+    "id": "street_hustler",
+    "name": "Sinh viên Tự lập Thực chiến",
+    "short": "Tự lập",
+    "icon": "💼",
+    "desc": "Quen xoay xở kiếm tiền từ sớm, giao tiếp rộng khắp Hòa Khánh — Liên Chiểu, làm thêm và gia sư cực mát tay.",
+    "start_deltas": {
+      "money": 600000,
+      "smarts": -2,
+      "health": 4,
+      "happiness": 4,
+      "stress": 2,
+      "rel_friends": 10,
+      "exp": 14
+    },
+    "traits": [
+      "street_smart",
+      "busy_schedule"
+    ],
+    "buff": "+350k tiền thưởng thêm mỗi lượt Làm thêm hoặc Gia sư",
+    "debuff": "Học lực khởi đầu -2 • Dễ gặp xung đột giữa lịch làm thêm và lịch thi"
+  },
+  {
+    "id": "engineering_legacy",
+    "name": "Con nhà nòi Kỹ thuật Miền Trung",
+    "short": "Nhà nòi KT",
+    "icon": "⚙️",
+    "desc": "Có anh chị hoặc ba là cựu sinh viên Bách Khoa Đà Nẵng, nắm sẵn kho đề cương và bí kíp sinh tồn tại Khu F — Khu C.",
+    "start_deltas": {
+      "money": 800000,
+      "smarts": 4,
+      "health": 3,
+      "happiness": 4,
+      "stress": -3,
+      "rel_parents": 10,
+      "rel_teachers": 6,
+      "exp": 10
+    },
+    "traits": [
+      "engineering_legacy",
+      "family_expectation"
+    ],
+    "buff": "+4% đậu thi & +4% đậu đồ án PBL • Cân bằng mọi chỉ số từ đầu",
+    "debuff": "Mất lòng Ba Mẹ nặng hơn nếu rớt môn hoặc dính cảnh báo nợ"
+  }
+]

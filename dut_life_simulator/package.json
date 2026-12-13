@@ -1,0 +1,15 @@
+{
+  "name": "dut-life-simulator",
+  "version": "26.5.0",
+  "description": "DUT Life Simulator — Mo phong doi song sinh vien Dai hoc Bach Khoa Da Nang (Render Ready)",
+  "main": "gateway/server.js",
+  "scripts": {
+    "build": "node scripts/render_build.js",
+    "start": "node gateway/server.js",
+    "sync": "python3 tools/sync_shared_data.py"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}

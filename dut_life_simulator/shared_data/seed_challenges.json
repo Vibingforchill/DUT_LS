@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ch_semiconductor_prodigy",
+    "title": "🔬 Thử thách: Thủ Khoa Kỷ Nguyên Bán Dẫn",
+    "seed": "202612110002",
+    "major": "KTMT",
+    "origin_id": "valedictorian",
+    "difficulty": "Khó",
+    "desc": "Vào ngành Kỹ thuật Máy tính với xuất thân Thủ khoa đầu vào — giữ GPA ≥ 3.60, chinh phục Lab Nhà S và săn học bổng quốc tế!"
+  },
+  {
+    "id": "ch_storm_survivor",
+    "title": "⛈️ Thử thách: Sinh Tồn Mùa Bão KTX",
+    "seed": "202612110005",
+    "major": "XDDD",
+    "origin_id": "dorm_prodigy",
+    "difficulty": "Căng thẳng",
+    "desc": "Khởi đầu ví tiền mỏng ở Ký túc xá giữa mùa mưa bão lịch sử Hòa Khánh — vừa lo học phí ngành Xây dựng vừa vượt bão cùng xóm trọ!"
+  },
+  {
+    "id": "ch_night_coder_hustle",
+    "title": "🦉 Thử thách: Cú Đêm Săn Offer Sớm",
+    "seed": "202612110009",
+    "major": "CNTT",
+    "origin_id": "cpp_night_owl",
+    "difficulty": "Trung bình",
+    "desc": "Ngành CNTT 8 kỳ tốc độ cao với xuất thân Cú đêm — cân bằng giữa Hackathon 24h, thực tập FPT Complex và đừng để Burnout!"
+  },
+  {
+    "id": "ch_dut_ued_romance",
+    "title": "💖 Thử thách: Huyền Thoại Bách Khoa × Sư Phạm",
+    "seed": "202612110001",
+    "major": "DTVT",
+    "origin_id": "danang_local",
+    "difficulty": "Thanh xuân",
+    "desc": "Mùa Thanh Xuân Rực Rỡ Cụm ĐHĐN — vừa chinh phục ngành Điện tử - Viễn thông vừa viết nên chuyện tình huyền thoại DUT ❤️ UED!"
+  }
+]

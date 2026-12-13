@@ -1,0 +1,103 @@
+[
+  {
+    "id": "semiconductor_boom",
+    "name": "Cơn Sốt Bán Dẫn & AI Đà Nẵng",
+    "short": "Kỷ nguyên Bán dẫn",
+    "icon": "🔬",
+    "desc": "Đà Nẵng bùng nổ dự án chip bán dẫn, hệ thống nhúng và AI tại Khu Công nghệ cao. Nhiều cơ hội Lab & Thực tập lương cao, nhưng đồ án PBL chấm gắt hơn.",
+    "buff": "+15% thu nhập làm thêm/gia sư • Tăng tỉ lệ mở Arc Phòng Lab & Thực tập",
+    "debuff": "-3% tỉ lệ đậu đồ án PBL do yêu cầu kỹ thuật nâng chuẩn",
+    "exam_mod": 0.0,
+    "proj_mod": -0.03,
+    "work_mult": 1.15,
+    "arc_boosts": [
+      "arc_lab_olympiad",
+      "arc_early_career",
+      "arc_pbl_squad"
+    ],
+    "category_boosts": {
+      "hoc_tap": 1.25,
+      "lam_them": 1.35
+    }
+  },
+  {
+    "id": "central_storm_season",
+    "name": "Mùa Bão Lịch Sử Miền Trung",
+    "short": "Mùa Bão Miền Trung",
+    "icon": "⛈️",
+    "desc": "Thời tiết Liên Chiểu – Hòa Khánh mưa bão dồn dập suốt nhiều học kỳ. Ngập đường Mẹ Suốt thử thách sức bền, nhưng tình anh em xóm trọ càng thêm gắn kết.",
+    "buff": "Tăng mạnh điểm gắn kết NPC (+20%) • Dễ kích hoạt Arc Bão Hòa Khánh & giảm tiền trọ",
+    "debuff": "Dễ gặp biến cố thời tiết & mất điện KTX/xóm trọ hơn",
+    "exam_mod": 0.0,
+    "proj_mod": 0.0,
+    "work_mult": 1.0,
+    "bond_mult": 1.25,
+    "arc_boosts": [
+      "arc_hoa_khanh_storm",
+      "arc_pbl_squad"
+    ],
+    "category_boosts": {
+      "doi_song": 1.45
+    }
+  },
+  {
+    "id": "strict_accreditation",
+    "name": "Khóa Siết Chặt Chuẩn Đầu Ra",
+    "short": "Siết Chuẩn Đầu Ra",
+    "icon": "📐",
+    "desc": "Trường nâng chuẩn kiểm định chương trình kỹ sư và siết chặt VSTEP. Áp lực thi cử cao hơn, nhưng ai giữ GPA ≥ 3.2 sẽ nhận học bổng khuyến khích hậu hĩnh mỗi kỳ.",
+    "buff": "+500k học bổng mỗi kỳ khi GPA ≥ 3.20 • +15% EXP học thuật",
+    "debuff": "-4% tỉ lệ đậu thi cuối kỳ do đề thi phân hóa sâu",
+    "exam_mod": -0.04,
+    "proj_mod": 0.02,
+    "work_mult": 1.0,
+    "gpa_bonus_money": 500000,
+    "arc_boosts": [
+      "arc_lab_olympiad",
+      "arc_pbl_squad"
+    ],
+    "category_boosts": {
+      "hoc_tap": 1.4
+    }
+  },
+  {
+    "id": "student_startup_wave",
+    "name": "Làn Sóng Khởi Nghiệp Sinh Viên",
+    "short": "Sóng Startup DUT",
+    "icon": "🚀",
+    "desc": "CLB sáng tạo, BKDN Techshow và cộng đồng freelance sinh viên Đà Nẵng sôi động chưa từng có. Tiền tươi đổ về dồi dào nếu bạn biết cân bằng thời gian.",
+    "buff": "+20% tiền làm thêm/gia sư • Dễ mở Arc Thực tập sớm & Kèo Freelance",
+    "debuff": "Dễ bị cuốn vào dự án ngoài mà lơ là ôn thi nếu không cẩn thận",
+    "exam_mod": -0.02,
+    "proj_mod": 0.03,
+    "work_mult": 1.2,
+    "arc_boosts": [
+      "arc_early_career",
+      "arc_pbl_squad"
+    ],
+    "category_boosts": {
+      "lam_them": 1.5
+    }
+  },
+  {
+    "id": "vibrant_youth_festival",
+    "name": "Mùa Thanh Xuân Rực Rỡ Cụm ĐHĐN",
+    "short": "Thanh Xuân ĐHĐN",
+    "icon": "🌸",
+    "desc": "Hàng loạt sự kiện giao lưu DUT — UED — DUE — UFLS, đêm nhạc Acoustic và lễ hội sông Hàn nở rộ. Tinh thần thăng hoa và nhân duyên dễ nở rộ ngay từ năm nhất.",
+    "buff": "+3% tỉ lệ đậu thi nhờ tinh thần thoải mái • Bùng nổ cốt truyện Tình cảm & Đời sống",
+    "debuff": "Chi tiêu vui chơi & hẹn hò cần quản lý khéo kẻo hụt học phí",
+    "exam_mod": 0.03,
+    "proj_mod": 0.0,
+    "work_mult": 1.0,
+    "bond_mult": 1.2,
+    "arc_boosts": [
+      "arc_danang_romance",
+      "arc_hoa_khanh_storm"
+    ],
+    "category_boosts": {
+      "tinh_cam": 1.45,
+      "doi_song": 1.25
+    }
+  }
+]

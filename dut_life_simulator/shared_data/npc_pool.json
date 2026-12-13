@@ -1,0 +1,356 @@
+{
+  "surnames": [
+    "Nguyễn",
+    "Trần",
+    "Lê",
+    "Phạm",
+    "Huỳnh",
+    "Phan",
+    "Võ",
+    "Đặng",
+    "Bùi",
+    "Đỗ",
+    "Hồ",
+    "Ngô",
+    "Dương",
+    "Lý"
+  ],
+  "male_middle": [
+    "Minh",
+    "Hoàng",
+    "Gia",
+    "Quốc",
+    "Đức",
+    "Thanh",
+    "Tuấn",
+    "Văn",
+    "Anh",
+    "Khánh",
+    "Nhật",
+    "Quang"
+  ],
+  "male_given": [
+    "Khang",
+    "Khoa",
+    "Huy",
+    "Nam",
+    "Phúc",
+    "Long",
+    "Đạt",
+    "Bình",
+    "Tài",
+    "Sơn",
+    "Quân",
+    "Hải",
+    "Vũ",
+    "Kiệt"
+  ],
+  "female_middle": [
+    "Thị",
+    "Ngọc",
+    "Minh",
+    "Thanh",
+    "Bảo",
+    "Phương",
+    "Khánh",
+    "Gia",
+    "Thảo",
+    "Hoài",
+    "Tuyết",
+    "Ánh"
+  ],
+  "female_given": [
+    "Trâm",
+    "Linh",
+    "Thư",
+    "Vy",
+    "Nhi",
+    "Hân",
+    "My",
+    "Trang",
+    "Uyên",
+    "Quỳnh",
+    "Ngân",
+    "Yến",
+    "Chi",
+    "Lan"
+  ],
+  "teacher_titles": [
+    "Thầy",
+    "Cô"
+  ],
+  "teacher_given": [
+    "Hùng",
+    "Tuấn",
+    "Dũng",
+    "Cường",
+    "Sơn",
+    "Thắng",
+    "Hiếu",
+    "Phương",
+    "Hạnh",
+    "Mai",
+    "Thu",
+    "Bình",
+    "Phong",
+    "Quang"
+  ],
+  "landlord_titles": [
+    "Cô",
+    "Chú"
+  ],
+  "landlord_given": [
+    "Ba",
+    "Bảy",
+    "Hương",
+    "Lan",
+    "Tám",
+    "Hòa",
+    "Mười",
+    "Phượng",
+    "Sáu",
+    "Hải"
+  ],
+  "traits_by_role": {
+    "roommate": [
+      {
+        "id": "night_owl",
+        "label": "Cú đêm cày bài",
+        "hint": "Hay thức khuya ôn thi chung"
+      },
+      {
+        "id": "rich_kid",
+        "label": "Rộng rãi hay bao cơm",
+        "hint": "Thỉnh thoảng chia sẻ đồ ăn"
+      },
+      {
+        "id": "gamer",
+        "label": "Chiến thần leo rank",
+        "hint": "Rủ xả stress cực vui nhưng dễ kéo bạn thức khuya"
+      },
+      {
+        "id": "neat_freak",
+        "label": "Gọn gàng kỷ luật",
+        "hint": "Nhắc bạn đi học đúng giờ"
+      }
+    ],
+    "advisor": [
+      {
+        "id": "strict_fair",
+        "label": "Nghiêm khắc nhưng công tâm",
+        "hint": "Chấm điểm chặt nhưng cực quý người chịu khó"
+      },
+      {
+        "id": "lab_mentor",
+        "label": "Đam mê Lab & NCKH",
+        "hint": "Rất hay rủ sinh viên làm dự án thực tế"
+      },
+      {
+        "id": "industry_pro",
+        "label": "Quan hệ doanh nghiệp rộng",
+        "hint": "Thường giới thiệu thực tập tại FPT/Khu CNC"
+      },
+      {
+        "id": "chill_mentor",
+        "label": "Tâm lý & dễ gần",
+        "hint": "Sẵn sàng gỡ rối tín chỉ khi bạn gặp khó"
+      }
+    ],
+    "teammate": [
+      {
+        "id": "carry_pro",
+        "label": "Gánh team cực khỏe",
+        "hint": "Làm PBL nhanh gọn nhưng đòi hỏi tiến độ cao"
+      },
+      {
+        "id": "last_minute",
+        "label": "Nước đến chân mới nhảy",
+        "hint": "Sát deadline hay làm cả nhóm thót tim"
+      },
+      {
+        "id": "slide_master",
+        "label": "Chuyên gia Slide & Thuyết trình",
+        "hint": "Cứu nguy phần báo cáo hội đồng"
+      },
+      {
+        "id": "hardware_geek",
+        "label": "Trùm phần cứng / Debug",
+        "hint": "Xử lý sự cố kỹ thuật siêu nhanh"
+      }
+    ],
+    "senior": [
+      {
+        "id": "note_keeper",
+        "label": "Kho đề cương sống",
+        "hint": "Giữ toàn bộ tài liệu các môn lọc máu DUT"
+      },
+      {
+        "id": "startup_dev",
+        "label": "Founder Startup Đà Nẵng",
+        "hint": "Hay chia sẻ kèo freelance & thực tập sớm"
+      },
+      {
+        "id": "club_lead",
+        "label": "Cựu chủ nhiệm CLB",
+        "hint": "Rộng mối quan hệ khắp cụm ĐH Đà Nẵng"
+      }
+    ],
+    "landlord": [
+      {
+        "id": "kind_aunt",
+        "label": "Dễ tính thương sinh viên",
+        "hint": "Cho khất tiền trọ khi kẹt học phí"
+      },
+      {
+        "id": "strict_meter",
+        "label": "Soi công-tơ điện kỹ",
+        "hint": "Tiền điện nước chốt đúng ngày không sai 1 đồng"
+      },
+      {
+        "id": "gossip_pro",
+        "label": "Thổ địa tin tức Hòa Khánh",
+        "hint": "Biết hết các kèo gia sư & quán ngon quanh trường"
+      }
+    ]
+  },
+  "teacher_male_given": [
+    "Hùng",
+    "Tuấn",
+    "Dũng",
+    "Cường",
+    "Sơn",
+    "Thắng",
+    "Hiếu",
+    "Bình",
+    "Phong",
+    "Quang",
+    "Minh",
+    "Hải"
+  ],
+  "teacher_female_given": [
+    "Phương",
+    "Hạnh",
+    "Mai",
+    "Thu",
+    "Lan",
+    "Hương",
+    "Thảo",
+    "Nga",
+    "Trang",
+    "Oanh"
+  ],
+  "landlord_male_given": [
+    "Ba",
+    "Bảy",
+    "Tám",
+    "Hòa",
+    "Sáu",
+    "Hải",
+    "Tư",
+    "Năm"
+  ],
+  "landlord_female_given": [
+    "Hương",
+    "Lan",
+    "Phượng",
+    "Hoa",
+    "Mười",
+    "Lệ",
+    "Thu",
+    "Mai"
+  ],
+  "role_perks": {
+    "roommate": {
+      "threshold": 75,
+      "title": "Cạ cứng cùng phòng",
+      "desc": "Giảm thêm -4 Áp lực mỗi khi Tự học hoặc Nghỉ ngơi"
+    },
+    "advisor": {
+      "threshold": 75,
+      "title": "Bảo chứng Giảng viên",
+      "desc": "+4% tỉ lệ đậu đồ án PBL & +3% tỉ lệ đậu thi cuối kỳ"
+    },
+    "teammate": {
+      "threshold": 75,
+      "title": "Đồng đội ăn ý",
+      "desc": "+5% tỉ lệ đậu đồ án PBL & +4 EXP mỗi lần hoàn thành đồ án"
+    },
+    "senior": {
+      "threshold": 75,
+      "title": "Kèo ngon từ Đàn anh",
+      "desc": "+250.000đ thưởng thêm mỗi lượt Làm thêm hoặc Gia sư"
+    },
+    "landlord": {
+      "threshold": 75,
+      "title": "Khách trọ ruột Hòa Khánh",
+      "desc": "Được giảm 400.000đ chi phí phòng trọ mỗi khi sang học kỳ mới"
+    }
+  },
+  "arcs_meta": {
+    "arc_pbl_squad": {
+      "name": "Đội Đồ Án Tử Thần",
+      "icon": "⚡",
+      "total": 3
+    },
+    "arc_lab_olympiad": {
+      "name": "Phòng Lab & Đua Giải",
+      "icon": "🔬",
+      "total": 3
+    },
+    "arc_hoa_khanh_storm": {
+      "name": "Bão Lớn Hòa Khánh",
+      "icon": "⛈️",
+      "total": 3
+    },
+    "arc_early_career": {
+      "name": "Thực Tập & Tiền Tươi",
+      "icon": "💼",
+      "total": 3
+    },
+    "arc_danang_romance": {
+      "name": "Tình Duyên Cụm ĐHĐN",
+      "icon": "💖",
+      "total": 3
+    },
+    "arc_cntt_sprint": {
+      "name": "CNTT: Sprint & Production",
+      "icon": "💻",
+      "total": 3
+    },
+    "arc_ktmt_silicon": {
+      "name": "KTMT: PCB → Vi Mạch",
+      "icon": "🧩",
+      "total": 3
+    },
+    "arc_dtvt_5g": {
+      "name": "ĐT-VT: Anten RF → 5G",
+      "icon": "📡",
+      "total": 3
+    },
+    "arc_tdh_robocon": {
+      "name": "TĐH: PLC → Robocon",
+      "icon": "🤖",
+      "total": 3
+    },
+    "arc_ck_precision": {
+      "name": "Cơ khí: Xưởng H → CNC",
+      "icon": "⚙️",
+      "total": 3
+    },
+    "arc_ot_eco_ev": {
+      "name": "Ô tô: Động cơ → Xe EV",
+      "icon": "🏎️",
+      "total": 3
+    },
+    "arc_xddd_storm_tower": {
+      "name": "XDDD: Trắc địa → Chống bão",
+      "icon": "🏗️",
+      "total": 3
+    },
+    "arc_kthh_process": {
+      "name": "Hóa/TP: Chuẩn độ → Dung Quất",
+      "icon": "🧪",
+      "total": 3
+    }
+  }
+}

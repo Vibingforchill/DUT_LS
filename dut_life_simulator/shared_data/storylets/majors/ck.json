@@ -1,0 +1,716 @@
+[
+  {
+    "id": "ck_arc_s1",
+    "arc": "arc_ck_precision",
+    "arc_id": "arc_ck_precision",
+    "arc_stage": 1,
+    "arc_total": 3,
+    "major_tag": "CK",
+    "category": "hoc_tap",
+    "title": "⚙️ [Chiến dịch Cơ khí 1/3] Xưởng Nguội - Hàn Khu H: Dũa phôi thép giữa lò nóng 39°C!",
+    "weight": 44,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 3,
+      "require_majors": [
+        "CK"
+      ],
+      "forbid_flags": [
+        "ck_arc_s1_done"
+      ]
+    },
+    "description": "Bộ áo bảo hộ xanh Khoa Cơ khí ướt sũng mồ hôi giữa tiếng máy mài chát chúa của Xưởng Khu H! Bạn và {npc_teammate} ({npc_teammate_trait}) phải dũa tay cục phôi thép thành khối chuẩn kích thước với sai số dưới 0.1mm trước khi thầy mang thước cặp ra chấm.",
+    "choices": [
+      {
+        "label": "Nghiến răng dũa tỉ mỉ, liên tục kiểm tra bằng thước cặp & ke vuông cho chuẩn từng vạch! (0đ)",
+        "d_health": [
+          -8,
+          -4
+        ],
+        "d_happiness": [
+          8,
+          14
+        ],
+        "d_smarts": [
+          6,
+          11
+        ],
+        "d_stress": [
+          4,
+          9
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          8,
+          14
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "npc_bond": {
+          "teammate": 12,
+          "advisor": 10
+        },
+        "set_flags": [
+          "ck_arc_s1_done",
+          "ck_workshop_craft"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "ck_arc_s2"
+          }
+        ],
+        "result": "Tay phồng rộp nhưng khối phôi thép bóng loáng, thầy đo thước cặp gật gù chấm thẳng 9.5 điểm!"
+      },
+      {
+        "label": "Chia nhịp nghỉ hợp lý với {npc_teammate}, tập trung làm phẳng mặt chuẩn vừa đủ qua ải (0đ)",
+        "d_health": [
+          -4,
+          -1
+        ],
+        "d_happiness": [
+          5,
+          10
+        ],
+        "d_smarts": [
+          4,
+          8
+        ],
+        "d_stress": [
+          -2,
+          3
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          6,
+          10
+        ],
+        "d_exp": [
+          9,
+          15
+        ],
+        "npc_bond": {
+          "teammate": 8
+        },
+        "set_flags": [
+          "ck_arc_s1_done"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "ck_arc_s2"
+          }
+        ],
+        "result": "Giữ trọn thể lực suốt tuần thực tập xưởng Khu H mà vẫn qua bài chấm gọn gàng!"
+      }
+    ]
+  },
+  {
+    "id": "ck_arc_s2",
+    "arc": "arc_ck_precision",
+    "arc_id": "arc_ck_precision",
+    "arc_stage": 2,
+    "arc_total": 3,
+    "major_tag": "CK",
+    "category": "hoc_tap",
+    "butterfly": true,
+    "title": "⚙️ [Chiến dịch Cơ khí 2/3] Cuộn bản vẽ Hộp Giảm Tốc khổ A0 — Xếp hàng hành lang Khu E!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "CK"
+      ],
+      "require_flags": [
+        "ck_arc_s1_done"
+      ]
+    },
+    "description": "Đồ án Chi tiết máy huyền thoại của dân Cơ khí DUT! Bạn ôm cuộn bản vẽ lắp Hộp giảm tốc 2 cấp khổ A0 đứng xếp hàng dài ở hành lang Khu E chờ {npc_advisor} ký thông bài — nhưng phát hiện kích thước lắp ổ lăn trục trung gian bị sai dung sai!",
+    "choices": [
+      {
+        "label": "★ [Bàn Tay Xưởng Khu H] Mở SolidWorks + AutoCAD chỉnh chuẩn dung sai H7/k6 & tính lại độ bền trục! (0đ)",
+        "require_flags": [
+          "ck_workshop_craft"
+        ],
+        "d_health": [
+          -7,
+          -3
+        ],
+        "d_happiness": [
+          15,
+          22
+        ],
+        "d_smarts": [
+          9,
+          14
+        ],
+        "d_stress": [
+          -4,
+          2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          11,
+          17
+        ],
+        "d_exp": [
+          20,
+          30
+        ],
+        "npc_bond": {
+          "advisor": 14,
+          "teammate": 12
+        },
+        "set_flags": [
+          "ck_arc_s2_done",
+          "ck_gearbox_perfect"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "ck_arc_s3"
+          }
+        ],
+        "result": "{npc_advisor} soi từng nét khuất và ký duyệt ngay lần đầu! Cả hành lang Khu E nhìn bạn như huyền thoại!"
+      },
+      {
+        "label": "Chạy vội ra tiệm in Ngô Sĩ Liên in lại bản A0 sắc nét sau khi sửa nhanh ổ lăn",
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          7,
+          12
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          3,
+          8
+        ],
+        "d_money": [
+          -160000,
+          -85000
+        ],
+        "d_teachers": [
+          7,
+          11
+        ],
+        "d_exp": [
+          14,
+          20
+        ],
+        "npc_bond": {
+          "advisor": 8
+        },
+        "set_flags": [
+          "ck_arc_s2_done",
+          "ck_gearbox_perfect"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "ck_arc_s3"
+          }
+        ],
+        "result": "Tốn mấy lượt in bản vẽ A0 nhưng cuối cùng đã lấy được chữ ký vàng của giảng viên!"
+      },
+      {
+        "label": "Dùng bút chì tẩy sửa trực tiếp trên giấy in để giữ kịp lượt thông bài (0đ)",
+        "d_health": [
+          -3,
+          0
+        ],
+        "d_happiness": [
+          3,
+          8
+        ],
+        "d_smarts": [
+          4,
+          7
+        ],
+        "d_stress": [
+          2,
+          6
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          9,
+          14
+        ],
+        "set_flags": [
+          "ck_arc_s2_done"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "ck_arc_s3"
+          }
+        ],
+        "result": "Thầy nhắc nhở lần sau nhớ in lại bản sạch nhưng vẫn ký cho qua vòng thông bài."
+      }
+    ]
+  },
+  {
+    "id": "ck_arc_s3",
+    "arc": "arc_ck_precision",
+    "arc_id": "arc_ck_precision",
+    "arc_stage": 3,
+    "arc_total": 3,
+    "major_tag": "CK",
+    "category": "hoc_tap",
+    "butterfly": true,
+    "title": "⚙️ [Chiến dịch Cơ khí 3/3 — Chung kết] Lập trình gia công CNC 5 trục & Thực tập Nhà máy THACO!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "CK"
+      ],
+      "require_flags": [
+        "ck_arc_s2_done"
+      ]
+    },
+    "description": "Đợt thực tập quyết định tại Tổ hợp Cơ khí THACO / KCN Liên Chiểu! Quản đốc phân xưởng giao bạn lập trình đường chạy dao CAM cho chi tiết khuôn dập phức tạp trên máy phay CNC 5 trục và chạy mô phỏng chống va chạm dao.",
+    "choices": [
+      {
+        "label": "★ [Bậc Thầy Chế Tạo] Tối ưu đường chạy dao G-Code giảm 22% thời gian gia công, không va chạm! (0đ)",
+        "require_flags": [
+          "ck_gearbox_perfect"
+        ],
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          19,
+          27
+        ],
+        "d_smarts": [
+          9,
+          14
+        ],
+        "d_stress": [
+          -16,
+          -8
+        ],
+        "d_money": [
+          1800000,
+          2900000
+        ],
+        "d_gpa": [
+          0.14,
+          0.24
+        ],
+        "d_teachers": [
+          13,
+          19
+        ],
+        "d_exp": [
+          28,
+          42
+        ],
+        "d_credits": [
+          3,
+          3
+        ],
+        "npc_bond": {
+          "advisor": 16,
+          "teammate": 14
+        },
+        "set_flags": [
+          "ck_cnc_master",
+          "ck_arc_s3_done"
+        ],
+        "result": "Chi tiết nhôm ra khỏi máy CNC sáng bóng chuẩn từng phần trăm milimet! THACO chấm điểm xuất sắc, trao phụ cấp khủng & +3 TC!"
+      },
+      {
+        "label": "Chạy mô phỏng Mastercam cẩn thận & hoàn thành đúng quy trình gia công chuẩn (0đ)",
+        "d_health": [
+          -1,
+          3
+        ],
+        "d_happiness": [
+          12,
+          18
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          -10,
+          -4
+        ],
+        "d_money": [
+          750000,
+          1250000
+        ],
+        "d_gpa": [
+          0.08,
+          0.14
+        ],
+        "d_teachers": [
+          8,
+          13
+        ],
+        "d_exp": [
+          18,
+          26
+        ],
+        "d_credits": [
+          2,
+          2
+        ],
+        "npc_bond": {
+          "advisor": 10
+        },
+        "set_flags": [
+          "ck_cnc_master",
+          "ck_arc_s3_done"
+        ],
+        "result": "Sản phẩm đạt chuẩn kiểm định KCS ngay lần gá đầu tiên — bạn nhận điểm Giỏi & +2 TC!"
+      }
+    ]
+  },
+  {
+    "id": "ck_lathe_tolerance",
+    "arc": "major_ck",
+    "major_tag": "CK",
+    "category": "hoc_tap",
+    "title": "🔧 Lệch dung sai 0.1mm trên máy tiện Khu H — Cuộc đua tiện ren trục bậc!",
+    "weight": 36,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 4,
+      "require_majors": [
+        "CK"
+      ],
+      "forbid_flags": [
+        "ck_lathe_ace"
+      ]
+    },
+    "description": "Trong bài thực hành Tiện - Phay tại Xưởng Khu H, con dao tiện cắt hơi sâu khiến đường kính cổ trục sát ngưỡng dưới dung sai! Chỉ còn 1 lát cắt tinh cuối cùng quyết định phôi đạt hay thành phế phẩm.",
+    "choices": [
+      {
+        "label": "Giảm tốc độ tiến dao, tưới dung dịch trơn nguội đều tay & đo panme từng lượt! (0đ)",
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          10,
+          16
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          2,
+          7
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          8,
+          14
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "npc_bond": {
+          "advisor": 10
+        },
+        "set_flags": [
+          "ck_lathe_ace"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 4,
+            "storylet_id": "ck_bf_solidworks_gig"
+          }
+        ],
+        "result": "Đo panme trúng phóc kích thước chuẩn! Thầy khen bạn có cảm giác tay máy cực nhạy."
+      },
+      {
+        "label": "Xin thầy phôi dự phòng làm lại từ đầu cho chắc ăn chất lượng",
+        "d_health": [
+          -7,
+          -3
+        ],
+        "d_happiness": [
+          4,
+          9
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          3,
+          8
+        ],
+        "d_money": [
+          -65000,
+          -35000
+        ],
+        "d_exp": [
+          11,
+          17
+        ],
+        "set_flags": [
+          "ck_lathe_ace"
+        ],
+        "result": "Làm lại cực nhanh nhờ đã quen cữ máy — sản phẩm thứ hai đẹp không tì vết!"
+      }
+    ]
+  },
+  {
+    "id": "ck_bf_solidworks_gig",
+    "arc": "major_ck",
+    "major_tag": "CK",
+    "category": "lam_them",
+    "butterfly": true,
+    "title": "🦋 Kèo thiết kế Khuôn ép nhựa & Bản vẽ 3D SolidWorks cho Xưởng Cơ khí Đà Nẵng!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "CK"
+      ],
+      "require_flags": [
+        "ck_lathe_ace"
+      ]
+    },
+    "description": "Hiệu ứng cánh bướm! Đàn anh {npc_senior} ở KCN Liên Chiểu nghe tiếng bạn nắm chắc dung sai gia công nên giao ngay đơn hàng thiết kế bộ khuôn ép nhựa 3D trên SolidWorks kèm bản vẽ chế tạo chi tiết!",
+    "choices": [
+      {
+        "label": "Nhận job vẽ SolidWorks + xuất bản vẽ tách khuôn chuẩn công nghiệp — tiền tươi về ví! (0đ)",
+        "d_health": [
+          -8,
+          -4
+        ],
+        "d_happiness": [
+          14,
+          21
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          3,
+          8
+        ],
+        "d_money": [
+          2000000,
+          3200000
+        ],
+        "d_exp": [
+          22,
+          34
+        ],
+        "npc_bond": {
+          "senior": 14
+        },
+        "set_flags": [
+          "ck_mold_designer"
+        ],
+        "result": "Xưởng đưa bản vẽ vào phay CNC khớp lắp 100% — bạn nhận đủ thù lao kèm lời mời hợp tác lâu dài!"
+      }
+    ]
+  },
+  {
+    "id": "ck_strength_materials",
+    "arc": "major_ck",
+    "major_tag": "CK",
+    "category": "hoc_tap",
+    "title": "📐 Ác mộng 'lọc máu' Sức Bền Vật Liệu — Biểu đồ Mô-men uốn & Xoắn trục!",
+    "weight": 34,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 4,
+      "require_majors": [
+        "CK"
+      ]
+    },
+    "description": "Đề ôn thi Sức bền vật liệu Khoa Cơ khí nổi tiếng cả trường! Cả nhóm ngồi kín quán cà phê gần cổng Ngô Sĩ Liên vật lộn với dầm siêu tĩnh, ứng suất tiếp và điều kiện bền thuyết bền 4.",
+    "choices": [
+      {
+        "label": "Hệ thống lại toàn bộ phương pháp mặt cắt & kiểm chứng nhanh bằng ANSYS (0đ)",
+        "d_health": [
+          -6,
+          -2
+        ],
+        "d_happiness": [
+          9,
+          15
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          -4,
+          2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_gpa": [
+          0.06,
+          0.12
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "d_friends": [
+          6,
+          10
+        ],
+        "set_flags": [
+          "ck_sbvl_survivor"
+        ],
+        "result": "Vẽ biểu đồ nội lực nhanh như chớp — môn lọc máu nay trở thành môn kéo GPA cho bạn!"
+      }
+    ]
+  },
+  {
+    "id": "ck_khuh_cnc_workshop",
+    "arc": "major_ck",
+    "major_tag": "CK",
+    "zone_id": "khu_h",
+    "hotspot_kind": "opportunity",
+    "category": "hoc_tap",
+    "title": "⚙️ [Cơ khí • Xưởng Khu H] Buổi thực hành bổ trợ In 3D Công nghiệp & Thiết kế Ngược!",
+    "weight": 32,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 5,
+      "require_majors": [
+        "CK"
+      ]
+    },
+    "description": "Xưởng Cơ khí Khu H vừa lắp thêm máy quét Laser 3D và máy in 3D nhựa kỹ thuật. {npc_advisor} mời sinh viên Cơ khí vào quét thử một cánh bơm bị hỏng để dựng lại mô hình CAD.",
+    "choices": [
+      {
+        "label": "Quét đám mây điểm 3D, dựng lại bề mặt CAD & in thử nguyên mẫu hoàn chỉnh! (0đ)",
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          12,
+          18
+        ],
+        "d_smarts": [
+          8,
+          12
+        ],
+        "d_stress": [
+          -6,
+          -1
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          9,
+          14
+        ],
+        "d_exp": [
+          16,
+          24
+        ],
+        "npc_bond": {
+          "advisor": 12
+        },
+        "set_flags": [
+          "ck_3d_print_pro"
+        ],
+        "result": "Mẫu in 3D khớp khít cụm lắp ghép — bạn làm chủ ngay công nghệ Thiết kế ngược hiện đại!"
+      }
+    ]
+  },
+  {
+    "id": "ck_khud_ansys_lab",
+    "arc": "major_ck",
+    "major_tag": "CK",
+    "zone_id": "khu_d",
+    "hotspot_kind": "secret",
+    "category": "hoc_tap",
+    "title": "🟣 [Cơ khí • Khu D] Phòng Thí nghiệm Mô phỏng ANSYS & Kéo thử mẫu thép!",
+    "weight": 30,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 5,
+      "require_majors": [
+        "CK"
+      ]
+    },
+    "description": "Tại phòng thí nghiệm cơ tính vật liệu Khu D, máy kéo nén thủy lực đang chuẩn bị phá hủy mẫu thép CT3 để đo giới hạn chảy và so sánh với mô phỏng Phần tử hữu hạn (ANSYS).",
+    "choices": [
+      {
+        "label": "Tham gia đo biểu đồ ứng suất - biến dạng & chạy tối ưu kết cấu giảm khối lượng 15% (0đ)",
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          11,
+          17
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          -6,
+          -1
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          18,
+          26
+        ],
+        "d_teachers": [
+          7,
+          12
+        ],
+        "result": "Kết quả mô phỏng ANSYS khớp thực nghiệm tới 97% — điểm cộng lớn cho Đồ án Tốt nghiệp!"
+      }
+    ]
+  }
+]

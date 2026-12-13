@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "m2d_khua_scholarship_board",
+    "zone_id": "khu_a",
+    "hotspot_kind": "opportunity",
+    "category": "hoc_tap",
+    "arc": "campus_2d",
+    "title": "🟡 [Bản đồ 2D • Khu A] Bảng tin Học bổng Doanh nghiệp mới dán!",
+    "weight": 18,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Đi ngang hành lang Khu A (Phòng CTSV), bạn tình cờ thấy thông báo suất học bổng hỗ trợ sinh viên DUT vừa dán chưa tới 1 tiếng, hạn nộp ngay trong chiều nay!",
+    "choices": [
+      {
+        "label": "Chạy vội in bảng điểm sv.dut.udn.vn nộp hồ sơ ngay trong chiều",
+        "d_health": [
+          -4,
+          -1
+        ],
+        "d_happiness": [
+          10,
+          16
+        ],
+        "d_stress": [
+          -4,
+          2
+        ],
+        "d_money": [
+          900000,
+          1600000
+        ],
+        "d_exp": [
+          8,
+          14
+        ],
+        "d_teachers": [
+          4,
+          8
+        ],
+        "set_flags": [
+          "m2d_khua_scholar"
+        ],
+        "result": "Nhờ nhanh chân nắm bắt thông tin tại Khu A, hồ sơ của bạn lọt thẳng vòng nhận hỗ trợ!"
+      },
+      {
+        "label": "Chụp ảnh bảng tin gửi lên group lớp cho {npc_roommate} nộp chung (0đ)",
+        "d_health": [
+          0,
+          2
+        ],
+        "d_happiness": [
+          8,
+          13
+        ],
+        "d_stress": [
+          -6,
+          -2
+        ],
+        "d_money": [
+          400000,
+          750000
+        ],
+        "d_friends": [
+          9,
+          14
+        ],
+        "npc_bond": {
+          "roommate": 12
+        },
+        "result": "Cả lớp khen bạn quá có tâm, bạn và {npc_roommate} cùng nhận được suất hỗ trợ nhỏ!"
+      }
+    ]
+  },
+  {
+    "id": "m2d_khul_rare_notes",
+    "zone_id": "khu_l",
+    "hotspot_kind": "opportunity",
+    "category": "hoc_tap",
+    "arc": "campus_2d",
+    "title": "🟡 [Bản đồ 2D • Khu L] Cuốn sổ giải đề 'bảo bối' bỏ quên ở Trung tâm Học liệu",
+    "weight": 18,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Ở dãy bàn tầng 3 Trung tâm Học liệu Khu L, bạn thấy một tập đề cương {subject} ghi chú cực kỳ chi tiết của đàn anh khóa trước kèm thông tin liên hệ ở trang đầu.",
+    "choices": [
+      {
+        "label": "Gửi lại quầy thủ thư & nhắn tin trả chủ nhân — được tặng luôn bản photo! (0đ)",
+        "d_health": [
+          0,
+          2
+        ],
+        "d_happiness": [
+          9,
+          14
+        ],
+        "d_smarts": [
+          6,
+          11
+        ],
+        "d_stress": [
+          -8,
+          -3
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          6,
+          11
+        ],
+        "d_exp": [
+          8,
+          13
+        ],
+        "npc_bond": {
+          "senior": 10
+        },
+        "result": "Đàn anh mừng rỡ vì tìm lại được sổ tay quý, gửi tặng luôn bạn full file PDF đề ôn!"
+      },
+      {
+        "label": "Ngồi đọc lướt 30 phút ghi chú công thức quan trọng rồi gửi quầy thủ thư (0đ)",
+        "d_health": [
+          -2,
+          1
+        ],
+        "d_happiness": [
+          5,
+          9
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -4,
+          0
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          6,
+          10
+        ],
+        "result": "Mấy mẹo bấm máy tính nhanh trong sổ giúp bạn tiết kiệm cả nửa tiếng làm bài thi!"
+      }
+    ]
+  },
+  {
+    "id": "m2d_khue_advisor_tip",
+    "zone_id": "khu_e",
+    "hotspot_kind": "opportunity",
+    "category": "hoc_tap",
+    "arc": "campus_2d",
+    "title": "🟡 [Bản đồ 2D • Khu E] Bắt gặp {npc_advisor} vừa ra khỏi phòng Bộ môn",
+    "weight": 18,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Đang đi qua cầu thang Khu E1/E2 thì bạn chạm mặt {npc_advisor} đang ôm chồng giáo trình mới in. Thầy/cô trông khá vui vẻ sau giờ họp bộ môn.",
+    "choices": [
+      {
+        "label": "Lễ phép phụ xách chồng tài liệu lên phòng & hỏi nhanh hướng ôn {subject} (0đ)",
+        "d_health": [
+          -2,
+          1
+        ],
+        "d_happiness": [
+          8,
+          13
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          -8,
+          -3
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          9,
+          15
+        ],
+        "d_exp": [
+          9,
+          15
+        ],
+        "npc_bond": {
+          "advisor": 14
+        },
+        "result": "{npc_advisor} khoanh ngay 3 chương trọng tâm nhất kỳ này và khen bạn nhanh nhẹn!"
+      }
+    ]
+  },
+  {
+    "id": "m2d_cantin_rumor",
+    "zone_id": "can_tin",
+    "hotspot_kind": "opportunity",
+    "category": "doi_song",
+    "arc": "campus_2d",
+    "title": "🟡 [Bản đồ 2D • Căn tin] Hội bàn tròn 'Tình báo đề thi' giờ giải lao",
+    "weight": 18,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Ngồi nghỉ giữa ca ở Căn tin Bách Khoa, bạn gặp nhóm đàn anh khóa trên gồm {npc_senior} đang bàn rôm rả về cấu trúc đề thi và mẹo bảo vệ PBL của khoa {major}.",
+    "choices": [
+      {
+        "label": "Mời bàn đàn anh mấy ly trà tắc ngồi nghe trọn bộ bí kíp",
+        "d_health": [
+          2,
+          5
+        ],
+        "d_happiness": [
+          10,
+          15
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -10,
+          -4
+        ],
+        "d_money": [
+          -60000,
+          -35000
+        ],
+        "d_friends": [
+          7,
+          12
+        ],
+        "d_exp": [
+          10,
+          16
+        ],
+        "npc_bond": {
+          "senior": 12
+        },
+        "result": "Nghe 20 phút ở căn tin bằng tự mò cả tuần — bạn nắm rõ từng câu hay bị gài bẫy!"
+      },
+      {
+        "label": "Ghé sang chào hỏi vui vẻ rồi quay lại lớp đúng giờ (0đ)",
+        "d_health": [
+          1,
+          4
+        ],
+        "d_happiness": [
+          6,
+          10
+        ],
+        "d_stress": [
+          -6,
+          -2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          5,
+          9
+        ],
+        "result": "Không khí căn tin náo nhiệt làm bạn tỉnh táo hẳn trước tiết học tiếp theo."
+      }
+    ]
+  },
+  {
+    "id": "m2d_hoitruongf_workshop",
+    "zone_id": "hoi_truong_f",
+    "hotspot_kind": "opportunity",
+    "category": "lam_them",
+    "arc": "campus_2d",
+    "title": "🟡 [Bản đồ 2D • Hội trường F] Tech Talk Doanh nghiệp tặng voucher & phỏng vấn nhanh",
+    "weight": 18,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Hội trường F đang mở cửa tự do buổi Tech Talk của các kỹ sư từ FPT Software & Bosch Đà Nẵng, có minigame hỏi đáp kỹ thuật tặng tiền mặt và quà công nghệ!",
+    "choices": [
+      {
+        "label": "Giơ tay trả lời câu hỏi kỹ thuật trên sân khấu Hội trường F (0đ)",
+        "d_health": [
+          -2,
+          1
+        ],
+        "d_happiness": [
+          12,
+          18
+        ],
+        "d_smarts": [
+          4,
+          8
+        ],
+        "d_stress": [
+          -6,
+          -1
+        ],
+        "d_money": [
+          300000,
+          600000
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "d_friends": [
+          5,
+          9
+        ],
+        "result": "Câu trả lời chuẩn chỉnh giúp bạn giật luôn phần thưởng minigame và lời khen từ diễn giả!"
+      },
+      {
+        "label": "Ngồi ghi chép xu hướng tuyển dụng ngành {major} rồi nhận quà check-in (0đ)",
+        "d_health": [
+          1,
+          3
+        ],
+        "d_happiness": [
+          6,
+          10
+        ],
+        "d_smarts": [
+          3,
+          6
+        ],
+        "d_stress": [
+          -4,
+          0
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          8,
+          13
+        ],
+        "result": "Bạn cập nhật thêm hàng loạt từ khóa công nghệ hot để đưa vào CV."
+      }
+    ]
+  },
+  {
+    "id": "m2d_gdtc_match",
+    "zone_id": "khoa_gdtc",
+    "hotspot_kind": "opportunity",
+    "category": "doi_song",
+    "arc": "campus_2d",
+    "title": "🟡 [Bản đồ 2D • Khoa GDTC] Kèo đá bóng giao hữu Khoa {major} thiếu đúng 1 người!",
+    "weight": 18,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Chiều mát trên sân cỏ Khoa Giáo dục Thể chất, đội bóng anh em cùng khoa đang thiếu đúng 1 chân chạy cánh và vẫy tay gọi bạn vào đá miễn phí!",
+    "choices": [
+      {
+        "label": "Xỏ giày vào sân cháy hết mình 60 phút (0đ)",
+        "d_health": [
+          10,
+          16
+        ],
+        "d_happiness": [
+          12,
+          19
+        ],
+        "d_stress": [
+          -18,
+          -10
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          9,
+          15
+        ],
+        "d_exp": [
+          4,
+          7
+        ],
+        "result": "Kiến tạo 1 bàn đẹp mắt! Cả đội hò reo ăn mừng, mọi căng thẳng bài vở bay sạch!"
+      }
+    ]
+  },
+  {
+    "id": "m2d_congchinh_jobflyer",
+    "zone_id": "cong_chinh",
+    "hotspot_kind": "opportunity",
+    "category": "lam_them",
+    "arc": "campus_2d",
+    "title": "🟡 [Bản đồ 2D • Cổng chính 54 NLB] Kèo cộng tác viên sự kiện cuối tuần lương tươi",
+    "weight": 18,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Ngay cổng chính 54 Nguyễn Lương Bằng, một nhóm cựu sinh viên đang tuyển gấp cộng tác viên hỗ trợ setup âm thanh/ánh sáng cho hội chợ công nghệ cuối tuần ở trung tâm Đà Nẵng.",
+    "choices": [
+      {
+        "label": "Nhận lịch làm 1 ngày Chủ nhật — nhận tiền mặt nóng hổi cuối ca (0đ)",
+        "d_health": [
+          -9,
+          -4
+        ],
+        "d_happiness": [
+          6,
+          11
+        ],
+        "d_stress": [
+          2,
+          6
+        ],
+        "d_money": [
+          750000,
+          1250000
+        ],
+        "d_exp": [
+          9,
+          15
+        ],
+        "d_friends": [
+          5,
+          9
+        ],
+        "result": "Làm việc chuyên nghiệp gọn gàng nên anh phụ trách thưởng thêm tiền xăng xe!"
+      },
+      {
+        "label": "Giới thiệu cho {npc_roommate} đi làm kiếm thêm (0đ)",
+        "d_health": [
+          2,
+          5
+        ],
+        "d_happiness": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -5,
+          -1
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          6,
+          10
+        ],
+        "npc_bond": {
+          "roommate": 14
+        },
+        "result": "{npc_roommate} cảm ơn rối rít và hứa cuối tuần khao bạn bữa ăn ngon!"
+      }
+    ]
+  },
+  {
+    "id": "m2d_khuc_circuit_trouble",
+    "zone_id": "khu_c",
+    "hotspot_kind": "trouble",
+    "category": "hoc_tap",
+    "arc": "campus_2d",
+    "title": "🔴 [Bản đồ 2D • Khu C] Cầu chì máy đo Oscilloscope đứt ngay ca thực hành!",
+    "weight": 17,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Trong phòng thí nghiệm Khu C, bộ thiết bị đo bàn bên bất ngờ mất nguồn giữa lúc chấm bài. {npc_teammate} lo lắng sợ cả tổ bị trừ điểm thực hành.",
+    "choices": [
+      {
+        "label": "Tự tay kiểm tra cầu chì & hiệu chỉnh lại dây đo trước khi báo kỹ thuật viên (0đ)",
+        "d_health": [
+          -4,
+          -1
+        ],
+        "d_happiness": [
+          7,
+          13
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          2,
+          7
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          8,
+          13
+        ],
+        "d_exp": [
+          12,
+          18
+        ],
+        "npc_bond": {
+          "teammate": 12
+        },
+        "result": "Phát hiện đúng lỗi lỏng giắc cắm — thầy phụ trách phòng Lab khen tay nghề xử lý sự cố chuẩn kỹ sư!"
+      },
+      {
+        "label": "Báo ngay kỹ thuật viên đổi máy dự phòng để kịp hoàn thành bài đo (0đ)",
+        "d_health": [
+          -2,
+          1
+        ],
+        "d_happiness": [
+          2,
+          6
+        ],
+        "d_smarts": [
+          3,
+          6
+        ],
+        "d_stress": [
+          -2,
+          3
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          6,
+          10
+        ],
+        "result": "Xử lý an toàn đúng quy trình phòng thí nghiệm, cả tổ nộp báo cáo đúng giờ."
+      }
+    ]
+  },
+  {
+    "id": "m2d_khuf_popquiz",
+    "zone_id": "khu_f",
+    "hotspot_kind": "trouble",
+    "category": "hoc_tap",
+    "arc": "campus_2d",
+    "title": "🔴 [Bản đồ 2D • Khu F] Kiểm tra đột xuất 15 phút ngay tầng 5 Khu F!",
+    "weight": 17,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Vừa leo hết 5 tầng cầu thang Khu F thở chưa ra hơi thì giảng viên tuyên bố: 'Cất tài liệu, lấy giấy làm bài kiểm tra lấy điểm cộng {subject}!'",
+    "choices": [
+      {
+        "label": "Giữ cái đầu lạnh, vận dụng toàn bộ kiến thức đã tích lũy giải nhanh (0đ)",
+        "d_health": [
+          -5,
+          -2
+        ],
+        "d_happiness": [
+          5,
+          11
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          4,
+          9
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_gpa": [
+          0.04,
+          0.1
+        ],
+        "d_teachers": [
+          5,
+          9
+        ],
+        "d_exp": [
+          7,
+          12
+        ],
+        "result": "Bình tĩnh xử lý gọn 2/2 câu — giảng viên cộng thẳng điểm chuyên cần vào cột giữa kỳ!"
+      },
+      {
+        "label": "Viết chắc phần cơ bản để giữ an toàn, không đánh liều đoán bừa (0đ)",
+        "d_health": [
+          -2,
+          0
+        ],
+        "d_happiness": [
+          0,
+          4
+        ],
+        "d_smarts": [
+          2,
+          5
+        ],
+        "d_stress": [
+          1,
+          5
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_gpa": [
+          0.01,
+          0.04
+        ],
+        "result": "Điểm vừa đủ an toàn, nhắc bạn kỳ này phải ôn đều mỗi tuần."
+      }
+    ]
+  },
+  {
+    "id": "m2d_khuh_workshop_heat",
+    "zone_id": "khu_h",
+    "hotspot_kind": "trouble",
+    "category": "doi_song",
+    "arc": "campus_2d",
+    "title": "🔴 [Bản đồ 2D • Khu H / Xưởng] Ca thực tập xưởng trưa nắng gắt 38°C!",
+    "weight": 16,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Mái tôn Xưởng thực hành Khu H hắt hơi nóng hầm hập giữa trưa Đà Nẵng. Nhiều bạn trong nhóm bắt đầu đuối sức khi sản phẩm còn dở dang.",
+    "choices": [
+      {
+        "label": "Chạy nhanh ra căn tin mua nước điện giải cho cả tổ rồi chiến tiếp",
+        "d_health": [
+          1,
+          5
+        ],
+        "d_happiness": [
+          9,
+          15
+        ],
+        "d_smarts": [
+          4,
+          7
+        ],
+        "d_stress": [
+          -6,
+          -1
+        ],
+        "d_money": [
+          -75000,
+          -45000
+        ],
+        "d_friends": [
+          9,
+          15
+        ],
+        "d_exp": [
+          8,
+          13
+        ],
+        "result": "Nước mát cứu cả tổ khỏi say nắng — sản phẩm hoàn thiện đẹp xuất sắc!"
+      },
+      {
+        "label": "Xin thầy nghỉ giải lao 10 phút dưới bóng cây rồi tăng tốc hoàn thành (0đ)",
+        "d_health": [
+          -3,
+          1
+        ],
+        "d_happiness": [
+          4,
+          8
+        ],
+        "d_smarts": [
+          3,
+          6
+        ],
+        "d_stress": [
+          -4,
+          1
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          6,
+          10
+        ],
+        "result": "Phân bổ sức hợp lý giúp cả nhóm về đích an toàn mà không tốn đồng nào."
+      }
+    ]
+  },
+  {
+    "id": "m2d_khub_projector_crash",
+    "zone_id": "khu_b",
+    "hotspot_kind": "trouble",
+    "category": "hoc_tap",
+    "arc": "campus_2d",
+    "title": "🔴 [Bản đồ 2D • Khu B] Máy chiếu giảng đường chập chờn ngay trước giờ thuyết trình!",
+    "weight": 16,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Phòng học Khu B chuẩn bị tới lượt nhóm bạn thuyết trình môn {subject} thì cáp HDMI chập chờn, màn chiếu cứ chớp xanh liên tục!",
+    "choices": [
+      {
+        "label": "Bình tĩnh mượn cáp dự phòng & trình bày chay sơ đồ trên bảng phấn cực tự tin (0đ)",
+        "d_health": [
+          -3,
+          0
+        ],
+        "d_happiness": [
+          9,
+          15
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -2,
+          4
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          8,
+          14
+        ],
+        "d_exp": [
+          10,
+          16
+        ],
+        "result": "Giảng viên cực kỳ ấn tượng vì bạn làm chủ nội dung mà không cần phụ thuộc vào slide!"
+      }
+    ]
+  },
+  {
+    "id": "m2d_congphuc_rain_flood",
+    "zone_id": "cong_phu_c",
+    "hotspot_kind": "trouble",
+    "category": "doi_song",
+    "arc": "campus_2d",
+    "weather_tags": [
+      "rain",
+      "storm"
+    ],
+    "title": "🔴 [Bản đồ 2D • Cổng phụ C] Mưa trút ngập đoạn đường Ngô Sĩ Liên!",
+    "weight": 18,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Cơn mưa miền Trung trút xuống đột ngột khiến lối ra Cổng phụ C nối sang khu trọ Ngô Sĩ Liên ngập sâu nửa bánh xe. Mấy bạn đi xe số đang loay hoay dắt bộ.",
+    "choices": [
+      {
+        "label": "Xắn quần phụ đẩy xe cùng mấy bạn sinh viên rồi trú mưa đợi nước rút (0đ)",
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          10,
+          16
+        ],
+        "d_stress": [
+          -8,
+          -3
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          10,
+          16
+        ],
+        "d_exp": [
+          5,
+          9
+        ],
+        "result": "Cả nhóm ướt nhẹ nhưng cười vang giữa mưa — quen thêm ngay mấy anh em cùng xóm trọ!"
+      },
+      {
+        "label": "Quay lại sảnh Khu C ngồi ôn bài đợi 30 phút nước rút rồi về khô ráo (0đ)",
+        "d_health": [
+          2,
+          5
+        ],
+        "d_happiness": [
+          4,
+          8
+        ],
+        "d_smarts": [
+          4,
+          7
+        ],
+        "d_stress": [
+          -5,
+          -1
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "result": "Quyết định thông minh: vừa giữ sức khỏe vừa ôn thêm được 2 dạng bài tập."
+      }
+    ]
+  },
+  {
+    "id": "m2d_khud_machine_check",
+    "zone_id": "khu_d",
+    "hotspot_kind": "trouble",
+    "category": "hoc_tap",
+    "arc": "campus_2d",
+    "title": "🔴 [Bản đồ 2D • Khu D] Lệch thông số mô hình thực nghiệm sát giờ nộp!",
+    "weight": 16,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Kết quả đo tại phòng thí nghiệm Khu D bị sai số tới 18% so với lý thuyết. Nếu nộp thẳng bảng số liệu này chắc chắn sẽ bị giảng viên hỏi xoáy.",
+    "choices": [
+      {
+        "label": "Ở lại đo lại cẩn thận thêm 2 lần & phân tích rõ nguyên nhân sai số (0đ)",
+        "d_health": [
+          -7,
+          -3
+        ],
+        "d_happiness": [
+          6,
+          12
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          3,
+          8
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          8,
+          13
+        ],
+        "d_exp": [
+          12,
+          18
+        ],
+        "result": "Sai số giảm xuống dưới 3%! Thầy khen tư duy thực nghiệm chuẩn kỹ sư Bách Khoa!"
+      }
+    ]
+  },
+  {
+    "id": "m2d_nhas_night_lab",
+    "zone_id": "nha_s",
+    "hotspot_kind": "secret",
+    "night_only": true,
+    "category": "hoc_tap",
+    "arc": "campus_2d",
+    "title": "🟣 [Bản đồ 2D • Đêm Tòa Nhà S] Phòng Lab sáng đèn lúc 21h — Thử nghiệm bí mật!",
+    "weight": 22,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Buổi tối Tòa Nhà S lên đèn lung linh giữa khuôn viên DUT. Nhóm nghiên cứu của {npc_advisor} vẫn đang chạy thử hệ thống AI / Robot trên tầng cao và mời bạn vào xem thử nghiệm!",
+    "choices": [
+      {
+        "label": "Vào phụ nhóm chạy test & đặt câu hỏi chuyên sâu tới 22h (0đ)",
+        "d_health": [
+          -6,
+          -2
+        ],
+        "d_happiness": [
+          11,
+          17
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          -4,
+          2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          10,
+          16
+        ],
+        "d_exp": [
+          18,
+          28
+        ],
+        "npc_bond": {
+          "advisor": 15
+        },
+        "set_flags": [
+          "m2d_night_lab_secret"
+        ],
+        "result": "Bạn được tận mắt thấy dự án lõi của khoa — {npc_advisor} ghi tên bạn vào danh sách ưu tiên đề tài!"
+      }
+    ]
+  },
+  {
+    "id": "m2d_ktx_midnight_stories",
+    "zone_id": "ktx",
+    "hotspot_kind": "secret",
+    "night_only": true,
+    "category": "doi_song",
+    "arc": "campus_2d",
+    "title": "🟣 [Bản đồ 2D • Đêm Ký túc xá] Đêm kể chuyện & ăn khuya ban công KTX!",
+    "weight": 22,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Ánh đèn vàng Ký túc xá Ngô Sĩ Liên tỏa sáng trong đêm mát gió biển. {npc_roommate} cùng đám bạn phòng bên bày bắp nướng, trà đá và đàn guitar trên ban công.",
+    "choices": [
+      {
+        "label": "Góp vui vài câu hát & tâm sự chuyện đời sinh viên Bách Khoa (0đ)",
+        "d_health": [
+          3,
+          7
+        ],
+        "d_happiness": [
+          15,
+          23
+        ],
+        "d_stress": [
+          -22,
+          -13
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_friends": [
+          10,
+          16
+        ],
+        "npc_bond": {
+          "roommate": 15
+        },
+        "result": "Một đêm KTX đúng nghĩa thanh xuân — sáng mai dậy năng lượng đầy ắp 100%!"
+      }
+    ]
+  },
+  {
+    "id": "m2d_congphub_24h_cafe",
+    "zone_id": "cong_phu_b",
+    "hotspot_kind": "secret",
+    "night_only": true,
+    "category": "lam_them",
+    "arc": "campus_2d",
+    "title": "🟣 [Bản đồ 2D • Đêm Cổng phụ B] Quán cà phê 24h & Kèo cứu bug cho khách gấp!",
+    "weight": 22,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Đêm khuya phố sinh viên Cổng phụ B Ngô Sĩ Liên vẫn rực sáng đèn quán ăn khuya và cà phê chạy deadline 24h. Bạn tình cờ gặp {npc_senior} đang cần người phụ gấp 2 tiếng fix lỗi giao diện/bản vẽ.",
+    "choices": [
+      {
+        "label": "Gọi ly bạc xỉu ngồi gánh phụ {npc_senior} 2 tiếng kiếm tiền tươi",
+        "d_health": [
+          -8,
+          -4
+        ],
+        "d_happiness": [
+          9,
+          15
+        ],
+        "d_smarts": [
+          4,
+          8
+        ],
+        "d_stress": [
+          2,
+          6
+        ],
+        "d_money": [
+          650000,
+          1100000
+        ],
+        "d_exp": [
+          12,
+          18
+        ],
+        "npc_bond": {
+          "senior": 14
+        },
+        "result": "Vừa nhâm nhi cà phê đêm Hòa Khánh vừa chốt xong task gọn lẹ, tiền về tài khoản ngay trong đêm!"
+      }
+    ]
+  },
+  {
+    "id": "m2d_ued_evening_breeze",
+    "zone_id": "cong_ued",
+    "hotspot_kind": "secret",
+    "category": "tinh_cam",
+    "arc": "campus_2d",
+    "title": "🟣 [Bản đồ 2D • Phố DUT ↔ UED] Dạo bộ hoàng hôn giữa hai cổng trường sát vách!",
+    "weight": 22,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "Ánh đèn đường nối từ cổng 54 Nguyễn Lương Bằng sang 459 Tôn Đức Thắng (UED) lên đèn dịu mắt. Không khí sinh viên hai trường tan ca chiều cực kỳ nhộn nhịp và nên thơ.",
+    "choices": [
+      {
+        "label": "💖 Ghé quán trà tắc vỉa hè giao lưu cùng sinh viên UED & ngắm phố lên đèn",
+        "d_health": [
+          3,
+          6
+        ],
+        "d_happiness": [
+          15,
+          23
+        ],
+        "d_smarts": [
+          3,
+          6
+        ],
+        "d_stress": [
+          -20,
+          -12
+        ],
+        "d_money": [
+          -65000,
+          -35000
+        ],
+        "d_romance": [
+          15,
+          23
+        ],
+        "d_exp": [
+          5,
+          9
+        ],
+        "set_partner_school": "Đại học Sư phạm - ĐH Đà Nẵng (UED)",
+        "result": "Gió chiều Hòa Khánh và câu chuyện nối dài giữa kỹ sư tương lai DUT cùng sinh viên Sư phạm UED!"
+      },
+      {
+        "label": "Dạo bộ hóng gió miễn phí, chụp vài tấm ảnh hoàng hôn Đà Nẵng (0đ)",
+        "d_health": [
+          4,
+          8
+        ],
+        "d_happiness": [
+          11,
+          17
+        ],
+        "d_stress": [
+          -16,
+          -9
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_romance": [
+          8,
+          14
+        ],
+        "result": "Tâm trạng thư thái nhẹ nhàng, mọi áp lực học tập dịu hẳn xuống."
+      }
+    ]
+  },
+  {
+    "id": "m2d_khul_secret_rooftop",
+    "zone_id": "khu_l",
+    "hotspot_kind": "secret",
+    "night_only": true,
+    "category": "hoc_tap",
+    "arc": "campus_2d",
+    "title": "🟣 [Bản đồ 2D • Đêm Khu L] Phiên ôn thi 'Giờ Vàng' trước lúc Học liệu đóng cửa",
+    "weight": 20,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5
+    },
+    "description": "20h30, tầng cao Trung tâm Học liệu Khu L chỉ còn lác đác những chiến binh chăm chỉ nhất DUT. Nhìn ra sân trường lên đèn vàng ấm áp khiến đầu óc bạn tập trung lạ thường!",
+    "choices": [
+      {
+        "label": "Tận dụng 90 phút vàng hoàn thành xuất sắc đề cương {subject} (0đ)",
+        "d_health": [
+          -3,
+          1
+        ],
+        "d_happiness": [
+          9,
+          15
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          -10,
+          -4
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_gpa": [
+          0.04,
+          0.09
+        ],
+        "d_exp": [
+          10,
+          16
+        ],
+        "result": "Đạt trạng thái Flow đỉnh cao — một buổi tối tập trung bằng cả tuần học lơ mơ!"
+      }
+    ]
+  }
+]

@@ -1,0 +1,716 @@
+[
+  {
+    "id": "xddd_arc_s1",
+    "arc": "arc_xddd_storm_tower",
+    "arc_id": "arc_xddd_storm_tower",
+    "arc_stage": 1,
+    "arc_total": 3,
+    "major_tag": "XDDD",
+    "category": "hoc_tap",
+    "title": "🏗️ [Chiến dịch Xây dựng 1/3] Thực tập Trắc địa nắng 38°C — Lệch 2cm phải đo lại cả sân trường!",
+    "weight": 44,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 3,
+      "require_majors": [
+        "XDDD"
+      ],
+      "forbid_flags": [
+        "xddd_arc_s1_done"
+      ]
+    },
+    "description": "Nắng Hòa Khánh chang chang trên sân Khu A! Bạn và {npc_teammate} ({npc_teammate_trait}) đội mũ tai bèo vác máy kinh vĩ và mia đo khép vòng cao độ toàn khuôn viên. Tới trạm cuối cùng phát hiện sai số khép góc vượt ngưỡng cho phép!",
+    "choices": [
+      {
+        "label": "Kiên trì cân bọt thủy lại từ trạm 1 dưới nắng gắt để sai số về dưới 2mm! (0đ)",
+        "d_health": [
+          -8,
+          -4
+        ],
+        "d_happiness": [
+          9,
+          15
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          3,
+          8
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          9,
+          15
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "npc_bond": {
+          "teammate": 12,
+          "advisor": 10
+        },
+        "set_flags": [
+          "xddd_arc_s1_done",
+          "xddd_survey_exact"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "xddd_arc_s2"
+          }
+        ],
+        "result": "Bảng số liệu khép vòng chuẩn không lệch một ly! Thầy khen tổ bạn làm việc chuẩn tác phong kỹ sư trắc địa!"
+      },
+      {
+        "label": "Mua nước mía mát lạnh cho cả tổ nghỉ 15 phút rồi rà soát đúng trạm bị lệch",
+        "d_health": [
+          -3,
+          1
+        ],
+        "d_happiness": [
+          9,
+          14
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -4,
+          1
+        ],
+        "d_money": [
+          -75000,
+          -40000
+        ],
+        "d_friends": [
+          9,
+          14
+        ],
+        "d_exp": [
+          10,
+          16
+        ],
+        "npc_bond": {
+          "teammate": 10
+        },
+        "set_flags": [
+          "xddd_arc_s1_done"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "xddd_arc_s2"
+          }
+        ],
+        "result": "Tinh thần cả tổ phấn chấn trở lại, khoanh trúng ngay trạm đọc nhầm vạch mia và hoàn thành đúng giờ!"
+      }
+    ]
+  },
+  {
+    "id": "xddd_arc_s2",
+    "arc": "arc_xddd_storm_tower",
+    "arc_id": "arc_xddd_storm_tower",
+    "arc_stage": 2,
+    "arc_total": 3,
+    "major_tag": "XDDD",
+    "category": "hoc_tap",
+    "butterfly": true,
+    "title": "🏗️ [Chiến dịch Xây dựng 2/3] Bão Đồ án BTCT & Mô hình ETABS/BIM Revit xuyên đêm!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "XDDD"
+      ],
+      "require_flags": [
+        "xddd_arc_s1_done"
+      ]
+    },
+    "description": "2 giờ sáng tại quán cà phê 24h Hòa Khánh! Cả nhóm đang chạy tổ hợp tải trọng gió bão miền Trung cho khung nhà cao tầng 15 tầng trên ETABS — nhưng chuyển vị đỉnh vượt giới hạn và cột tầng 1 bị báo đỏ hàm lượng thép!",
+    "choices": [
+      {
+        "label": "★ [Tư Duy Kết Cấu Vững] Bổ sung vách cứng lõi thang máy & kiểm tra đồng bộ mô hình BIM Revit! (0đ)",
+        "require_flags": [
+          "xddd_survey_exact"
+        ],
+        "d_health": [
+          -7,
+          -3
+        ],
+        "d_happiness": [
+          15,
+          22
+        ],
+        "d_smarts": [
+          9,
+          14
+        ],
+        "d_stress": [
+          -4,
+          2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          11,
+          17
+        ],
+        "d_exp": [
+          20,
+          30
+        ],
+        "npc_bond": {
+          "advisor": 14,
+          "teammate": 14
+        },
+        "set_flags": [
+          "xddd_arc_s2_done",
+          "xddd_bim_ready"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "xddd_arc_s3"
+          }
+        ],
+        "result": "Chuyển vị đỉnh giảm mạnh về ngưỡng an toàn, bản vẽ thép xuất từ Revit sắc nét — {npc_advisor} chấm thẳng nhóm vào đợt thực tập công trường lớn!"
+      },
+      {
+        "label": "Tăng tiết diện cột tầng trệt & in bộ bản vẽ A1 sắc nét tại đường Ngô Sĩ Liên",
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          8,
+          13
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          2,
+          7
+        ],
+        "d_money": [
+          -180000,
+          -100000
+        ],
+        "d_teachers": [
+          7,
+          11
+        ],
+        "d_exp": [
+          14,
+          20
+        ],
+        "npc_bond": {
+          "advisor": 8
+        },
+        "set_flags": [
+          "xddd_arc_s2_done",
+          "xddd_bim_ready"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "xddd_arc_s3"
+          }
+        ],
+        "result": "Bộ bản vẽ thép sàn - dầm - cột phẳng phiu chuẩn TCVN, thông bài nhẹ nhàng!"
+      },
+      {
+        "label": "Rà soát lại hệ số tải gió động & xuất bảng tính Excel thuyết minh chặt chẽ (0đ)",
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          4,
+          9
+        ],
+        "d_smarts": [
+          5,
+          8
+        ],
+        "d_stress": [
+          1,
+          5
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          10,
+          15
+        ],
+        "set_flags": [
+          "xddd_arc_s2_done"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 3,
+            "storylet_id": "xddd_arc_s3"
+          }
+        ],
+        "result": "Hóa ra nhập dư tải tường ngăn — sửa lại là khung đạt chuẩn chịu lực an toàn!"
+      }
+    ]
+  },
+  {
+    "id": "xddd_arc_s3",
+    "arc": "arc_xddd_storm_tower",
+    "arc_id": "arc_xddd_storm_tower",
+    "arc_stage": 3,
+    "arc_total": 3,
+    "major_tag": "XDDD",
+    "category": "hoc_tap",
+    "butterfly": true,
+    "title": "🏗️ [Chiến dịch Xây dựng 3/3 — Chung kết] Công trường Tòa nhà ven biển Mỹ Khê — Nghiệm thu cốt thép trước bão!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "XDDD"
+      ],
+      "require_flags": [
+        "xddd_arc_s2_done"
+      ]
+    },
+    "description": "Đội mũ bảo hộ xuống công trường tòa nhà ven biển Mỹ Khê (Đà Nẵng) cùng Chỉ huy trưởng! Sàn tầng 12 chuẩn bị đổ bê tông trước khi áp thấp nhiệt đới vào bờ — bạn được giao kiểm tra nghiệm thu nối chồng thép dầm chính và biện pháp chống bão.",
+    "choices": [
+      {
+        "label": "★ [Bản Lĩnh Chỉ Huy Trưởng] Soi mô hình BIM 3D trên tablet phát hiện ngay vị trí thiếu thép đai nút khung! (0đ)",
+        "require_flags": [
+          "xddd_bim_ready"
+        ],
+        "d_health": [
+          -5,
+          -1
+        ],
+        "d_happiness": [
+          19,
+          27
+        ],
+        "d_smarts": [
+          9,
+          14
+        ],
+        "d_stress": [
+          -16,
+          -8
+        ],
+        "d_money": [
+          1800000,
+          3000000
+        ],
+        "d_gpa": [
+          0.14,
+          0.24
+        ],
+        "d_teachers": [
+          13,
+          19
+        ],
+        "d_exp": [
+          28,
+          42
+        ],
+        "d_credits": [
+          3,
+          3
+        ],
+        "npc_bond": {
+          "advisor": 16,
+          "teammate": 14
+        },
+        "set_flags": [
+          "xddd_storm_commander",
+          "xddd_arc_s3_done"
+        ],
+        "result": "Phát hiện kịp lỗi thi công nút khung trước khi đổ bê tông! Chỉ huy trưởng khen ngợi hết lời, ký nhận thực tập Xuất sắc kèm thưởng nóng & +3 TC!"
+      },
+      {
+        "label": "Kiểm tra cẩn thận chiều dày lớp bê tông bảo vệ & lập biên bản nghiệm thu chuẩn quy trình (0đ)",
+        "d_health": [
+          -1,
+          3
+        ],
+        "d_happiness": [
+          12,
+          18
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          -10,
+          -4
+        ],
+        "d_money": [
+          750000,
+          1250000
+        ],
+        "d_gpa": [
+          0.08,
+          0.14
+        ],
+        "d_teachers": [
+          8,
+          13
+        ],
+        "d_exp": [
+          18,
+          26
+        ],
+        "d_credits": [
+          2,
+          2
+        ],
+        "npc_bond": {
+          "advisor": 10
+        },
+        "set_flags": [
+          "xddd_storm_commander",
+          "xddd_arc_s3_done"
+        ],
+        "result": "Ca đổ bê tông diễn ra an toàn tuyệt đối trước giờ gió bão về — bạn nhận điểm Giỏi & +2 TC!"
+      }
+    ]
+  },
+  {
+    "id": "xddd_concrete_crush_lab",
+    "arc": "major_xddd",
+    "major_tag": "XDDD",
+    "category": "hoc_tap",
+    "title": "🧱 Nén mẫu bê tông tại Lab Khu C — Khối lập phương vỡ sớm chưa đạt mác!",
+    "weight": 36,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 4,
+      "require_majors": [
+        "XDDD"
+      ],
+      "forbid_flags": [
+        "xddd_concrete_pro"
+      ]
+    },
+    "description": "Trong ca thí nghiệm Vật liệu xây dựng tại Khu C, mẫu bê tông nhóm bạn đúc bị rỗ tổ ong nhẹ ở góc nên khi máy thủy lực nén tới 22 MPa đã xuất hiện vết nứt chéo sớm hơn dự kiến!",
+    "choices": [
+      {
+        "label": "Tính lại tỉ lệ Nước/Xi măng, đầm dùi kỹ hơn & đúc lại mẻ mẫu chuẩn mác B25 (0đ)",
+        "d_health": [
+          -6,
+          -2
+        ],
+        "d_happiness": [
+          10,
+          16
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          2,
+          7
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          9,
+          15
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "npc_bond": {
+          "advisor": 10
+        },
+        "set_flags": [
+          "xddd_concrete_pro"
+        ],
+        "schedule_delayed": [
+          {
+            "delay_turns": 4,
+            "storylet_id": "xddd_bf_bim_freelance"
+          }
+        ],
+        "result": "Mẻ mẫu thứ hai chịu tải vượt chuẩn B25 ngon ơ! Thầy khen bạn nắm cực chắc cấp phối bê tông."
+      },
+      {
+        "label": "Phân tích rõ ảnh hưởng độ sụt & quá trình bảo dưỡng ẩm vào báo cáo thí nghiệm (0đ)",
+        "d_health": [
+          -2,
+          1
+        ],
+        "d_happiness": [
+          5,
+          10
+        ],
+        "d_smarts": [
+          5,
+          9
+        ],
+        "d_stress": [
+          -2,
+          3
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          10,
+          15
+        ],
+        "set_flags": [
+          "xddd_concrete_pro"
+        ],
+        "result": "Nhờ giải thích đúng nguyên nhân khoa học, báo cáo của nhóm vẫn đạt điểm cao!"
+      }
+    ]
+  },
+  {
+    "id": "xddd_bf_bim_freelance",
+    "arc": "major_xddd",
+    "major_tag": "XDDD",
+    "category": "lam_them",
+    "butterfly": true,
+    "title": "🦋 Kèo bóc tách khối lượng & dựng mô hình BIM Revit cho Công ty Xây dựng Đà Nẵng!",
+    "weight": 0,
+    "once_only": true,
+    "conditions": {
+      "require_majors": [
+        "XDDD"
+      ],
+      "require_flags": [
+        "xddd_concrete_pro"
+      ]
+    },
+    "description": "Hiệu ứng cánh bướm! Đàn anh {npc_senior} ở công ty tư vấn thiết kế quận Hải Châu cần sinh viên Xây dựng DUT vững kết cấu và Revit phụ dựng mô hình BIM 3D + bóc tách khối lượng thép cho dự án khách sạn ven sông Hàn!",
+    "choices": [
+      {
+        "label": "Nhận job dựng BIM Revit & xuất bảng dự toán chuẩn định mức — thu nhập cực đậm! (0đ)",
+        "d_health": [
+          -8,
+          -4
+        ],
+        "d_happiness": [
+          14,
+          21
+        ],
+        "d_smarts": [
+          6,
+          10
+        ],
+        "d_stress": [
+          3,
+          8
+        ],
+        "d_money": [
+          2100000,
+          3300000
+        ],
+        "d_exp": [
+          24,
+          34
+        ],
+        "npc_bond": {
+          "senior": 14
+        },
+        "set_flags": [
+          "xddd_bim_freelancer"
+        ],
+        "result": "Mô hình BIM không một lỗi xung đột MEP - Kết cấu! Công ty thanh toán đủ và mời bạn làm cộng tác viên dài hạn!"
+      }
+    ]
+  },
+  {
+    "id": "xddd_structural_mechanics",
+    "arc": "major_xddd",
+    "major_tag": "XDDD",
+    "category": "hoc_tap",
+    "title": "📏 Đêm chiến đấu Cơ Học Kết Cấu — Biểu đồ Mô-men khung siêu tĩnh bậc 3!",
+    "weight": 34,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 4,
+      "require_majors": [
+        "XDDD"
+      ]
+    },
+    "description": "Giấy nháp chất cao như núi! Học phần Cơ học kết cấu & Sức bền vật liệu đòi hỏi nhân biểu đồ Vereshchagin không sai một dấu cộng trừ giữa hàng chục ẩn số phương pháp lực.",
+    "choices": [
+      {
+        "label": "Luyện nhuần nhuyễn phương pháp chuyển vị & kiểm tra chéo bằng SAP2000 (0đ)",
+        "d_health": [
+          -6,
+          -2
+        ],
+        "d_happiness": [
+          9,
+          15
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          -4,
+          2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_gpa": [
+          0.06,
+          0.12
+        ],
+        "d_exp": [
+          14,
+          22
+        ],
+        "d_teachers": [
+          6,
+          10
+        ],
+        "set_flags": [
+          "xddd_mechanics_ace"
+        ],
+        "result": "Nhìn khung siêu tĩnh là nhẩm ra ngay hình dạng biểu đồ mô-men — tự tin gánh điểm GPA!"
+      }
+    ]
+  },
+  {
+    "id": "xddd_khuf_a1_review",
+    "arc": "major_xddd",
+    "major_tag": "XDDD",
+    "zone_id": "khu_f",
+    "hotspot_kind": "opportunity",
+    "category": "hoc_tap",
+    "title": "🏗️ [Xây dựng • Hành lang Khu F] Xếp hàng treo bản vẽ khổ A1 chờ thầy duyệt Đồ án Kiến trúc!",
+    "weight": 32,
+    "once_only": true,
+    "conditions": {
+      "min_year": 1,
+      "max_year": 5,
+      "require_majors": [
+        "XDDD"
+      ]
+    },
+    "description": "Hành lang tầng 3 Khu F kín đặc sinh viên Xây dựng ôm ống đựng giấy A1! Hôm nay thầy hướng dẫn thông bài sớm hơn thường lệ — đây là cơ hội vàng để xin thầy góp ý mặt bằng cầu thang & kết cấu mái.",
+    "choices": [
+      {
+        "label": "Tranh thủ vào thông bài lượt đầu, ghi chép từng nét bút đỏ thầy sửa trực tiếp (0đ)",
+        "d_health": [
+          -4,
+          0
+        ],
+        "d_happiness": [
+          11,
+          17
+        ],
+        "d_smarts": [
+          7,
+          12
+        ],
+        "d_stress": [
+          -8,
+          -2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_teachers": [
+          9,
+          15
+        ],
+        "d_exp": [
+          15,
+          23
+        ],
+        "npc_bond": {
+          "advisor": 12
+        },
+        "result": "Sửa kịp 2 lỗi mặt cắt ngay từ giữa kỳ, đỡ phải thức trắng in lại bản vẽ phút chót!"
+      }
+    ]
+  },
+  {
+    "id": "xddd_khua_geodesy_spot",
+    "arc": "major_xddd",
+    "major_tag": "XDDD",
+    "zone_id": "khu_a",
+    "hotspot_kind": "secret",
+    "category": "hoc_tap",
+    "title": "🟣 [Xây dựng • Sân Khu A] Thử nghiệm Máy toàn đạc điện tử & Flycam khảo sát địa hình 3D!",
+    "weight": 30,
+    "once_only": true,
+    "conditions": {
+      "min_year": 2,
+      "max_year": 5,
+      "require_majors": [
+        "XDDD"
+      ]
+    },
+    "description": "Trước sảnh Khu A, nhóm nghiên cứu Khoa Xây dựng đang bay thử Flycam khảo sát UAV kết hợp máy toàn đạc điện tử dựng bản đồ số 3D khuôn viên DUT.",
+    "choices": [
+      {
+        "label": "Xin tham gia hiệu chỉnh mốc tọa độ & ghép ảnh UAV lên mô hình địa hình số! (0đ)",
+        "d_health": [
+          -3,
+          1
+        ],
+        "d_happiness": [
+          13,
+          19
+        ],
+        "d_smarts": [
+          8,
+          13
+        ],
+        "d_stress": [
+          -8,
+          -2
+        ],
+        "d_money": [
+          0,
+          0
+        ],
+        "d_exp": [
+          18,
+          28
+        ],
+        "d_teachers": [
+          8,
+          13
+        ],
+        "set_flags": [
+          "xddd_uav_survey"
+        ],
+        "result": "Lần đầu chạm tay vào công nghệ khảo sát UAV-BIM hiện đại bậc nhất — quá đã!"
+      }
+    ]
+  }
+]
