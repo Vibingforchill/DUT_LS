@@ -2045,7 +2045,9 @@ def generate_event(req_data):
     year = (semester + 1) // 2
 
     if event_type == "pregnancy_alert":
-        if not has_partner(stats):
+        preg_cnt = int(stats.get("pregnancy_count", 0) or 0)
+        max_preg = int(stats.get("max_pregnancies", 1) or 1)
+        if not has_partner(stats) or preg_cnt >= max_preg:
             return get_daily_event(semester, stats, is_off_campus=False)
         return get_pregnancy_alert_event(stats)
 
