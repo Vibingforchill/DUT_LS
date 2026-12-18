@@ -220,6 +220,7 @@ int main(int argc, char* argv[]) {
     uint64_t turn_count = (argc > 18) ? std::stoull(argv[18]) : 0ULL;
     double origin_exam_mod = (argc > 19) ? std::stod(argv[19]) : 0.0;
     double origin_proj_mod = (argc > 20) ? std::stod(argv[20]) : 0.0;
+    int can_pregnancy      = (argc > 21) ? std::stoi(argv[21]) : 1;
 
     if (world_seed > 0) {
         rng.seed(mix_seed(world_seed, turn_count * 1009ULL + static_cast<uint64_t>(semester * 17 + phase * 3)));
@@ -258,7 +259,7 @@ int main(int argc, char* argv[]) {
     );
     double fail_eng_p = 1.0 - pass_eng_p;
     double disrupt_p = clampd(0.09 + (100.0 - health) * 0.0030 + stress * 0.0014, 0.06, 0.42);
-    double pregnancy_p = (rel_romance > 90.0 && has_partner == 1) ? 0.34 : 0.0;
+    double pregnancy_p = (rel_romance > 90.0 && has_partner == 1 && can_pregnancy == 1) ? 0.34 : 0.0;
     double breakup_p = (rel_romance <= 20.0 && has_partner == 1) ? 0.65 : 0.0;
 
     if (mode == "retake") {
