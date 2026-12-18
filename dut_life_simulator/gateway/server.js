@@ -640,7 +640,7 @@ function fallbackCpp(args) {
   const prob_eng = clamp(0.14 + smarts * 0.0058 - stress * 0.0032 + exp_eng_mod + (rel_friends >= 65 ? 0.03 : 0) + ued_eng_mod, 0.08, 0.84);
   const fail_eng = 1 - prob_eng;
   const disrupt_p = clamp(0.09 + (100 - health) * 0.0030 + stress * 0.0014, 0.06, 0.42);
-  const pregnancy_p = (rel_romance > 90 && has_partner === 1) ? 0.34 : 0;
+  const pregnancy_p = (rel_romance > 90 && has_partner === 1 && can_pregnancy === 1) ? 0.34 : 0;
   const breakup_p = (rel_romance <= 20 && has_partner === 1) ? 0.65 : 0;
 
   if (mode === "retake") {
@@ -1214,6 +1214,8 @@ const server = http.createServer(async (req, res) => {
         partner_school: "",
         partner_count: 0,
         max_partners: 2,
+        pregnancy_count: 0,
+        max_pregnancies: 1,
         seen_events: [],
         work_count_sem: 0,
         max_work_per_sem: 3,
@@ -1606,7 +1608,8 @@ const server = http.createServer(async (req, res) => {
         player.stress, player.english_passed ? 1 : 0, player.failed_courses.length,
         player.rel_friends ?? 45, player.rel_teachers ?? 30, player.rel_romance ?? 25,
         player.exp ?? 10, player.max_semesters, player.partner_school ? 1 : 0, isUedSpecialActive(player) ? 1 : 0,
-        player.world_seed || 0, player.turn_count || 1, player.origin_exam_mod || 0, player.origin_proj_mod || 0
+        player.world_seed || 0, player.turn_count || 1, player.origin_exam_mod || 0, player.origin_proj_mod || 0,
+        (player.pregnancy_count || 0) < (player.max_pregnancies || 1) ? 1 : 0
       ]);
 
       if (player.phase === 2) player.last_exam_passed = roll.exam_passed;
@@ -1617,6 +1620,9 @@ const server = http.createServer(async (req, res) => {
       });
 
       player.pending_event = event;
+      if (event && event.event_type === "pregnancy_alert") {
+        player.pregnancy_count = (player.pregnancy_count || 0) + 1;
+      }
       if (event && event.storylet_id && !player.seen_storylets.includes(event.storylet_id)) {
         player.seen_storylets.push(event.storylet_id);
       }
