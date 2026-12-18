@@ -422,6 +422,11 @@ function enrichComputedFields(player) {
   player.max_call_parents_per_sem = 2;
   if (player.partner_count === undefined) player.partner_count = player.partner_school ? 1 : 0;
   player.max_partners = 2;
+  if (player.pregnancy_count === undefined) {
+    const hadPreg = Array.isArray(player.log) && player.log.some((l) => String(l).includes("CÓ BẦU"));
+    player.pregnancy_count = hadPreg ? 1 : 0;
+  }
+  player.max_pregnancies = 1;
   if (!Array.isArray(player.seen_events)) player.seen_events = [];
   if (player.ask_parents_count_sem === undefined) player.ask_parents_count_sem = 0;
   if (player.rel_parents === undefined) player.rel_parents = 60;
@@ -626,6 +631,7 @@ function fallbackCpp(args) {
   const turn_count = Number(args[17] || 0);
   const origin_exam_mod = Number(args[18] || 0);
   const origin_proj_mod = Number(args[19] || 0);
+  const can_pregnancy = args[20] !== undefined ? Number(args[20]) : 1;
   const rngTurn = world_seed > 0 ? makeSeededPrng(world_seed, turn_count * 1009 + semester * 17 + phase * 3) : Math.random;
   const ued_exam_mod = ued_special === 1 ? 0.04 : 0;
   const ued_eng_mod = ued_special === 1 ? 0.06 : 0;
