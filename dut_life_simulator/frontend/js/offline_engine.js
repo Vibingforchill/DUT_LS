@@ -635,6 +635,11 @@ window.DUTOfflineEngine = (function () {
     p.max_call_parents_per_sem = 2;
     if (p.partner_count === undefined) p.partner_count = p.partner_school ? 1 : 0;
     p.max_partners = 2;
+    if (p.pregnancy_count === undefined) {
+      const hadPreg = Array.isArray(p.log) && p.log.some((l) => String(l).includes("CÓ BẦU"));
+      p.pregnancy_count = hadPreg ? 1 : 0;
+    }
+    p.max_pregnancies = 1;
     if (!Array.isArray(p.seen_events)) p.seen_events = [];
     if (p.ask_parents_count_sem === undefined) p.ask_parents_count_sem = 0;
     if (p.rel_parents === undefined) p.rel_parents = 60;
@@ -776,7 +781,8 @@ window.DUTOfflineEngine = (function () {
     const prob_project = clamp(0.22 + player.smarts * 0.0064 - player.stress * 0.0048 - hard + tProj + expProj + oProj, 0.05, 0.88);
     const prob_eng = clamp(0.14 + player.smarts * 0.0058 - player.stress * 0.0032 + expEng + (rf >= 65 ? 0.03 : 0) + uedEng, 0.08, 0.84);
     const disrupt_p = clamp(0.09 + (100 - player.health) * 0.0030 + player.stress * 0.0014, 0.06, 0.42);
-    const pregnancy_p = (rr > 90 && player.partner_school) ? 0.34 : 0;
+    const canPreg = (player.pregnancy_count || 0) < (player.max_pregnancies || 1);
+    const pregnancy_p = (rr > 90 && player.partner_school && canPreg) ? 0.34 : 0;
     const breakup_p = (rr <= 20 && player.partner_school) ? 0.65 : 0;
 
     const exam_passed = Math.random() < prob_exam;
@@ -849,7 +855,7 @@ window.DUTOfflineEngine = (function () {
     }
 
     if (eventType === "pregnancy_alert") {
-      if (!player.partner_school) return generateEvent(player, "daily_life");
+      if (!player.partner_school || (player.pregnancy_count || 0) >= (player.max_pregnancies || 1)) return generateEvent(player, "daily_life");
       if (player.gender === "female") {
         return {
           event_type: "pregnancy_alert", red_alert: true,
@@ -1302,7 +1308,7 @@ window.DUTOfflineEngine = (function () {
         rel_romance: clamp(25 + (od.rel_romance || 0), 0, 100),
         rel_parents: clamp(60 + (od.rel_parents || 0), 0, 100),
         exp: Math.max(0, 10 + (od.exp || 0)),
-        preferred_school: "UED", partner_school: "", partner_count: 0, max_partners: 2, seen_events: [],
+        preferred_school: "UED", partner_school: "", partner_count: 0, max_partners: 2, pregnancy_count: 0, max_pregnancies: 1, seen_events: [],
         work_count_sem: 0, max_work_per_sem: 3, study_count_sem: 0, max_study_per_sem: 3,
         rest_count_sem: 0, max_rest_per_sem: 2, exercise_count_sem: 0, max_exercise_per_sem: 2,
         play_game_count_sem: 0, max_play_game_per_sem: 2, join_club_count_sem: 0, max_join_club_per_sem: 2,
@@ -1634,6 +1640,9 @@ window.DUTOfflineEngine = (function () {
       const roll = rollTurn(player);
       if (player.phase === 2) player.last_exam_passed = roll.exam_passed;
       player.pending_event = generateEvent(player, roll.event_type);
+      if (player.pending_event && player.pending_event.event_type === "pregnancy_alert") {
+        player.pregnancy_count = (player.pregnancy_count || 0) + 1;
+      }
       if (player.pending_event && player.pending_event.storylet_id && !player.seen_storylets.includes(player.pending_event.storylet_id)) {
         player.seen_storylets.push(player.pending_event.storylet_id);
       }
